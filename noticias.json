@@ -1,6 +1,6 @@
 {
-  "generado_el": "01/12/2026 23:09",
-  "total": 76,
+  "generado_el": "01/12/2026 23:12",
+  "total": 86,
   "articulos": [
     {
       "fuente": "Diariofarma",
@@ -443,6 +443,14 @@
       "fecha_legible": "01/12 00:10"
     },
     {
+      "fuente": "Ministerio de Sanidad",
+      "categoria": "regulacion",
+      "titulo": "Descienden los nuevos diagnósticos de VIH, pero aumenta la detección tardía",
+      "url": "https://www.sanidad.gob.es/gabinete/notasPrensa.do?metodo=detalle&id=7016",
+      "resumen": "El informe, elaborado por el ISCIII, recoge 3.239 nuevos diagnósticos en 2025 y una tendencia descendente desde 2013; la detección tardía afectó al 49,9% de las personas diagnosticadas. La transmisión sexual representó el 74,7% de los nuevo",
+      "fecha_legible": "30/11 23:00"
+    },
+    {
       "fuente": "AEMPS",
       "categoria": "regulacion",
       "titulo": "La AEMPS retira todas las fórmulas magistrales estériles elaboradas por una oficina de farmacia en Valencia",
@@ -489,6 +497,14 @@
       "url": "https://www.agenciasinc.es/Noticias/asi-es-como-la-interocepcion-regula-los-nervios-durante-las-elecciones",
       "resumen": "La interocepción es un sentido que nos permite entender las sensaciones de nuestro organismo, una habilidad que un estudio reciente propone como beneficiosa contra las posibles consecuencias en la salud física y emocional de los votantes du",
       "fecha_legible": "30/11 08:40"
+    },
+    {
+      "fuente": "Ministerio de Sanidad",
+      "categoria": "regulacion",
+      "titulo": "Sanidad activa el plan de prevención frente al frío con avisos sobre los riesgos para la salud",
+      "url": "https://www.sanidad.gob.es/gabinete/notasPrensa.do?metodo=detalle&id=7015",
+      "resumen": "El Plan Nacional de Actuaciones Preventivas por Bajas Temperaturas 2026-2027, que se pone en marcha este martes, establece cuatro niveles de riesgo en función de las temperaturas previstas y su impacto en la salud. Los umbrales de temperatu",
+      "fecha_legible": "29/11 23:00"
     },
     {
       "fuente": "EMA",
@@ -547,6 +563,14 @@
       "fecha_legible": "27/11 08:07"
     },
     {
+      "fuente": "Ministerio de Sanidad",
+      "categoria": "regulacion",
+      "titulo": "La leche humana donada permitió tratar a 4.738 recién nacidos en 2025",
+      "url": "https://www.sanidad.gob.es/gabinete/notasPrensa.do?metodo=detalle&id=7014",
+      "resumen": "El pasado año, 2.930 mujeres donaron leche materna y se registraron 14.624 litros en los 22 bancos de leche activos en España. La memoria de actividad de la ONT recoge por primera vez datos de actividad de leche humana donada y de microbiot",
+      "fecha_legible": "26/11 23:00"
+    },
+    {
       "fuente": "AEMPS",
       "categoria": "regulacion",
       "titulo": "La AEMPS informa de la retirada de un lote del medicamento veterinario Camdolor 20mg/ml solución inyectable para bovino, porcino y caballos",
@@ -571,6 +595,14 @@
       "fecha_legible": "26/11 09:52"
     },
     {
+      "fuente": "Ministerio de Sanidad",
+      "categoria": "regulacion",
+      "titulo": "Sanidad analiza el impacto de la vivienda en la salud de la población",
+      "url": "https://www.sanidad.gob.es/gabinete/notasPrensa.do?metodo=detalle&id=7013",
+      "resumen": "El informe revisa la evidencia sobre cuatro dimensiones residenciales: el coste, las condiciones de la vivienda, la estabilidad y el entorno residencial. Las condiciones de la vivienda y la inseguridad residencial se relacionan con problema",
+      "fecha_legible": "25/11 23:00"
+    },
+    {
       "fuente": "AEMPS",
       "categoria": "regulacion",
       "titulo": "La AEMPS actualiza las condiciones de autorización de formatos para dispensación fraccionada de medicamentos veterinarios",
@@ -585,6 +617,54 @@
       "url": "https://www.aemps.gob.es/informa/aprobado-el-nuevo-estatuto-de-la-aemps-que-refuerza-la-estructura-de-la-agencia-y-la-adaptar-a-las-necesidades-actuales/",
       "resumen": "Generar PDF Fecha de publicación: 24 de noviembre de 2026 Categoría: la AEMPS Referencia: AEMPS, 36/2026 El real decreto adapta el régimen de la AEMPS a la normativa actual convirtiéndola en agencia estatal y dotándola de una estructura org",
       "fecha_legible": "24/11 13:45"
+    },
+    {
+      "fuente": "Ministerio de Sanidad",
+      "categoria": "regulacion",
+      "titulo": "España registró 107.824 abortos en 2025, un 1,6% más que el año anterior",
+      "url": "https://www.sanidad.gob.es/gabinete/notasPrensa.do?metodo=detalle&id=7012",
+      "resumen": "La tasa se situó en 12,48 Interrupciones Voluntarias del Embarazo por cada 1.000 mujeres de 15 a 44 años, el valor más alto de la serie de la última década. El 93,4% de las intervenciones se realizó a petición de la mujer; el 6,6% restante ",
+      "fecha_legible": "23/11 23:00"
+    },
+    {
+      "fuente": "Ministerio de Sanidad",
+      "categoria": "regulacion",
+      "titulo": "El 22% de los abortos se realizaron en centros públicos en 2025, frente al 14,3% de 2019",
+      "url": "https://www.sanidad.gob.es/gabinete/notasPrensa.do?metodo=detalle&id=7011",
+      "resumen": "El Ministerio de Sanidad publica la segunda edición del informe Situación del aborto en la sanidad pública , que analiza la evolución de la interrupción voluntaria del embarazo (IVE) y las diferencias territoriales en el acceso a esta prest",
+      "fecha_legible": "23/11 23:00"
+    },
+    {
+      "fuente": "Ministerio de Sanidad",
+      "categoria": "regulacion",
+      "titulo": "El Gobierno aprueba el Plan Estatal de Preparación y Respuesta frente a amenazas graves para la salud",
+      "url": "https://www.sanidad.gob.es/gabinete/notasPrensa.do?metodo=detalle&id=7010",
+      "resumen": "El plan establece mecanismos de coordinación, capacidades y recursos para anticipar y responder ante emergencias sanitarias de origen biológico, químico, ambiental, nuclear, radiológico o de origen desconocido. La declaración de una Emergen",
+      "fecha_legible": "23/11 23:00"
+    },
+    {
+      "fuente": "Ministerio de Sanidad",
+      "categoria": "regulacion",
+      "titulo": "Aprobado el nuevo Estatuto de la Agencia Española de Medicamentos y Productos Sanitarios (AEMPS)",
+      "url": "https://www.sanidad.gob.es/gabinete/notasPrensa.do?metodo=detalle&id=7009",
+      "resumen": "El real decreto adapta el régimen de la AEMPS a la Ley 40/2015, crea una Dirección Adjunta y un Departamento de Tecnologías de la Información, reorganiza sus comités e incorpora nuevas competencias sobre disponibilidad de medicamentos y med",
+      "fecha_legible": "23/11 23:00"
+    },
+    {
+      "fuente": "Ministerio de Sanidad",
+      "categoria": "regulacion",
+      "titulo": "La obesidad infantil afecta a cerca del 11% de los menores más desfavorecidos, tres veces más que en los grupos favorecidos",
+      "url": "https://www.sanidad.gob.es/gabinete/notasPrensa.do?metodo=detalle&id=7008",
+      "resumen": "La Encuesta de Salud de España 2025 sitúa la prevalencia de obesidad entre los 2 y los 17 años en el 7,6%, una cifra similar a la registrada en 2023 (7,1%) e inferior a la de 2017 (10,3%). La Revista Española de Salud Pública publica un mon",
+      "fecha_legible": "19/11 23:00"
+    },
+    {
+      "fuente": "Ministerio de Sanidad",
+      "categoria": "regulacion",
+      "titulo": "El patriarcado también pasa factura a la salud de los hombres",
+      "url": "https://www.sanidad.gob.es/gabinete/notasPrensa.do?metodo=detalle&id=7007",
+      "resumen": "Sanidad ha publicado el informe Masculinidad y salud: un análisis de la salud de los hombres en España , que examina su esperanza de vida, estado de salud y relación con el sistema sanitario desde una perspectiva de género y equidad. Según ",
+      "fecha_legible": "18/11 23:00"
     },
     {
       "fuente": "EMA",
