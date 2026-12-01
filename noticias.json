@@ -1,6 +1,6 @@
 {
-  "generado_el": "01/12/2026 23:05",
-  "total": 66,
+  "generado_el": "01/12/2026 23:06",
+  "total": 76,
   "articulos": [
     {
       "fuente": "Diariofarma",
@@ -443,6 +443,14 @@
       "fecha_legible": "01/12 00:10"
     },
     {
+      "fuente": "AEMPS",
+      "categoria": "regulacion",
+      "titulo": "La AEMPS retira todas las fórmulas magistrales estériles elaboradas por una oficina de farmacia en Valencia",
+      "url": "https://www.aemps.gob.es/informa/la-aemps-retira-todas-las-formulas-magistrales-esteriles-elaboradas-por-una-oficina-de-farmacia-en-valencia/",
+      "resumen": "Generar pdf Fecha de publicación: 30 de noviembre de 2026 Categoría: medicamentos de uso humano, defectos de calidad Referencia: ICM (CONT), 13/2026 La Agencia ha ordenado la retirada de todas las fórmulas magistrales estériles elaboradas p",
+      "fecha_legible": "30/11 15:54"
+    },
+    {
       "fuente": "Agencia SINC",
       "categoria": "prensa",
       "titulo": "Descubren que ciertas estructuras alternativas del ADN son más abundantes de lo esperado en el genoma humano",
@@ -467,6 +475,14 @@
       "fecha_legible": "30/11 11:52"
     },
     {
+      "fuente": "AEMPS",
+      "categoria": "regulacion",
+      "titulo": "La AEMPS informa sobre un posible riesgo de complicaciones neurológicas graves con sevoflurano en pacientes con ascendencia venezolana por línea materna",
+      "url": "https://www.aemps.gob.es/informa/la-aemps-informa-sobre-un-posible-riesgo-de-complicaciones-neurologicas-graves-con-sevoflurano-en-pacientes-con-ascendencia-venezolana-por-linea-materna/",
+      "resumen": "Generar PDF Fecha de publicación: 30 de noviembre de 2026 Categoría: medicamentos de uso humano, seguridad Referencia: MUH(FV), 05/2026 Se han notificado casos aislados de complicaciones neurológicas graves tras la exposición a este anestés",
+      "fecha_legible": "30/11 08:00"
+    },
+    {
       "fuente": "Agencia SINC",
       "categoria": "prensa",
       "titulo": "Así es como la interocepción regula los ‘nervios’ durante las elecciones",
@@ -481,6 +497,22 @@
       "url": "https://www.ema.europa.eu/en/news/executive-director-speech-european-media-workshop-vaccines",
       "resumen": "Amsterdam, 28 October 2026Check against delivery (The published text is based on the prepared speech. Minor differences may have occurred during delivery)Thank you for joining…",
       "fecha_legible": "27/11 15:00"
+    },
+    {
+      "fuente": "AEMPS",
+      "categoria": "regulacion",
+      "titulo": "Boletín sobre Seguridad de Medicamentos de Uso Humano. Octubre de 2026",
+      "url": "https://www.aemps.gob.es/informa/boletin-sobre-seguridad-de-medicamentos-de-uso-humano-octubre-de-2026/",
+      "resumen": "Fecha de publicación: 27 de noviembre de 2026NIPO: 134-24-010-2 Actualización del 01 de diciembre de 2026: por error de la Agencia Española de Medicamentos y Productos Sanitarios (AEMPS) se ha corregido el texto la sección del principio act",
+      "fecha_legible": "27/11 13:37"
+    },
+    {
+      "fuente": "AEMPS",
+      "categoria": "regulacion",
+      "titulo": "La AEMPS informa de la finalización del periodo transitorio para realizar las comunicaciones de comercialización en RECOPS y actualiza la información para los agentes económicos",
+      "url": "https://www.aemps.gob.es/informa/la-aemps-informa-de-la-finalizacion-del-periodo-transitorio-para-realizar-las-comunicaciones-de-comercializacion-en-recops-y-actualiza-la-informacion-para-los-agentes-economicos/",
+      "resumen": "Generar PDF Fecha de publicación: 27 de noviembre de 2026 Categoría: productos sanitarios Referencia: PS, 50/2026 El 28 de noviembre de 2026 finaliza el periodo transitorio para realizar las comunicaciones de comercialización en RECOPS, de ",
+      "fecha_legible": "27/11 13:14"
     },
     {
       "fuente": "Agencia SINC",
@@ -505,6 +537,54 @@
       "url": "https://www.ema.europa.eu/en/news/use-glp-1-medicines-shifts-towards-obesity-treatment-europe-new-study-shows",
       "resumen": "A large European real-world evidence study has shown that the use of GLP-1 medicines has changed substantially over the past decade. Originally authorised for type 2 diabetes,…",
       "fecha_legible": "27/11 11:33"
+    },
+    {
+      "fuente": "AEMPS",
+      "categoria": "regulacion",
+      "titulo": "La AEMPS publica el Informe Anual del CODI-VET sobre Vacíos Terapéuticos",
+      "url": "https://www.aemps.gob.es/informa/la-aemps-publica-el-informe-anual-del-codi-vet-sobre-vacios-terapeuticos-3/",
+      "resumen": "Generar PDF Fecha de publicación: 27 de noviembre de 2026 Categoría: medicamentos veterinarios, CODI VET Referencia: MVET (CODI VET), 02/2026 El objetivo del documento es identificar los principales vacíos terapéuticos en las distintas espe",
+      "fecha_legible": "27/11 08:07"
+    },
+    {
+      "fuente": "AEMPS",
+      "categoria": "regulacion",
+      "titulo": "La AEMPS informa de la retirada de un lote del medicamento veterinario Camdolor 20mg/ml solución inyectable para bovino, porcino y caballos",
+      "url": "https://www.aemps.gob.es/informa/la-aemps-informa-de-la-retirada-de-un-lote-del-medicamento-veterinario-camdolor-20mg-ml-solucion-inyectable-para-bovino-porcino-y-caballos/",
+      "resumen": "Generar pdf Fecha de publicación: 26 de noviembre de 2026 Categoría: medicamentos veterinarios, defectos de calidad Referencia: Alerta VDC, 05/2026 La retirada se ha producido tras la detección de una deficiencia en el sistema de cierre El ",
+      "fecha_legible": "26/11 15:45"
+    },
+    {
+      "fuente": "AEMPS",
+      "categoria": "regulacion",
+      "titulo": "CAMDOLOR 20 MG/ML SOLUCION INYECTABLE PARA BOVINO PORCINO Y CABALLOS (3841 ESP)",
+      "url": "https://www.aemps.gob.es/informa/camdolor-20-mg-ml-solucion-inyectable-para-bovino-porcino-y-caballos-3841-esp/",
+      "resumen": "Formato pdf Fecha de publicación: 26 de noviembre de 2026 Referencia: DMV/MMJ Nº de Alerta: VDC 05/2026 Fecha: 26.11.2026 Productos: CAMDOLOR 20 MG/ML SOLUCION INYECTABLE PARA BOVINO PORCINO Y CABALLOS (3841 ESP) Nombre del Medicamento Vete",
+      "fecha_legible": "26/11 15:45"
+    },
+    {
+      "fuente": "AEMPS",
+      "categoria": "regulacion",
+      "titulo": "La AEMPS informa de un problema en la aplicación para la diabetes MiniMed Go en dispositivos Android 15 que afecta a las alertas sonoras",
+      "url": "https://www.aemps.gob.es/informa/la-aemps-informa-de-un-problema-en-la-aplicacion-para-la-diabetes-minimed-go-en-dispositivos-android-15-que-afecta-a-las-alertas-sonoras/",
+      "resumen": "Generar PDF Fecha de publicación: 26 de noviembre de 2026 Categoría: productos sanitarios/seguridad Referencia: PS, 49/2026 Este hecho podría provocar que las personas usuarias no adviertan a tiempo un evento relacionado con la glucosa, pos",
+      "fecha_legible": "26/11 09:52"
+    },
+    {
+      "fuente": "AEMPS",
+      "categoria": "regulacion",
+      "titulo": "La AEMPS actualiza las condiciones de autorización de formatos para dispensación fraccionada de medicamentos veterinarios",
+      "url": "https://www.aemps.gob.es/informa/la-aemps-actualiza-las-condiciones-de-autorizacion-de-formatos-para-dispensacion-fraccionada-de-medicamentos-veterinarios/",
+      "resumen": "Generar pdf Fecha de publicación: 25 de noviembre de 2026 Categoría: medicamentos veterinarios Referencia: MVET, 14/2026 La actualización adecua los requisitos regulatorios de la dispensación fraccionada a las necesidades de los medicamento",
+      "fecha_legible": "25/11 11:30"
+    },
+    {
+      "fuente": "AEMPS",
+      "categoria": "regulacion",
+      "titulo": "Aprobado el nuevo estatuto de la AEMPS que refuerza la estructura de la Agencia y la adapta a las necesidades actuales",
+      "url": "https://www.aemps.gob.es/informa/aprobado-el-nuevo-estatuto-de-la-aemps-que-refuerza-la-estructura-de-la-agencia-y-la-adaptar-a-las-necesidades-actuales/",
+      "resumen": "Generar PDF Fecha de publicación: 24 de noviembre de 2026 Categoría: la AEMPS Referencia: AEMPS, 36/2026 El real decreto adapta el régimen de la AEMPS a la normativa actual convirtiéndola en agencia estatal y dotándola de una estructura org",
+      "fecha_legible": "24/11 13:45"
     },
     {
       "fuente": "EMA",
