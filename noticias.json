@@ -1,694 +1,717 @@
 {
-  "generado_el": "02/12/2026 08:31",
-  "total": 86,
-  "articulos": [
+  "actualizado": "02/12/2026 09:45",
+  "fuentes_ok": 10,
+  "total": 71,
+  "noticias": [
     {
-      "fuente": "Diario Médico",
-      "categoria": "prensa",
+      "medio": "El Global",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Los retos de la nueva legislatura para la Farmacia: del reconocimiento asistencial a los avances en Salud Pública",
+      "resumen": "Tras las elecciones del 29-N, el nuevo Gobierno deberá dar respuesta a las demandas de la farmacia comunitaria en materia de coordinación asistencial, digitalización y sostenibilidad económica",
+      "enlace": "https://elglobalfarma.com/farmacia/retos-nueva-legislatura-farmacia-reconocimiento-asistencial-salud-publica/",
+      "timestamp": 1796200700,
+      "fecha": "02/12 09:38"
+    },
+    {
+      "medio": "Gaceta Médica",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "MIR 2027: cómo afrontar los últimos 50 días de preparación para el examen y evitar los errores clásicos",
+      "resumen": "Lecciones del examen de 2026, gestión del tiempo y resiliencia técnica: las pautas de las academias para transformar al estudiante en un profesional de la prueba",
+      "enlace": "https://gacetamedica.com/profesion/mir-2027-ultimos-dias-preparacion-examen-evitar-errores/",
+      "timestamp": 1796200657,
+      "fecha": "02/12 09:37"
+    },
+    {
+      "medio": "El Global",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "FIR 2026: Sanidad prevé publicar esta semana las listas definitivas de admitidos al examen",
+      "resumen": "El ministerio prevé publicar entre el 30 de noviembre y el 4 de diciembre las listas definitivas de admitidos y excluidos del FIR 2027, una vez resueltas las alegaciones",
+      "enlace": "https://elglobalfarma.com/farmacia/fir-2026-sanidad-semana-listas-admitidos-examen/",
+      "timestamp": 1796200260,
+      "fecha": "02/12 09:31"
+    },
+    {
+      "medio": "Gaceta Médica",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Estatuto Marco: los médicos ponen el termómetro al futuro Ministerio de Sanidad con sus exigencias",
+      "resumen": "Tras la victoria electoral del PP, los sindicatos médicos recuerdan que el Estatuto propio, la reestructuración de las guardias, la reclasificación y una mesa de negociación exclusiva son sus líneas rojas \"innegociables\" para evitar…",
+      "enlace": "https://gacetamedica.com/profesion/estatuto-marco-medicos-exigencias-ministerio-sanidad/",
+      "timestamp": 1796200029,
+      "fecha": "02/12 09:27"
+    },
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Una spin-off del Hospital del Mar usa IA para descubrir nuevos fármacos",
+      "resumen": "Investigación carmenfernandez Mié, 02/12/2026 - 09:00 Plataforma tecnológica Una plataforma basada en inteligencia artificial (IA) y dinámica molecular que analiza cómo se mueven realmente las proteínas (en lugar de tratarlas como una…",
+      "enlace": "https://www.diariomedico.com/medicina/investigacion/spin-hospital-mar-ia-descubrir-nuevos-farmacos.html",
+      "timestamp": 1796198400,
+      "fecha": "02/12 09:00"
+    },
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Infecciosas y Vacunas",
       "titulo": "Seis años del dictamen de reconstrucción: las grandes reformas sanitarias siguen a medias",
-      "url": "https://www.diariomedico.com/medicina/politica/seis-anos-dictamen-reconstruccion-grandes-reformas-sanitarias-siguen-medias.html",
-      "resumen": "Política y Normativa Rosalía Sierra Mié, 02/12/2026 - 08:00 Tras la pandemia La pandemia de covid-19 abrió en 2020 una ventana política excepcional. Con hospitales desbordados y las debilidades del sistema sanitario a la vista , el Congreso",
-      "fecha_legible": "02/12 07:00"
+      "resumen": "Política y Normativa Rosalía Sierra Mié, 02/12/2026 - 08:00 Tras la pandemia La pandemia de covid-19 abrió en 2020 una ventana política excepcional. Con hospitales desbordados y las debilidades del sistema sanitario a la vista , el…",
+      "enlace": "https://www.diariomedico.com/medicina/politica/seis-anos-dictamen-reconstruccion-grandes-reformas-sanitarias-siguen-medias.html",
+      "timestamp": 1796194800,
+      "fecha": "02/12 08:00"
     },
     {
-      "fuente": "Diariofarma",
-      "categoria": "prensa",
+      "medio": "Diariofarma",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
       "titulo": "Los países trazan una hoja de ruta para coordinar las políticas de precio y reembolso",
-      "url": "https://diariofarma.com/2026/12/01/los-paises-trazan-una-hoja-de-ruta-para-coordinar-las-politicas-de-precio-y-reembolso",
-      "resumen": "La Red Europea de Autoridades Competentes en Precio y Reembolso (NCAPR) aborda una nueva hoja de ruta para reducir la fragmentación del mercado farmacéutico, acelerar el acceso y mejorar la asequibilidad de los medicamentos, sin alterar las",
-      "fecha_legible": "01/12 19:20"
+      "resumen": "La Red Europea de Autoridades Competentes en Precio y Reembolso (NCAPR) aborda una nueva hoja de ruta para reducir la fragmentación del mercado farmacéutico, acelerar el acceso y mejorar la asequibilidad de los medicamentos, sin alterar…",
+      "enlace": "https://diariofarma.com/2026/12/01/los-paises-trazan-una-hoja-de-ruta-para-coordinar-las-politicas-de-precio-y-reembolso",
+      "timestamp": 1796152813,
+      "fecha": "01/12 20:20"
     },
     {
-      "fuente": "El Global",
-      "categoria": "prensa",
+      "medio": "El Global",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
       "titulo": "López-Belmonte (Farmaindustria): «Escuchar a los pacientes tiene que formar parte del camino desde el principio»",
-      "url": "https://elglobalfarma.com/industria/premios-somos-pacientes-lopez-belmonte-farmaindustria-escuchar-pacientes-camino-principio/",
-      "resumen": "La Fundación Farmaindustria y Somos Pacientes celebran la XII edición de los Premios Somos Pacientes, que reconocen proyectos que contribuyen a mejorar la calidad de vida de las personas con enfermedades crónicas, con alguna discapacidad o ",
-      "fecha_legible": "01/12 19:13"
+      "resumen": "La Fundación Farmaindustria y Somos Pacientes celebran la XII edición de los Premios Somos Pacientes, que reconocen proyectos que contribuyen a mejorar la calidad de vida de las personas con enfermedades crónicas, con alguna discapacidad…",
+      "enlace": "https://elglobalfarma.com/industria/premios-somos-pacientes-lopez-belmonte-farmaindustria-escuchar-pacientes-camino-principio/",
+      "timestamp": 1796152407,
+      "fecha": "01/12 20:13"
     },
     {
-      "fuente": "Diariofarma",
-      "categoria": "prensa",
+      "medio": "Diariofarma",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
       "titulo": "El HTACG reduce entre un 30 y un 40% su previsión de evaluación de fármacos en 2027",
-      "url": "https://diariofarma.com/2026/12/01/el-htacg-reduce-entre-un-30-y-un-40-su-prevision-de-evaluacion-de-farmacos-en-2027",
-      "resumen": "El Grupo de Coordinación de ETS de la UE reduce de 50 a entre 30 y 35 su previsión de nuevas evaluaciones clínicas conjuntas de medicamentos para 2027, mientras amplía las consultas científicas y busca reforzar la interlocución con los resp",
-      "fecha_legible": "01/12 18:55"
+      "resumen": "El Grupo de Coordinación de ETS de la UE reduce de 50 a entre 30 y 35 su previsión de nuevas evaluaciones clínicas conjuntas de medicamentos para 2027, mientras amplía las consultas científicas y busca reforzar la interlocución con los…",
+      "enlace": "https://diariofarma.com/2026/12/01/el-htacg-reduce-entre-un-30-y-un-40-su-prevision-de-evaluacion-de-farmacos-en-2027",
+      "timestamp": 1796151300,
+      "fecha": "01/12 19:55"
     },
     {
-      "fuente": "Diariofarma",
-      "categoria": "prensa",
+      "medio": "Diariofarma",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
       "titulo": "García reivindica su gestión en Sanidad y pide a su sucesor priorizar la salud",
-      "url": "https://diariofarma.com/2026/12/01/garcia-reivindica-su-gestion-en-sanidad-y-pide-a-su-sucesor-priorizar-la-salud",
       "resumen": "La ministra de Sanidad en funciones reivindica los acuerdos alcanzados con las comunidades autónomas y tres leyes aprobadas, aunque lamenta que el adelanto electoral dejara pendientes reformas clave en tabaco y medicamentos",
-      "fecha_legible": "01/12 16:40"
+      "enlace": "https://diariofarma.com/2026/12/01/garcia-reivindica-su-gestion-en-sanidad-y-pide-a-su-sucesor-priorizar-la-salud",
+      "timestamp": 1796143253,
+      "fecha": "01/12 17:40"
     },
     {
-      "fuente": "Gaceta Médica",
-      "categoria": "prensa",
+      "medio": "Gaceta Médica",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
       "titulo": "La SEIMC planta cara a Laboratorio Clínico: «Una rotación de tres meses no puede equipararse a una formación completa»",
-      "url": "https://gacetamedica.com/profesion/laboratorio-clinico-seimc-rotacion-tres-meses-no-formacion-completa/",
       "resumen": "Los especialistas avisan de que una estancia breve no capacita para firmar diagnósticos microbiológicos ni asesorar en terapias complejas",
-      "fecha_legible": "01/12 16:20"
+      "enlace": "https://gacetamedica.com/profesion/laboratorio-clinico-seimc-rotacion-tres-meses-no-formacion-completa/",
+      "timestamp": 1796142047,
+      "fecha": "01/12 17:20"
     },
     {
-      "fuente": "Diariofarma",
-      "categoria": "prensa",
+      "medio": "Diariofarma",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
       "titulo": "Extremadura avanza en la regulación farmacéutica de los centros sociosanitarios",
-      "url": "https://diariofarma.com/2026/12/01/extremadura-avanza-en-la-regulacion-farmaceutica-de-sus-centros-sociosanitarios-publicos-y-privados",
       "resumen": "La futura norma determinará el funcionamiento de los servicios de farmacia propios y los depósitos de medicamentos.",
-      "fecha_legible": "01/12 16:16"
+      "enlace": "https://diariofarma.com/2026/12/01/extremadura-avanza-en-la-regulacion-farmaceutica-de-sus-centros-sociosanitarios-publicos-y-privados",
+      "timestamp": 1796141815,
+      "fecha": "01/12 17:16"
     },
     {
-      "fuente": "ConSalud",
-      "categoria": "prensa",
+      "medio": "ConSalud",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
       "titulo": "lupa sanitaria | El Hospital de Basurto llevará el nombre del lehendakari Jesús María de Leizaola",
-      "url": "https://www.consalud.es/lupa-sanitaria/el-hospital-de-basurto-llevara-el-nombre-del-lehendakari-jesus-maria-de-leizaola.html",
       "resumen": "lupa sanitaria: El Hospital de Basurto llevará el nombre del lehendakari Jesús María de Leizaola",
-      "fecha_legible": "01/12 17:12"
+      "enlace": "https://www.consalud.es/lupa-sanitaria/el-hospital-de-basurto-llevara-el-nombre-del-lehendakari-jesus-maria-de-leizaola.html",
+      "timestamp": 1796141570,
+      "fecha": "01/12 17:12"
     },
     {
-      "fuente": "ConSalud",
-      "categoria": "prensa",
+      "medio": "ConSalud",
+      "ambito": "prensa",
+      "area": "Infecciosas y Vacunas",
       "titulo": "pacientes | La cronicidad de personas con VIH plantea nuevos retos en su abordaje en España",
-      "url": "https://www.consalud.es/pacientes/msd-situa-el-envejecimiento-y-la-calidad-de-vida-entre-los-nuevos-retos-en-el-abordaje-del-vih.html",
       "resumen": "pacientes: La cronicidad de personas con VIH plantea nuevos retos en su abordaje en España",
-      "fecha_legible": "01/12 16:58"
+      "enlace": "https://www.consalud.es/pacientes/msd-situa-el-envejecimiento-y-la-calidad-de-vida-entre-los-nuevos-retos-en-el-abordaje-del-vih.html",
+      "timestamp": 1796140683,
+      "fecha": "01/12 16:58"
     },
     {
-      "fuente": "ConSalud",
-      "categoria": "prensa",
+      "medio": "ConSalud",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
       "titulo": "Comunidad Madrid | Madrid activa el Plan de Vigilancia y Control de los Efectos del Frío en la Salud, con el foco en los más vulnerables",
-      "url": "https://www.consalud.es/autonomias/c-madrid/madrid-activa-el-plan-de-vigilancia-y-control-de-los-efectos-del-frio-en-la-salud-con-el-foco-en-los-mas-vulnerables.html",
       "resumen": "Comunidad Madrid: Madrid activa el Plan de Vigilancia y Control de los Efectos del Frío en la Salud, con el foco en los más vulnerables",
-      "fecha_legible": "01/12 16:55"
+      "enlace": "https://www.consalud.es/autonomias/c-madrid/madrid-activa-el-plan-de-vigilancia-y-control-de-los-efectos-del-frio-en-la-salud-con-el-foco-en-los-mas-vulnerables.html",
+      "timestamp": 1796140553,
+      "fecha": "01/12 16:55"
     },
     {
-      "fuente": "ConSalud",
-      "categoria": "prensa",
+      "medio": "ConSalud",
+      "ambito": "prensa",
+      "area": "Endocrino y Metab.",
       "titulo": "profesionales | Los cirujanos bariátricos recuerdan que el estigma de la obesidad no termina tras la intervención",
-      "url": "https://www.consalud.es/profesionales/los-cirujanos-bariatricos-recuerdan-que-el-estigma-de-la-obesidad-no-termina-tras-la-intervencion-es-una-enfermedad-cronica-compleja-y-multifactorial.html",
       "resumen": "profesionales: Los cirujanos bariátricos recuerdan que el estigma de la obesidad no termina tras la intervención",
-      "fecha_legible": "01/12 16:54"
+      "enlace": "https://www.consalud.es/profesionales/los-cirujanos-bariatricos-recuerdan-que-el-estigma-de-la-obesidad-no-termina-tras-la-intervencion-es-una-enfermedad-cronica-compleja-y-multifactorial.html",
+      "timestamp": 1796140446,
+      "fecha": "01/12 16:54"
     },
     {
-      "fuente": "ConSalud",
-      "categoria": "prensa",
+      "medio": "ConSalud",
+      "ambito": "prensa",
+      "area": "Infecciosas y Vacunas",
       "titulo": "pacientes | Confirman que el riesgo del virus Shamonda es bajo para la población general y moderado para personas inmunodeprimidas",
-      "url": "https://www.consalud.es/pacientes/confirman-que-el-riesgo-del-virus-shamonda-es-bajo-para-la-poblacion-general-y-moderado-para-personas-inmunodeprimidas.html",
       "resumen": "pacientes: Confirman que el riesgo del virus Shamonda es bajo para la población general y moderado para personas inmunodeprimidas",
-      "fecha_legible": "01/12 16:44"
+      "enlace": "https://www.consalud.es/pacientes/confirman-que-el-riesgo-del-virus-shamonda-es-bajo-para-la-poblacion-general-y-moderado-para-personas-inmunodeprimidas.html",
+      "timestamp": 1796139872,
+      "fecha": "01/12 16:44"
     },
     {
-      "fuente": "El Global",
-      "categoria": "prensa",
+      "medio": "El Global",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
       "titulo": "La Farmacia pone deberes al nuevo Gobierno: el sector pide recuperar las reformas pendientes",
-      "url": "https://elglobalfarma.com/farmacia/farmacia-deberes-nuevo-gobierno-recuperar-reformas-pendientes/",
       "resumen": "El sector valora el cambio de legislatura en declaraciones a El GlobalFarma y confía en que la nueva etapa política sirva para impulsar las reformas pendientes y reforzar el reconocimiento de la profesión",
-      "fecha_legible": "01/12 15:19"
+      "enlace": "https://elglobalfarma.com/farmacia/farmacia-deberes-nuevo-gobierno-recuperar-reformas-pendientes/",
+      "timestamp": 1796138363,
+      "fecha": "01/12 16:19"
     },
     {
-      "fuente": "ConSalud",
-      "categoria": "prensa",
-      "titulo": "profesionales | El brote de ébola declarado en RDC roza los umbrales de los 12.400 casos y los 6.100 muertos",
-      "url": "https://www.consalud.es/profesionales/el-brote-de-ebola-declarado-en-rdc-roza-los-umbrales-de-los-12400-casos-y-los-6100-muertos.html",
+      "medio": "ConSalud",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "profesionales |  El brote de ébola declarado en RDC roza los umbrales de los 12.400 casos y los 6.100 muertos",
       "resumen": "profesionales: El brote de ébola declarado en RDC roza los umbrales de los 12.400 casos y los 6.100 muertos",
-      "fecha_legible": "01/12 16:14"
+      "enlace": "https://www.consalud.es/profesionales/el-brote-de-ebola-declarado-en-rdc-roza-los-umbrales-de-los-12400-casos-y-los-6100-muertos.html",
+      "timestamp": 1796138049,
+      "fecha": "01/12 16:14"
     },
     {
-      "fuente": "Gaceta Médica",
-      "categoria": "prensa",
+      "medio": "Gaceta Médica",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
       "titulo": "El revés sanitario de la UE a España en la retirada de 626 millones por la temporalidad",
-      "url": "https://gacetamedica.com/politica/bruselas-estatuto-marco-temporalidad-retirada-fondos/",
       "resumen": "La Comisión Europea señala que la reforma del Estatuto Marco de 2022, pese a establecer límites a los nombramientos temporales del personal estatutario de los servicios de salud, no contempla disposiciones que penalicen su uso abusivo",
-      "fecha_legible": "01/12 15:04"
+      "enlace": "https://gacetamedica.com/politica/bruselas-estatuto-marco-temporalidad-retirada-fondos/",
+      "timestamp": 1796137480,
+      "fecha": "01/12 16:04"
     },
     {
-      "fuente": "Agencia SINC",
-      "categoria": "prensa",
+      "medio": "Agencia SINC",
+      "ambito": "prensa",
+      "area": "Enf. Raras",
       "titulo": "Eva Rodríguez, de SINC, gana el Premio de la Cátedra Fundación ASISA de Comunicación Sanitaria",
-      "url": "https://www.agenciasinc.es/Noticias/eva-rodriguez-de-sinc-gana-el-premio-de-la-catedra-fundacion-asisa-de-comunicacion-sanitaria",
-      "resumen": "La periodista ha sido galardonada en la categoría de prensa escrita por su reportaje sobre los avances de la genómica y la medicina de precisión en el diagnóstico de las enfermedades raras y los retos a los que se enfrentan los pacientes y ",
-      "fecha_legible": "01/12 16:00"
+      "resumen": "La periodista ha sido galardonada en la categoría de prensa escrita por su reportaje sobre los avances de la genómica y la medicina de precisión en el diagnóstico de las enfermedades raras y los retos a los que se enfrentan los pacientes…",
+      "enlace": "https://www.agenciasinc.es/Noticias/eva-rodriguez-de-sinc-gana-el-premio-de-la-catedra-fundacion-asisa-de-comunicacion-sanitaria",
+      "timestamp": 1796137203,
+      "fecha": "01/12 16:00"
     },
     {
-      "fuente": "Diario Médico",
-      "categoria": "prensa",
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Infecciosas y Vacunas",
       "titulo": "Descienden los casos de VIH en España, pero preocupan los diagnósticos tardíos",
-      "url": "https://www.diariomedico.com/medicina/enfermedades-infecciosas/descienden-casos-vih-espana-preocupan-diagnosticos-tardios.html",
-      "resumen": "Microbiología y Enfermedades Infecciosas cristinaff@uni… Mar, 01/12/2026 - 15:50 Día Mundial del Sida Los casos de VIH en nuestro país siguen descendiendo: en 2025 se notificaron 3.239 nuevos diagnósticos de VIH (tasa de 6,59 por 100.000 ha",
-      "fecha_legible": "01/12 14:50"
+      "resumen": "Microbiología y Enfermedades Infecciosas cristinaff@uni… Mar, 01/12/2026 - 15:50 Día Mundial del Sida Los casos de VIH en nuestro país siguen descendiendo: en 2025 se notificaron 3.239 nuevos diagnósticos de VIH (tasa de 6,59 por 100.000…",
+      "enlace": "https://www.diariomedico.com/medicina/enfermedades-infecciosas/descienden-casos-vih-espana-preocupan-diagnosticos-tardios.html",
+      "timestamp": 1796136655,
+      "fecha": "01/12 15:50"
     },
     {
-      "fuente": "Diario Médico",
-      "categoria": "prensa",
-      "titulo": "Descienden los casos de VIH en España, pero preocupan los diagnósticos tardíos",
-      "url": "https://www.diariomedico.com/medicina/enfermedades-infecciosas/descienden-casos-vih-espana-preocupan-diagnosticos-tardios.html",
-      "resumen": "Microbiología y Enfermedades Infecciosas cristinaff@uni… Mar, 01/12/2026 - 15:50 Día Mundial del Sida Los casos de VIH en nuestro país siguen descendiendo: en 2025 se notificaron 3.239 nuevos diagnósticos de VIH (tasa de 6,59 por 100.000 ha",
-      "fecha_legible": "01/12 14:50"
-    },
-    {
-      "fuente": "ConSalud",
-      "categoria": "prensa",
+      "medio": "ConSalud",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
       "titulo": "cantabria | La lista de espera quirúrgica en Cantabria cae en noviembre un 0,6%, el segundo descenso consecutivo",
-      "url": "https://www.consalud.es/autonomias/cantabria/la-lista-de-espera-quirurgica-en-cantabria-cae-en-noviembre-un-06-el-segundo-descenso-consecutivo.html",
       "resumen": "cantabria: La lista de espera quirúrgica en Cantabria cae en noviembre un 0,6%, el segundo descenso consecutivo",
-      "fecha_legible": "01/12 15:36"
+      "enlace": "https://www.consalud.es/autonomias/cantabria/la-lista-de-espera-quirurgica-en-cantabria-cae-en-noviembre-un-06-el-segundo-descenso-consecutivo.html",
+      "timestamp": 1796135773,
+      "fecha": "01/12 15:36"
     },
     {
-      "fuente": "ConSalud",
-      "categoria": "prensa",
+      "medio": "ConSalud",
+      "ambito": "prensa",
+      "area": "Infecciosas y Vacunas",
       "titulo": "política | España registra 3.239 nuevos diagnósticos de VIH en 2025 y casi la mitad se detectan tarde",
-      "url": "https://www.consalud.es/politica/espana-registra-3239-nuevos-diagnosticos-de-vih-en-2025-y-casi-la-mitad-se-detectan-tarde.html",
       "resumen": "política: España registra 3.239 nuevos diagnósticos de VIH en 2025 y casi la mitad se detectan tarde",
-      "fecha_legible": "01/12 15:35"
+      "enlace": "https://www.consalud.es/politica/espana-registra-3239-nuevos-diagnosticos-de-vih-en-2025-y-casi-la-mitad-se-detectan-tarde.html",
+      "timestamp": 1796135712,
+      "fecha": "01/12 15:35"
     },
     {
-      "fuente": "Diario Médico",
-      "categoria": "prensa",
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
       "titulo": "\"Esto no es una negociación. Es un muro\": Madrid y los médicos vuelven a chocar",
-      "url": "https://www.diariomedico.com/medicina/profesion/negociacion-muro-madrid-medicos-vuelven-chocar.html",
-      "resumen": "Profesión Rosalía Sierra Mar, 01/12/2026 - 14:33 Huelga La vuelta a la mesa de negociación entre los médicos y la Consejería de Sanidad de Madrid se ha saldado sin avances . El Comité de Huelga Médica y Facultativa, integrado por Amyts, AME",
-      "fecha_legible": "01/12 13:33"
+      "resumen": "Profesión Rosalía Sierra Mar, 01/12/2026 - 14:33 Huelga La vuelta a la mesa de negociación entre los médicos y la Consejería de Sanidad de Madrid se ha saldado sin avances . El Comité de Huelga Médica y Facultativa, integrado por Amyts,…",
+      "enlace": "https://www.diariomedico.com/medicina/profesion/negociacion-muro-madrid-medicos-vuelven-chocar.html",
+      "timestamp": 1796132035,
+      "fecha": "01/12 14:33"
     },
     {
-      "fuente": "Diario Médico",
-      "categoria": "prensa",
-      "titulo": "\"Esto no es una negociación. Es un muro\": Madrid y los médicos vuelven a chocar",
-      "url": "https://www.diariomedico.com/medicina/profesion/negociacion-muro-madrid-medicos-vuelven-chocar.html",
-      "resumen": "Profesión Rosalía Sierra Mar, 01/12/2026 - 14:33 Huelga La vuelta a la mesa de negociación entre los médicos y la Consejería de Sanidad de Madrid se ha saldado sin avances . El Comité de Huelga Médica y Facultativa, integrado por Amyts, AME",
-      "fecha_legible": "01/12 13:33"
-    },
-    {
-      "fuente": "Agencia SINC",
-      "categoria": "prensa",
+      "medio": "Agencia SINC",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
       "titulo": "Crean bebidas 0,0 con cuerpo, sabor y que ‘rascan’ como las alcohólicas",
-      "url": "https://www.agenciasinc.es/Noticias/crean-bebidas-0-0-con-cuerpo-sabor-y-que-rascan-como-las-alcoholicas",
-      "resumen": "Un equipo de investigadores belgas ha utilizado modelos de aprendizaje automático para descifrar las moléculas que aportan cuerpo, aroma y sensación de calor en la cerveza y el gin tonic. La combinación de compuestos como el glicerol, la pi",
-      "fecha_legible": "01/12 14:20"
+      "resumen": "Un equipo de investigadores belgas ha utilizado modelos de aprendizaje automático para descifrar las moléculas que aportan cuerpo, aroma y sensación de calor en la cerveza y el gin tonic. La combinación de compuestos como el glicerol, la…",
+      "enlace": "https://www.agenciasinc.es/Noticias/crean-bebidas-0-0-con-cuerpo-sabor-y-que-rascan-como-las-alcoholicas",
+      "timestamp": 1796131252,
+      "fecha": "01/12 14:20"
     },
     {
-      "fuente": "Diariofarma",
-      "categoria": "prensa",
+      "medio": "Diariofarma",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
       "titulo": "Europa avala el sexto informe clínico conjunto con senaparib y fija su agenda HTA 2027",
-      "url": "https://diariofarma.com/2026/12/01/europa-avala-el-sexto-informe-clinico-conjunto-con-senaparib-y-fija-su-agenda-hta-2027",
-      "resumen": "Comisión Europea publica su sexto informe clínico conjunto desde la aplicación del Reglamento HTA en enero de 2025, centrado en senaparib. El organismo coordinador europeo también aprobó las actividades previstas para el desarrollo del prog",
-      "fecha_legible": "01/12 13:10"
+      "resumen": "Comisión Europea publica su sexto informe clínico conjunto desde la aplicación del Reglamento HTA en enero de 2025, centrado en senaparib. El organismo coordinador europeo también aprobó las actividades previstas para el desarrollo del…",
+      "enlace": "https://diariofarma.com/2026/12/01/europa-avala-el-sexto-informe-clinico-conjunto-con-senaparib-y-fija-su-agenda-hta-2027",
+      "timestamp": 1796130639,
+      "fecha": "01/12 14:10"
     },
     {
-      "fuente": "ConSalud",
-      "categoria": "prensa",
+      "medio": "ConSalud",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
       "titulo": "pacientes | Semergen reclama criterios claros y equidad en la aplicación de la incapacidad temporal asociada a la menopausia",
-      "url": "https://www.consalud.es/pacientes/semergen-reclama-criterios-claros-y-equidad-en-la-aplicacion-de-la-incapacidad-temporal-asociada-a-la-menopausia.html",
       "resumen": "pacientes: Semergen reclama criterios claros y equidad en la aplicación de la incapacidad temporal asociada a la menopausia",
-      "fecha_legible": "01/12 14:07"
+      "enlace": "https://www.consalud.es/pacientes/semergen-reclama-criterios-claros-y-equidad-en-la-aplicacion-de-la-incapacidad-temporal-asociada-a-la-menopausia.html",
+      "timestamp": 1796130428,
+      "fecha": "01/12 14:07"
     },
     {
-      "fuente": "Gaceta Médica",
-      "categoria": "prensa",
+      "medio": "Gaceta Médica",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
       "titulo": "El Comité de Huelga de Madrid lamenta la «parálisis», mientras la Consejería defiende que sus reinvindicaciones son de ámbito estatal",
-      "url": "https://gacetamedica.com/profesion/madrid-comite-huelga-paralisis-consejeria-sanidad-reinvindicaciones-pertenecen-ambito-estatal/",
       "resumen": "Tras la reunión los médicos reclaman la jornada de 35 horas y guardias al 175%, mientras Sanidad apela al Estatuto Marco e impulsa un plan de 70 millones en complementos",
-      "fecha_legible": "01/12 13:01"
+      "enlace": "https://gacetamedica.com/profesion/madrid-comite-huelga-paralisis-consejeria-sanidad-reinvindicaciones-pertenecen-ambito-estatal/",
+      "timestamp": 1796130084,
+      "fecha": "01/12 14:01"
     },
     {
-      "fuente": "Gaceta Médica",
-      "categoria": "prensa",
+      "medio": "Gaceta Médica",
+      "ambito": "prensa",
+      "area": "Infecciosas y Vacunas",
       "titulo": "La cronicidad de personas con VIH plantea nuevos retos en su abordaje en España",
-      "url": "https://gacetamedica.com/investigacion/cronicidad-personas-vih-retos-abordaje-espana/",
       "resumen": "El porcentaje de personas con VIH mayores de 50 años atendidas en hospitales españoles pasó del 12% en 2004 al 55,4% en 2019, reflejo de la evolución de la infección hacia la cronicidad",
-      "fecha_legible": "01/12 12:55"
+      "enlace": "https://gacetamedica.com/investigacion/cronicidad-personas-vih-retos-abordaje-espana/",
+      "timestamp": 1796129748,
+      "fecha": "01/12 13:55"
     },
     {
-      "fuente": "Gaceta Médica",
-      "categoria": "prensa",
+      "medio": "Gaceta Médica",
+      "ambito": "prensa",
+      "area": "Oncología y Hemato",
       "titulo": "El cáncer de próstata avanza hacia un abordaje más personalizado: los retos de integrar innovación, evidencia y decisiones clínicas",
-      "url": "https://gacetamedica.com/investigacion/cancer-prostata-abordaje-personalizado-retos-innovacion-evidencia-decisiones-clinicas/",
       "resumen": "Se trata del tumor más frecuente en varones en España, con una estimación de 34.833 nuevos casos en 2026",
-      "fecha_legible": "01/12 12:48"
+      "enlace": "https://gacetamedica.com/investigacion/cancer-prostata-abordaje-personalizado-retos-innovacion-evidencia-decisiones-clinicas/",
+      "timestamp": 1796129322,
+      "fecha": "01/12 13:48"
     },
     {
-      "fuente": "Diariofarma",
-      "categoria": "prensa",
+      "medio": "Diariofarma",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
       "titulo": "Galicia somete a información pública su ley para regular la tecnología e IA sanitaria",
-      "url": "https://diariofarma.com/2026/12/01/galicia-somete-a-informacion-publica-su-ley-para-regular-la-tecnologia-e-ia-sanitaria",
-      "resumen": "La Xunta abre hasta el 22 de diciembre el trámite de información pública del anteproyecto de Ley de consolidación e impulso de la transformación dixital del Sistema público de Saúde de Galicia, que regula la robótica, los neurodatos y exige",
-      "fecha_legible": "01/12 12:42"
+      "resumen": "La Xunta abre hasta el 22 de diciembre el trámite de información pública del anteproyecto de Ley de consolidación e impulso de la transformación dixital del Sistema público de Saúde de Galicia, que regula la robótica, los neurodatos y…",
+      "enlace": "https://diariofarma.com/2026/12/01/galicia-somete-a-informacion-publica-su-ley-para-regular-la-tecnologia-e-ia-sanitaria",
+      "timestamp": 1796128941,
+      "fecha": "01/12 13:42"
     },
     {
-      "fuente": "El Global",
-      "categoria": "prensa",
+      "medio": "El Global",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
       "titulo": "La AESGP reclama una aplicación homogénea de la nueva legislación farmacéutica europea: «La verdadera prueba empieza ahora»",
-      "url": "https://elglobalfarma.com/farmacia/autocuidado/aesgp-aplicacion-homogenea-legislacion-farmaceutica-europea/",
       "resumen": "La patronal del autocuidado europea considera necesario contar con un marco regulatorio que proteja la salud pública, a los pacientes y al medioambiente",
-      "fecha_legible": "01/12 12:39"
+      "enlace": "https://elglobalfarma.com/farmacia/autocuidado/aesgp-aplicacion-homogenea-legislacion-farmaceutica-europea/",
+      "timestamp": 1796128757,
+      "fecha": "01/12 13:39"
     },
     {
-      "fuente": "Gaceta Médica",
-      "categoria": "prensa",
+      "medio": "Gaceta Médica",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
       "titulo": "García, sobre la puesta en marcha de la Agencia de Salud Pública: «Estamos trabajando con Aragón para que se materialice»",
-      "url": "https://gacetamedica.com/politica/garcia-puesta-marcha-agencia-salud-publica-aragon/",
       "resumen": "La ministra de Sanidad en funciones asegura que varios de los departamentos que integrará la Agencia ya operan a pleno rendimiento y reivindica el trabajo realizado durante la legislatura",
-      "fecha_legible": "01/12 12:35"
+      "enlace": "https://gacetamedica.com/politica/garcia-puesta-marcha-agencia-salud-publica-aragon/",
+      "timestamp": 1796128552,
+      "fecha": "01/12 13:35"
     },
     {
-      "fuente": "Gaceta Médica",
-      "categoria": "prensa",
+      "medio": "Gaceta Médica",
+      "ambito": "prensa",
+      "area": "Infecciosas y Vacunas",
       "titulo": "España reduce los nuevos diagnósticos de VIH, pero uno de cada dos sigue siendo tardío",
-      "url": "https://gacetamedica.com/politica/vih-espana-diagnostico-tardio-cesida-sanidad/",
       "resumen": "Mónica García reivindica la prevención y la lucha contra el estigma, mientras Cesida reclama al próximo Gobierno la creación de la especialidad de Enfermedades Infecciosas y el acceso universal a la PrEP",
-      "fecha_legible": "01/12 12:22"
+      "enlace": "https://gacetamedica.com/politica/vih-espana-diagnostico-tardio-cesida-sanidad/",
+      "timestamp": 1796127732,
+      "fecha": "01/12 13:22"
     },
     {
-      "fuente": "El Global",
-      "categoria": "prensa",
+      "medio": "El Global",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
       "titulo": "Sanidad publica el listado de medicamentos con deducciones a diciembre",
-      "url": "https://elglobalfarma.com/politica/sanidad-listado-medicamentos-deducciones-diciembre/",
       "resumen": "El documento confirma la continuidad del esquema de financiación de medicamentos del SNS, manteniendo la estructura de tramos de deducción aplicada en periodos anteriores",
-      "fecha_legible": "01/12 12:15"
+      "enlace": "https://elglobalfarma.com/politica/sanidad-listado-medicamentos-deducciones-diciembre/",
+      "timestamp": 1796127303,
+      "fecha": "01/12 13:15"
     },
     {
-      "fuente": "ConSalud",
-      "categoria": "prensa",
+      "medio": "ConSalud",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
       "titulo": "Comunidad Madrid | Madrid recuerda al Comité de Huelga Médica que no puede asumir reivindicaciones de competencia estatal",
-      "url": "https://www.consalud.es/autonomias/c-madrid/madrid-recuerda-al-comite-de-huelga-medica-que-no-puede-asumir-reivindicaciones-de-competencia-estatal.html",
       "resumen": "Comunidad Madrid: Madrid recuerda al Comité de Huelga Médica que no puede asumir reivindicaciones de competencia estatal",
-      "fecha_legible": "01/12 13:14"
+      "enlace": "https://www.consalud.es/autonomias/c-madrid/madrid-recuerda-al-comite-de-huelga-medica-que-no-puede-asumir-reivindicaciones-de-competencia-estatal.html",
+      "timestamp": 1796127261,
+      "fecha": "01/12 13:14"
     },
     {
-      "fuente": "Agencia SINC",
-      "categoria": "prensa",
+      "medio": "Agencia SINC",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
       "titulo": "El periodista de SINC Alberto Payo gana el I Premio Periodístico de Innovación de la Fundación Innovación Bankinter",
-      "url": "https://www.agenciasinc.es/Noticias/el-periodista-de-sinc-alberto-payo-gana-el-i-premio-periodistico-de-innovacion-de-la-fundacion-innovacion-bankinter",
       "resumen": "El galardón, en la categoría de Prensa Impresa y Online, reconoce su reportaje ‘Chatbots y salud mental. ¿Solución accesible o experimento peligroso?’, publicado en la Agencia SINC.",
-      "fecha_legible": "01/12 12:53"
+      "enlace": "https://www.agenciasinc.es/Noticias/el-periodista-de-sinc-alberto-payo-gana-el-i-premio-periodistico-de-innovacion-de-la-fundacion-innovacion-bankinter",
+      "timestamp": 1796126015,
+      "fecha": "01/12 12:53"
     },
     {
-      "fuente": "El Global",
-      "categoria": "prensa",
+      "medio": "El Global",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
       "titulo": "Padilla desgrana la propuesta española para el Biotech Act: «Se pueden articular de manera complementaria incentivos pull y push»",
-      "url": "https://elglobalfarma.com/politica/padilla-propuesta-espanola-biotech-act-incentivos-pull-push/",
       "resumen": "El secretario de Estado de Sanidad en funciones defiende que la respuesta europea no debe limitarse a reaccionar ante iniciativas externas, sino que debe \"moldear proactivamente el atractivo singular de nuestra región\"",
-      "fecha_legible": "01/12 11:28"
+      "enlace": "https://elglobalfarma.com/politica/padilla-propuesta-espanola-biotech-act-incentivos-pull-push/",
+      "timestamp": 1796124498,
+      "fecha": "01/12 12:28"
     },
     {
-      "fuente": "Diario Médico",
-      "categoria": "prensa",
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Cardiología",
       "titulo": "El hipolipemiante semestral inclisirán demuestra eficacia cardiovascular",
-      "url": "https://www.diariomedico.com/farmacia/industria/hipolipemiante-semestral-inclisiran-demuestra-eficacia-cardiovascular.html",
-      "resumen": "Industria Farmacéutica naiarabrocal Mar, 01/12/2026 - 12:24 De Novartis Novartis anuncia resultados preliminares del ensayo de fase III Orion-4, que aporta la primera evidencia de reducción de eventos cardiovasculares con inclisirán ( Leqvi",
-      "fecha_legible": "01/12 11:24"
+      "resumen": "Industria Farmacéutica naiarabrocal Mar, 01/12/2026 - 12:24 De Novartis Novartis anuncia resultados preliminares del ensayo de fase III Orion-4, que aporta la primera evidencia de reducción de eventos cardiovasculares con inclisirán (…",
+      "enlace": "https://www.diariomedico.com/farmacia/industria/hipolipemiante-semestral-inclisiran-demuestra-eficacia-cardiovascular.html",
+      "timestamp": 1796124259,
+      "fecha": "01/12 12:24"
     },
     {
-      "fuente": "Diario Médico",
-      "categoria": "prensa",
-      "titulo": "El hipolipemiante semestral inclisirán demuestra eficacia cardiovascular",
-      "url": "https://www.diariomedico.com/farmacia/industria/hipolipemiante-semestral-inclisiran-demuestra-eficacia-cardiovascular.html",
-      "resumen": "Industria Farmacéutica naiarabrocal Mar, 01/12/2026 - 12:24 De Novartis Novartis anuncia resultados preliminares del ensayo de fase III Orion-4, que aporta la primera evidencia de reducción de eventos cardiovasculares con inclisirán ( Leqvi",
-      "fecha_legible": "01/12 11:24"
-    },
-    {
-      "fuente": "Diario Médico",
-      "categoria": "prensa",
-      "titulo": "El hipolipemiante semestral inclisirán demuestra eficacia cardiovascular",
-      "url": "https://www.diariomedico.com/farmacia/industria/hipolipemiante-semestral-inclisiran-demuestra-eficacia-cardiovascular.html",
-      "resumen": "Industria Farmacéutica naiarabrocal Mar, 01/12/2026 - 12:24 De Novartis Novartis anuncia resultados preliminares del ensayo de fase III Orion-4, que aporta la primera evidencia de reducción de eventos cardiovasculares con inclisirán ( Leqvi",
-      "fecha_legible": "01/12 11:24"
-    },
-    {
-      "fuente": "Diario Médico",
-      "categoria": "prensa",
-      "titulo": "El hipolipemiante semestral inclisirán demuestra eficacia cardiovascular",
-      "url": "https://www.diariomedico.com/farmacia/industria/hipolipemiante-semestral-inclisiran-demuestra-eficacia-cardiovascular.html",
-      "resumen": "Industria Farmacéutica naiarabrocal Mar, 01/12/2026 - 12:24 De Novartis Novartis anuncia resultados preliminares del ensayo de fase III Orion-4, que aporta la primera evidencia de reducción de eventos cardiovasculares con inclisirán ( Leqvi",
-      "fecha_legible": "01/12 11:24"
-    },
-    {
-      "fuente": "Diariofarma",
-      "categoria": "prensa",
+      "medio": "Diariofarma",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
       "titulo": "Padilla detalla la propuesta española para el Biotech Act: coordinar la demanda y retener producción",
-      "url": "https://diariofarma.com/2026/12/01/padilla-detalla-la-propuesta-espanola-para-el-biotech-act-coordinar-la-demanda-y-retener-produccion",
-      "resumen": "El secretario de Estado de Sanidad en funciones, Javier Padilla, expone la propuesta española para el Biotech Act, centrada en crear una herramienta de coordinación de la demanda entre la autorización europea y la financiación nacional de f",
-      "fecha_legible": "01/12 11:14"
+      "resumen": "El secretario de Estado de Sanidad en funciones, Javier Padilla, expone la propuesta española para el Biotech Act, centrada en crear una herramienta de coordinación de la demanda entre la autorización europea y la financiación nacional de…",
+      "enlace": "https://diariofarma.com/2026/12/01/padilla-detalla-la-propuesta-espanola-para-el-biotech-act-coordinar-la-demanda-y-retener-produccion",
+      "timestamp": 1796123695,
+      "fecha": "01/12 12:14"
     },
     {
-      "fuente": "Gaceta Médica",
-      "categoria": "prensa",
+      "medio": "Gaceta Médica",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
       "titulo": "Osakidetza contiene el tiempo medio de espera quirúrgica en 79 días tras las huelgas médicas y fija su recuperación para 2027",
-      "url": "https://gacetamedica.com/politica/osakidetza-tiempo-espera-79-dias-huelgas-medicas-recuperacion-2027/",
       "resumen": "El plan de choque y las derivaciones a centros concertados logran frenar el impacto de los paros de facultativos, situando la demora quirúrgica media en 79,51 días a finales de noviembre de 2026",
-      "fecha_legible": "01/12 11:12"
+      "enlace": "https://gacetamedica.com/politica/osakidetza-tiempo-espera-79-dias-huelgas-medicas-recuperacion-2027/",
+      "timestamp": 1796123579,
+      "fecha": "01/12 12:12"
     },
     {
-      "fuente": "Diariofarma",
-      "categoria": "prensa",
+      "medio": "Diariofarma",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
       "titulo": "El COF de Burgos concede el VII Premio Juan Manuel Reol Tejada a Raquel Martínez",
-      "url": "https://diariofarma.com/2026/12/01/el-cof-de-burgos-concede-el-vii-premio-juan-manuel-reol-tejada-a-raquel-martinez",
       "resumen": "La secretaria general del CGCOF y vicepresidenta de la FIP fue distinguida por su defensa de la farmacia comunitaria y el impulso a proyectos como Nodofarma Asistencial o Cismed.",
-      "fecha_legible": "01/12 11:04"
+      "enlace": "https://diariofarma.com/2026/12/01/el-cof-de-burgos-concede-el-vii-premio-juan-manuel-reol-tejada-a-raquel-martinez",
+      "timestamp": 1796123075,
+      "fecha": "01/12 12:04"
     },
     {
-      "fuente": "Gaceta Médica",
-      "categoria": "prensa",
-      "titulo": "El BOE oficializa el cese de Mónica García, que continuará como ministra de Sanidad en funciones",
-      "url": "https://gacetamedica.com/politica/boe-cese-monica-garcia-ministra-sanidad-funciones/",
-      "resumen": "La titular de Sanidad permanecerá al frente del departamento hasta la toma de posesión del nuevo Gobierno tras las elecciones generales del 29-N",
-      "fecha_legible": "01/12 11:02"
-    },
-    {
-      "fuente": "Diariofarma",
-      "categoria": "prensa",
+      "medio": "Diariofarma",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
       "titulo": "La Aemps publica cuatro nuevos informes de posicionamiento para fármacos oncohematológicos",
-      "url": "https://diariofarma.com/2026/12/01/la-aemps-publica-cuatro-nuevos-informes-de-posicionamiento-para-farmacos-oncohematologicos",
       "resumen": "La Agencia Española de Medicamentos y Productos Sanitarios publicó los IPT de epcoritamab, serplulimab, asciminib y retifanlimab",
-      "fecha_legible": "01/12 10:56"
+      "enlace": "https://diariofarma.com/2026/12/01/la-aemps-publica-cuatro-nuevos-informes-de-posicionamiento-para-farmacos-oncohematologicos",
+      "timestamp": 1796122577,
+      "fecha": "01/12 11:56"
     },
     {
-      "fuente": "El Global",
-      "categoria": "prensa",
+      "medio": "El Global",
+      "ambito": "prensa",
+      "area": "Respiratorio",
       "titulo": "La Fundación Real Madrid y GSK renuevan su alianza para impulsar la salud, la inclusión y el deporte",
-      "url": "https://elglobalfarma.com/industria/fundacion-real-madrid-gsk-alianza-salud-inclusion-deporte/",
       "resumen": "Esta colaboración lleva desde 2018 apoyando proyectos relacionados con el deporte adaptado para niños y niñas con afecciones respiratorias y enfermedades neuromusculares",
-      "fecha_legible": "01/12 10:50"
+      "enlace": "https://elglobalfarma.com/industria/fundacion-real-madrid-gsk-alianza-salud-inclusion-deporte/",
+      "timestamp": 1796122214,
+      "fecha": "01/12 11:50"
     },
     {
-      "fuente": "Diariofarma",
-      "categoria": "prensa",
+      "medio": "Diariofarma",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
       "titulo": "Farmacia hospitalaria aborda la huella ambiental del medicamento y compra verde",
-      "url": "https://diariofarma.com/2026/12/01/farmacia-hospitalaria-aborda-la-huella-ambiental-del-medicamento-y-la-compra-verde",
-      "resumen": "Especialistas de la SEFH analizaron la huella de carbono de los medicamentos, la segregación de residuos hospitalarios y la inclusión de cláusulas ambientales en los procesos de compra pública para reducir el impacto ecológico del sector sa",
-      "fecha_legible": "01/12 10:44"
+      "resumen": "Especialistas de la SEFH analizaron la huella de carbono de los medicamentos, la segregación de residuos hospitalarios y la inclusión de cláusulas ambientales en los procesos de compra pública para reducir el impacto ecológico del sector…",
+      "enlace": "https://diariofarma.com/2026/12/01/farmacia-hospitalaria-aborda-la-huella-ambiental-del-medicamento-y-la-compra-verde",
+      "timestamp": 1796121890,
+      "fecha": "01/12 11:44"
     },
     {
-      "fuente": "Gaceta Médica",
-      "categoria": "prensa",
-      "titulo": "Galicia inicia la tramitación de la Ley de transformación digital de la salud para regular el uso de datos en investigación y tecnología médica",
-      "url": "https://gacetamedica.com/politica/galicia-tramitacion-ley-transformacion-digital-salud-regular-uso-datos-investigacion-tecnologia-medica/",
-      "resumen": "El Gobierno autonómico abre a trámite público el anteproyecto normativo que regulará el 'internet de los cuerpos', la robótica y la inteligencia artificial, garantizando la supervisión humana en el ámbito clínico y reforzando la protección ",
-      "fecha_legible": "01/12 10:41"
-    },
-    {
-      "fuente": "Agencia SINC",
-      "categoria": "prensa",
+      "medio": "Agencia SINC",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
       "titulo": "¿Dónde habrá más polen? Desarrollan un modelo para predecir su concentración en España",
-      "url": "https://www.agenciasinc.es/Noticias/donde-habra-mas-polen-desarrollan-un-modelo-para-predecir-su-concentracion-en-espana",
-      "resumen": "Un estudio liderado por la Universidad Politécnica de Madrid crea una herramienta que combina información meteorológica, vegetación y ciclos de floración para estimar la emisión y concentración de los principales tipos de polen alergénico e",
-      "fecha_legible": "01/12 11:37"
+      "resumen": "Un estudio liderado por la Universidad Politécnica de Madrid crea una herramienta que combina información meteorológica, vegetación y ciclos de floración para estimar la emisión y concentración de los principales tipos de polen alergénico…",
+      "enlace": "https://www.agenciasinc.es/Noticias/donde-habra-mas-polen-desarrollan-un-modelo-para-predecir-su-concentracion-en-espana",
+      "timestamp": 1796121474,
+      "fecha": "01/12 11:37"
     },
     {
-      "fuente": "El Global",
-      "categoria": "prensa",
+      "medio": "El Global",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
       "titulo": "La AEMPS publica una nueva ronda de IPT: consulta aquí los últimos cuatro informes",
-      "url": "https://elglobalfarma.com/politica/aemps-nueva-ronda-ipt-consulta-cuatro-informes/",
       "resumen": "El organismo revela los informes de Tepkinly (AbbVie), Hetronifly (Accord Healthcare), Scemblix (Novartis) y Zynyz (Incyte Biosciences)",
-      "fecha_legible": "01/12 09:53"
+      "enlace": "https://elglobalfarma.com/politica/aemps-nueva-ronda-ipt-consulta-cuatro-informes/",
+      "timestamp": 1796118789,
+      "fecha": "01/12 10:53"
     },
     {
-      "fuente": "Agencia SINC",
-      "categoria": "prensa",
+      "medio": "Agencia SINC",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
       "titulo": "Más de 4 000 especies animales afrontarán temperaturas récord durante El Niño",
-      "url": "https://www.agenciasinc.es/Noticias/mas-de-4-000-especies-animales-afrontaran-temperaturas-record-durante-el-nino",
       "resumen": "Un estudio internacional anticipa las especies y regiones que podrían quedar más expuestas al calor extremo durante este fenómeno climático que se extenderá hasta 2027, y que ha sido intensificado por el calentamiento global.",
-      "fecha_legible": "01/12 10:49"
+      "enlace": "https://www.agenciasinc.es/Noticias/mas-de-4-000-especies-animales-afrontaran-temperaturas-record-durante-el-nino",
+      "timestamp": 1796118568,
+      "fecha": "01/12 10:49"
     },
     {
-      "fuente": "Diario Médico",
-      "categoria": "prensa",
-      "titulo": "La memoria emocional ofrece pistas sobre la respuesta al tratamiento antidepresivo",
-      "url": "https://www.diariomedico.com/medicina/psiquiatria/memoria-emocional-ofrece-pistas-respuesta-tratamiento-antidepresivo.html",
-      "resumen": "Psiquiatría naiarabrocal Mar, 01/12/2026 - 09:57 'Translational Psychiatry' Prescribir un antidepresivo que resulte eficaz y presente una tolerabilidad aceptable implica con frecuencia un proceso de ensayo y error . Algunos medicamentos fun",
-      "fecha_legible": "01/12 08:57"
-    },
-    {
-      "fuente": "El Global",
-      "categoria": "prensa",
+      "medio": "El Global",
+      "ambito": "prensa",
+      "area": "Cardiología",
       "titulo": "Las novedades terapéuticas en obesidad, control lipídico y vacunación cambian el abordaje del riesgo cardiovascular",
-      "url": "https://elglobalfarma.com/industria/novedades-terapeuticas-obesidad-cardiologia-vacunacion-abordaje-riesgo-cardiovascular/",
-      "resumen": "La jornada 'Avances en Riesgo Cardiovascular: Innovación y estrategias para su prevención', organizada por Fundamed con el apoyo de Sanofi y Lilly, aborda la incorporación de los avances científicos y terapéuticos a las políticas de prevenc",
-      "fecha_legible": "01/12 08:54"
+      "resumen": "La jornada 'Avances en Riesgo Cardiovascular: Innovación y estrategias para su prevención', organizada por Fundamed con el apoyo de Sanofi y Lilly, aborda la incorporación de los avances científicos y terapéuticos a las políticas de…",
+      "enlace": "https://elglobalfarma.com/industria/novedades-terapeuticas-obesidad-cardiologia-vacunacion-abordaje-riesgo-cardiovascular/",
+      "timestamp": 1796115290,
+      "fecha": "01/12 09:54"
     },
     {
-      "fuente": "El Global",
-      "categoria": "prensa",
-      "titulo": "El COF de Burgos concede el VII Premio Juan Manuel Reol a Raquel Martínez",
-      "url": "https://elglobalfarma.com/farmacia/cof-burgos-concede-vii-premio-juan-manuel-reol-raquel-martinez/",
-      "resumen": "El reconocimiento distingue su trayectoria en la Organización Farmacéutica Colegial y su contribución al desarrollo y la defensa de la farmacia",
-      "fecha_legible": "01/12 08:46"
-    },
-    {
-      "fuente": "El Global",
-      "categoria": "prensa",
-      "titulo": "Acuerdo en el convenio de farmacia: ¿cuáles son los siguientes pasos?",
-      "url": "https://elglobalfarma.com/farmacia/acuerdo-convenio-farmacia-siguientes-pasos/",
-      "resumen": "El preacuerdo alcanzado por FEFE, FEFANE, CCOO y UGT abre la fase de redacción y formalización del XXVI Convenio Colectivo Estatal de Oficinas de Farmacia",
-      "fecha_legible": "01/12 08:20"
-    },
-    {
-      "fuente": "Agencia SINC",
-      "categoria": "prensa",
+      "medio": "Agencia SINC",
+      "ambito": "prensa",
+      "area": "Infecciosas y Vacunas",
       "titulo": "El diagnóstico tardío del VIH acelera el envejecimiento celular",
-      "url": "https://www.agenciasinc.es/Noticias/el-diagnostico-tardio-del-vih-acelera-el-envejecimiento-celular",
-      "resumen": "Según una investigación liderada por el Hospital Clínic de Barcelona, la infección por VIH refuerza la senescencia celular, especialmente en personas diagnosticadas en fases avanzadas. En el mundo, 41 millones de personas viven con el virus",
-      "fecha_legible": "01/12 00:10"
+      "resumen": "Según una investigación liderada por el Hospital Clínic de Barcelona, la infección por VIH refuerza la senescencia celular, especialmente en personas diagnosticadas en fases avanzadas. En el mundo, 41 millones de personas viven con el…",
+      "enlace": "https://www.agenciasinc.es/Noticias/el-diagnostico-tardio-del-vih-acelera-el-envejecimiento-celular",
+      "timestamp": 1796080209,
+      "fecha": "01/12 00:10"
     },
     {
-      "fuente": "Ministerio de Sanidad",
-      "categoria": "regulacion",
-      "titulo": "Descienden los nuevos diagnósticos de VIH, pero aumenta la detección tardía",
-      "url": "https://www.sanidad.gob.es/gabinete/notasPrensa.do?metodo=detalle&id=7016",
-      "resumen": "El informe, elaborado por el ISCIII, recoge 3.239 nuevos diagnósticos en 2025 y una tendencia descendente desde 2013; la detección tardía afectó al 49,9% de las personas diagnosticadas. La transmisión sexual representó el 74,7% de los nuevo",
-      "fecha_legible": "30/11 23:00"
-    },
-    {
-      "fuente": "AEMPS",
-      "categoria": "regulacion",
-      "titulo": "La AEMPS retira todas las fórmulas magistrales estériles elaboradas por una oficina de farmacia en Valencia",
-      "url": "https://www.aemps.gob.es/informa/la-aemps-retira-todas-las-formulas-magistrales-esteriles-elaboradas-por-una-oficina-de-farmacia-en-valencia/",
-      "resumen": "Generar pdf Fecha de publicación: 30 de noviembre de 2026 Categoría: medicamentos de uso humano, defectos de calidad Referencia: ICM (CONT), 13/2026 La Agencia ha ordenado la retirada de todas las fórmulas magistrales estériles elaboradas p",
-      "fecha_legible": "30/11 15:54"
-    },
-    {
-      "fuente": "Agencia SINC",
-      "categoria": "prensa",
+      "medio": "Agencia SINC",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
       "titulo": "Descubren que ciertas estructuras alternativas del ADN son más abundantes de lo esperado en el genoma humano",
-      "url": "https://www.agenciasinc.es/Noticias/descubren-que-ciertas-estructuras-alternativas-del-adn-son-mas-abundantes-de-lo-esperado-en-el-genoma-humano",
-      "resumen": "Una investigación del Consejo Superior de Investigaciones Científicas (CSIC) revela que determinadas secuencias capaces de adoptar configuraciones distintas de la doble hélice son hasta 45 veces más frecuentes de lo que cabría esperar por a",
-      "fecha_legible": "30/11 13:59"
+      "resumen": "Una investigación del Consejo Superior de Investigaciones Científicas (CSIC) revela que determinadas secuencias capaces de adoptar configuraciones distintas de la doble hélice son hasta 45 veces más frecuentes de lo que cabría esperar por…",
+      "enlace": "https://www.agenciasinc.es/Noticias/descubren-que-ciertas-estructuras-alternativas-del-adn-son-mas-abundantes-de-lo-esperado-en-el-genoma-humano",
+      "timestamp": 1796043541,
+      "fecha": "30/11 13:59"
     },
     {
-      "fuente": "Agencia SINC",
-      "categoria": "prensa",
+      "medio": "Agencia SINC",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
       "titulo": "Sin la vida marina, el CO₂ atmosférico sería hasta un 65 % mayor en 2100",
-      "url": "https://www.agenciasinc.es/Noticias/sin-la-vida-marina-el-co-atmosferico-seria-hasta-un-65-mayor-en-2100",
-      "resumen": "Una investigación del Instituto de Ciencia y Tecnología Ambientales de la Universitat Autònoma de Barcelona (ICTA-UAB) pone de relieve el papel fundamental de los organismos oceánicos en la regulación del clima global y su capacidad para am",
-      "fecha_legible": "30/11 12:10"
+      "resumen": "Una investigación del Instituto de Ciencia y Tecnología Ambientales de la Universitat Autònoma de Barcelona (ICTA-UAB) pone de relieve el papel fundamental de los organismos oceánicos en la regulación del clima global y su capacidad para…",
+      "enlace": "https://www.agenciasinc.es/Noticias/sin-la-vida-marina-el-co-atmosferico-seria-hasta-un-65-mayor-en-2100",
+      "timestamp": 1796037008,
+      "fecha": "30/11 12:10"
     },
     {
-      "fuente": "Agencia SINC",
-      "categoria": "prensa",
+      "medio": "Agencia SINC",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
       "titulo": "Los estorninos forman parejas antes de criar, lo que demuestra una estructura social compleja",
-      "url": "https://www.agenciasinc.es/Noticias/los-estorninos-forman-parejas-antes-de-criar-lo-que-demuestra-una-estructura-social-compleja",
-      "resumen": "Un estudio liderado por el Museo Nacional de Ciencias Naturales muestra que estas aves se emparejan durante el invierno, antes de la época de cría, y suelen mantenerse de un año a otro. Los resultados revelan la importancia de estas relacio",
-      "fecha_legible": "30/11 11:52"
+      "resumen": "Un estudio liderado por el Museo Nacional de Ciencias Naturales muestra que estas aves se emparejan durante el invierno, antes de la época de cría, y suelen mantenerse de un año a otro. Los resultados revelan la importancia de estas…",
+      "enlace": "https://www.agenciasinc.es/Noticias/los-estorninos-forman-parejas-antes-de-criar-lo-que-demuestra-una-estructura-social-compleja",
+      "timestamp": 1796035924,
+      "fecha": "30/11 11:52"
     },
     {
-      "fuente": "AEMPS",
-      "categoria": "regulacion",
-      "titulo": "La AEMPS informa sobre un posible riesgo de complicaciones neurológicas graves con sevoflurano en pacientes con ascendencia venezolana por línea materna",
-      "url": "https://www.aemps.gob.es/informa/la-aemps-informa-sobre-un-posible-riesgo-de-complicaciones-neurologicas-graves-con-sevoflurano-en-pacientes-con-ascendencia-venezolana-por-linea-materna/",
-      "resumen": "Generar PDF Fecha de publicación: 30 de noviembre de 2026 Categoría: medicamentos de uso humano, seguridad Referencia: MUH(FV), 05/2026 Se han notificado casos aislados de complicaciones neurológicas graves tras la exposición a este anestés",
-      "fecha_legible": "30/11 08:00"
-    },
-    {
-      "fuente": "Agencia SINC",
-      "categoria": "prensa",
+      "medio": "Agencia SINC",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
       "titulo": "Así es como la interocepción regula los ‘nervios’ durante las elecciones",
-      "url": "https://www.agenciasinc.es/Noticias/asi-es-como-la-interocepcion-regula-los-nervios-durante-las-elecciones",
-      "resumen": "La interocepción es un sentido que nos permite entender las sensaciones de nuestro organismo, una habilidad que un estudio reciente propone como beneficiosa contra las posibles consecuencias en la salud física y emocional de los votantes du",
-      "fecha_legible": "30/11 08:40"
+      "resumen": "La interocepción es un sentido que nos permite entender las sensaciones de nuestro organismo, una habilidad que un estudio reciente propone como beneficiosa contra las posibles consecuencias en la salud física y emocional de los votantes…",
+      "enlace": "https://www.agenciasinc.es/Noticias/asi-es-como-la-interocepcion-regula-los-nervios-durante-las-elecciones",
+      "timestamp": 1796024404,
+      "fecha": "30/11 08:40"
     },
     {
-      "fuente": "Ministerio de Sanidad",
-      "categoria": "regulacion",
-      "titulo": "Sanidad activa el plan de prevención frente al frío con avisos sobre los riesgos para la salud",
-      "url": "https://www.sanidad.gob.es/gabinete/notasPrensa.do?metodo=detalle&id=7015",
-      "resumen": "El Plan Nacional de Actuaciones Preventivas por Bajas Temperaturas 2026-2027, que se pone en marcha este martes, establece cuatro niveles de riesgo en función de las temperaturas previstas y su impacto en la salud. Los umbrales de temperatu",
-      "fecha_legible": "29/11 23:00"
-    },
-    {
-      "fuente": "EMA",
-      "categoria": "regulacion",
+      "medio": "EMA",
+      "ambito": "regulacion",
+      "area": "Infecciosas y Vacunas",
       "titulo": "Executive Director speech at European media workshop on vaccines",
-      "url": "https://www.ema.europa.eu/en/news/executive-director-speech-european-media-workshop-vaccines",
       "resumen": "Amsterdam, 28 October 2026Check against delivery (The published text is based on the prepared speech. Minor differences may have occurred during delivery)Thank you for joining…",
-      "fecha_legible": "27/11 15:00"
+      "enlace": "https://www.ema.europa.eu/en/news/executive-director-speech-european-media-workshop-vaccines",
+      "timestamp": 1795788000,
+      "fecha": "27/11 15:00"
     },
     {
-      "fuente": "AEMPS",
-      "categoria": "regulacion",
-      "titulo": "Boletín sobre Seguridad de Medicamentos de Uso Humano. Octubre de 2026",
-      "url": "https://www.aemps.gob.es/informa/boletin-sobre-seguridad-de-medicamentos-de-uso-humano-octubre-de-2026/",
-      "resumen": "Fecha de publicación: 27 de noviembre de 2026NIPO: 134-24-010-2 Actualización del 01 de diciembre de 2026: por error de la Agencia Española de Medicamentos y Productos Sanitarios (AEMPS) se ha corregido el texto la sección del principio act",
-      "fecha_legible": "27/11 13:37"
-    },
-    {
-      "fuente": "AEMPS",
-      "categoria": "regulacion",
-      "titulo": "La AEMPS informa de la finalización del periodo transitorio para realizar las comunicaciones de comercialización en RECOPS y actualiza la información para los agentes económicos",
-      "url": "https://www.aemps.gob.es/informa/la-aemps-informa-de-la-finalizacion-del-periodo-transitorio-para-realizar-las-comunicaciones-de-comercializacion-en-recops-y-actualiza-la-informacion-para-los-agentes-economicos/",
-      "resumen": "Generar PDF Fecha de publicación: 27 de noviembre de 2026 Categoría: productos sanitarios Referencia: PS, 50/2026 El 28 de noviembre de 2026 finaliza el periodo transitorio para realizar las comunicaciones de comercialización en RECOPS, de ",
-      "fecha_legible": "27/11 13:14"
-    },
-    {
-      "fuente": "EMA",
-      "categoria": "regulacion",
+      "medio": "EMA",
+      "ambito": "regulacion",
+      "area": "Otros / Gestión",
       "titulo": "Meeting highlights from the Pharmacovigilance Risk Assessment Committee (PRAC) 23-26 November 2026",
-      "url": "https://www.ema.europa.eu/en/news/meeting-highlights-pharmacovigilance-risk-assessment-committee-prac-23-26-november-2026",
-      "resumen": "At its monthly meeting, EMA’s safety committee (PRAC) carried out its broad range of responsibilities to manage the safety of medicines, including the assessment of safety…, Agenda Agenda of PRAC meeting 23-26 November 2026Draft Reference n",
-      "fecha_legible": "27/11 12:00"
+      "resumen": "At its monthly meeting, EMA’s safety committee (PRAC) carried out its broad range of responsibilities to manage the safety of medicines, including the assessment of safety…, Agenda Agenda of PRAC meeting 23-26 November 2026Draft Reference…",
+      "enlace": "https://www.ema.europa.eu/en/news/meeting-highlights-pharmacovigilance-risk-assessment-committee-prac-23-26-november-2026",
+      "timestamp": 1795777200,
+      "fecha": "27/11 12:00"
     },
     {
-      "fuente": "EMA",
-      "categoria": "regulacion",
+      "medio": "EMA",
+      "ambito": "regulacion",
+      "area": "Endocrino y Metab.",
       "titulo": "Use of GLP-1 medicines shifts towards obesity treatment in Europe, new study shows",
-      "url": "https://www.ema.europa.eu/en/news/use-glp-1-medicines-shifts-towards-obesity-treatment-europe-new-study-shows",
       "resumen": "A large European real-world evidence study has shown that the use of GLP-1 medicines has changed substantially over the past decade. Originally authorised for type 2 diabetes,…",
-      "fecha_legible": "27/11 11:33"
+      "enlace": "https://www.ema.europa.eu/en/news/use-glp-1-medicines-shifts-towards-obesity-treatment-europe-new-study-shows",
+      "timestamp": 1795775580,
+      "fecha": "27/11 11:33"
     },
     {
-      "fuente": "AEMPS",
-      "categoria": "regulacion",
-      "titulo": "La AEMPS publica el Informe Anual del CODI-VET sobre Vacíos Terapéuticos",
-      "url": "https://www.aemps.gob.es/informa/la-aemps-publica-el-informe-anual-del-codi-vet-sobre-vacios-terapeuticos-3/",
-      "resumen": "Generar PDF Fecha de publicación: 27 de noviembre de 2026 Categoría: medicamentos veterinarios, CODI VET Referencia: MVET (CODI VET), 02/2026 El objetivo del documento es identificar los principales vacíos terapéuticos en las distintas espe",
-      "fecha_legible": "27/11 08:07"
+      "medio": "FDA (EE.UU.)",
+      "ambito": "internacional",
+      "area": "Enf. Raras",
+      "titulo": "FDA Approves First Treatment for Limb-Girdle Muscular Dystrophy Type 2I/R9",
+      "resumen": "The U.S. Food and Drug Administration today approved the first medicine for treating limb-girdle muscular dystrophy type 2I/R9 (LGMD2I/R9), a rare inherited muscle disease, for adults and pediatric patients weighing at least 30 kg.",
+      "enlace": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-limb-girdle-muscular-dystrophy-type-2ir9",
+      "timestamp": 1795458308,
+      "fecha": "23/11 19:25"
     },
     {
-      "fuente": "Ministerio de Sanidad",
-      "categoria": "regulacion",
-      "titulo": "La leche humana donada permitió tratar a 4.738 recién nacidos en 2025",
-      "url": "https://www.sanidad.gob.es/gabinete/notasPrensa.do?metodo=detalle&id=7014",
-      "resumen": "El pasado año, 2.930 mujeres donaron leche materna y se registraron 14.624 litros en los 22 bancos de leche activos en España. La memoria de actividad de la ONT recoge por primera vez datos de actividad de leche humana donada y de microbiot",
-      "fecha_legible": "26/11 23:00"
+      "medio": "FDA (EE.UU.)",
+      "ambito": "internacional",
+      "area": "Oncología y Hemato",
+      "titulo": "FDA Approves First New Hormone Therapy for Early-Stage Breast Cancer in More Than 20 Years",
+      "resumen": "The FDA today approved Wilserdly (giredestrant), used alone after surgery in adults with estrogen receptor–positive, HER2-negative breast cancer — the most common subtype of the disease.",
+      "enlace": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-new-hormone-therapy-early-stage-breast-cancer-more-20-years",
+      "timestamp": 1795449337,
+      "fecha": "23/11 16:55"
     },
     {
-      "fuente": "AEMPS",
-      "categoria": "regulacion",
-      "titulo": "La AEMPS informa de la retirada de un lote del medicamento veterinario Camdolor 20mg/ml solución inyectable para bovino, porcino y caballos",
-      "url": "https://www.aemps.gob.es/informa/la-aemps-informa-de-la-retirada-de-un-lote-del-medicamento-veterinario-camdolor-20mg-ml-solucion-inyectable-para-bovino-porcino-y-caballos/",
-      "resumen": "Generar pdf Fecha de publicación: 26 de noviembre de 2026 Categoría: medicamentos veterinarios, defectos de calidad Referencia: Alerta VDC, 05/2026 La retirada se ha producido tras la detección de una deficiencia en el sistema de cierre El ",
-      "fecha_legible": "26/11 15:45"
+      "medio": "FDA (EE.UU.)",
+      "ambito": "internacional",
+      "area": "Neurología",
+      "titulo": "FDA Approves First Drug to Treat Neurological Symptoms of Type 3 Gaucher Disease",
+      "resumen": "FDA today approved Infilbray (venglustat) tablets, the first treatment for the neurological symptoms of Type 3 Gaucher disease (GD3) in adults and pediatric patients weighing at least 15 kg (approximately 33 pounds).",
+      "enlace": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-drug-treat-neurological-symptoms-type-3-gaucher-disease",
+      "timestamp": 1795029206,
+      "fecha": "18/11 20:13"
     },
     {
-      "fuente": "AEMPS",
-      "categoria": "regulacion",
-      "titulo": "CAMDOLOR 20 MG/ML SOLUCION INYECTABLE PARA BOVINO PORCINO Y CABALLOS (3841 ESP)",
-      "url": "https://www.aemps.gob.es/informa/camdolor-20-mg-ml-solucion-inyectable-para-bovino-porcino-y-caballos-3841-esp/",
-      "resumen": "Formato pdf Fecha de publicación: 26 de noviembre de 2026 Referencia: DMV/MMJ Nº de Alerta: VDC 05/2026 Fecha: 26.11.2026 Productos: CAMDOLOR 20 MG/ML SOLUCION INYECTABLE PARA BOVINO PORCINO Y CABALLOS (3841 ESP) Nombre del Medicamento Vete",
-      "fecha_legible": "26/11 15:45"
+      "medio": "FDA (EE.UU.)",
+      "ambito": "internacional",
+      "area": "Otros / Gestión",
+      "titulo": "FDA Launches the Global Reliance Disclosure Program to Expand Patient Access to Medicines Worldwide",
+      "resumen": "FDA today announced the Global Reliance Disclosure Program (GRDP), a landmark initiative that will fundamentally transform how the FDA's regulatory drug and biologic approval decisions are leveraged by health authorities around the world.",
+      "enlace": "http://www.fda.gov/news-events/press-announcements/fda-launches-global-reliance-disclosure-program-expand-patient-access-medicines-worldwide",
+      "timestamp": 1794947536,
+      "fecha": "17/11 21:32"
     },
     {
-      "fuente": "AEMPS",
-      "categoria": "regulacion",
-      "titulo": "La AEMPS informa de un problema en la aplicación para la diabetes MiniMed Go en dispositivos Android 15 que afecta a las alertas sonoras",
-      "url": "https://www.aemps.gob.es/informa/la-aemps-informa-de-un-problema-en-la-aplicacion-para-la-diabetes-minimed-go-en-dispositivos-android-15-que-afecta-a-las-alertas-sonoras/",
-      "resumen": "Generar PDF Fecha de publicación: 26 de noviembre de 2026 Categoría: productos sanitarios/seguridad Referencia: PS, 49/2026 Este hecho podría provocar que las personas usuarias no adviertan a tiempo un evento relacionado con la glucosa, pos",
-      "fecha_legible": "26/11 09:52"
+      "medio": "FDA (EE.UU.)",
+      "ambito": "internacional",
+      "area": "Otros / Gestión",
+      "titulo": "FDA Approves First Drug Shown to Help Patients with Infantile-Onset Niemann-Pick Disease Type C Live Longer",
+      "resumen": "FDA approved Lembaz (adrabetadex) injection, the first treatment shown to help people with a severe form of Niemann-Pick disease type C (NPC) live longer.",
+      "enlace": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-drug-shown-help-patients-infantile-onset-niemann-pick-disease-type-c-live-longer",
+      "timestamp": 1794942922,
+      "fecha": "17/11 20:15"
     },
     {
-      "fuente": "Ministerio de Sanidad",
-      "categoria": "regulacion",
-      "titulo": "Sanidad analiza el impacto de la vivienda en la salud de la población",
-      "url": "https://www.sanidad.gob.es/gabinete/notasPrensa.do?metodo=detalle&id=7013",
-      "resumen": "El informe revisa la evidencia sobre cuatro dimensiones residenciales: el coste, las condiciones de la vivienda, la estabilidad y el entorno residencial. Las condiciones de la vivienda y la inseguridad residencial se relacionan con problema",
-      "fecha_legible": "25/11 23:00"
-    },
-    {
-      "fuente": "AEMPS",
-      "categoria": "regulacion",
-      "titulo": "La AEMPS actualiza las condiciones de autorización de formatos para dispensación fraccionada de medicamentos veterinarios",
-      "url": "https://www.aemps.gob.es/informa/la-aemps-actualiza-las-condiciones-de-autorizacion-de-formatos-para-dispensacion-fraccionada-de-medicamentos-veterinarios/",
-      "resumen": "Generar pdf Fecha de publicación: 25 de noviembre de 2026 Categoría: medicamentos veterinarios Referencia: MVET, 14/2026 La actualización adecua los requisitos regulatorios de la dispensación fraccionada a las necesidades de los medicamento",
-      "fecha_legible": "25/11 11:30"
-    },
-    {
-      "fuente": "AEMPS",
-      "categoria": "regulacion",
-      "titulo": "Aprobado el nuevo estatuto de la AEMPS que refuerza la estructura de la Agencia y la adapta a las necesidades actuales",
-      "url": "https://www.aemps.gob.es/informa/aprobado-el-nuevo-estatuto-de-la-aemps-que-refuerza-la-estructura-de-la-agencia-y-la-adaptar-a-las-necesidades-actuales/",
-      "resumen": "Generar PDF Fecha de publicación: 24 de noviembre de 2026 Categoría: la AEMPS Referencia: AEMPS, 36/2026 El real decreto adapta el régimen de la AEMPS a la normativa actual convirtiéndola en agencia estatal y dotándola de una estructura org",
-      "fecha_legible": "24/11 13:45"
-    },
-    {
-      "fuente": "Ministerio de Sanidad",
-      "categoria": "regulacion",
-      "titulo": "España registró 107.824 abortos en 2025, un 1,6% más que el año anterior",
-      "url": "https://www.sanidad.gob.es/gabinete/notasPrensa.do?metodo=detalle&id=7012",
-      "resumen": "La tasa se situó en 12,48 Interrupciones Voluntarias del Embarazo por cada 1.000 mujeres de 15 a 44 años, el valor más alto de la serie de la última década. El 93,4% de las intervenciones se realizó a petición de la mujer; el 6,6% restante ",
-      "fecha_legible": "23/11 23:00"
-    },
-    {
-      "fuente": "Ministerio de Sanidad",
-      "categoria": "regulacion",
-      "titulo": "El 22% de los abortos se realizaron en centros públicos en 2025, frente al 14,3% de 2019",
-      "url": "https://www.sanidad.gob.es/gabinete/notasPrensa.do?metodo=detalle&id=7011",
-      "resumen": "El Ministerio de Sanidad publica la segunda edición del informe Situación del aborto en la sanidad pública , que analiza la evolución de la interrupción voluntaria del embarazo (IVE) y las diferencias territoriales en el acceso a esta prest",
-      "fecha_legible": "23/11 23:00"
-    },
-    {
-      "fuente": "Ministerio de Sanidad",
-      "categoria": "regulacion",
-      "titulo": "El Gobierno aprueba el Plan Estatal de Preparación y Respuesta frente a amenazas graves para la salud",
-      "url": "https://www.sanidad.gob.es/gabinete/notasPrensa.do?metodo=detalle&id=7010",
-      "resumen": "El plan establece mecanismos de coordinación, capacidades y recursos para anticipar y responder ante emergencias sanitarias de origen biológico, químico, ambiental, nuclear, radiológico o de origen desconocido. La declaración de una Emergen",
-      "fecha_legible": "23/11 23:00"
-    },
-    {
-      "fuente": "Ministerio de Sanidad",
-      "categoria": "regulacion",
-      "titulo": "Aprobado el nuevo Estatuto de la Agencia Española de Medicamentos y Productos Sanitarios (AEMPS)",
-      "url": "https://www.sanidad.gob.es/gabinete/notasPrensa.do?metodo=detalle&id=7009",
-      "resumen": "El real decreto adapta el régimen de la AEMPS a la Ley 40/2015, crea una Dirección Adjunta y un Departamento de Tecnologías de la Información, reorganiza sus comités e incorpora nuevas competencias sobre disponibilidad de medicamentos y med",
-      "fecha_legible": "23/11 23:00"
-    },
-    {
-      "fuente": "Ministerio de Sanidad",
-      "categoria": "regulacion",
-      "titulo": "La obesidad infantil afecta a cerca del 11% de los menores más desfavorecidos, tres veces más que en los grupos favorecidos",
-      "url": "https://www.sanidad.gob.es/gabinete/notasPrensa.do?metodo=detalle&id=7008",
-      "resumen": "La Encuesta de Salud de España 2025 sitúa la prevalencia de obesidad entre los 2 y los 17 años en el 7,6%, una cifra similar a la registrada en 2023 (7,1%) e inferior a la de 2017 (10,3%). La Revista Española de Salud Pública publica un mon",
-      "fecha_legible": "19/11 23:00"
-    },
-    {
-      "fuente": "Ministerio de Sanidad",
-      "categoria": "regulacion",
-      "titulo": "El patriarcado también pasa factura a la salud de los hombres",
-      "url": "https://www.sanidad.gob.es/gabinete/notasPrensa.do?metodo=detalle&id=7007",
-      "resumen": "Sanidad ha publicado el informe Masculinidad y salud: un análisis de la salud de los hombres en España , que examina su esperanza de vida, estado de salud y relación con el sistema sanitario desde una perspectiva de género y equidad. Según ",
-      "fecha_legible": "18/11 23:00"
-    },
-    {
-      "fuente": "EMA",
-      "categoria": "regulacion",
+      "medio": "EMA",
+      "ambito": "regulacion",
+      "area": "Infecciosas y Vacunas",
       "titulo": "EU recommendations for 2026/2027 seasonal flu vaccine composition",
-      "url": "https://www.ema.europa.eu/en/news/eu-recommendations-2026-2027-seasonal-flu-vaccine-composition",
       "resumen": "The recommendations were updated and published on the following dates: 17 November 2026: to include a recommendation for mRNA (nucleic acid) influenza vaccines. Annex I…",
-      "fecha_legible": "17/11 14:00"
+      "enlace": "https://www.ema.europa.eu/en/news/eu-recommendations-2026-2027-seasonal-flu-vaccine-composition",
+      "timestamp": 1794920400,
+      "fecha": "17/11 14:00"
     },
     {
-      "fuente": "EMA",
-      "categoria": "regulacion",
+      "medio": "EMA",
+      "ambito": "regulacion",
+      "area": "Otros / Gestión",
       "titulo": "Meeting highlights from the Committee for Medicinal Products for Human Use (CHMP) 9-12 November 2026",
-      "url": "https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-9-12-november-2026",
-      "resumen": "Seven new medicines recommended for approvalEMA’s human medicines committee (CHMP) recommended seven medicines for approval at its November 2026 meeting.The committee…, CHMP statistics Key figures from the November 2026 CHMP meeting are rep",
-      "fecha_legible": "13/11 12:00"
+      "resumen": "Seven new medicines recommended for approvalEMA’s human medicines committee (CHMP) recommended seven medicines for approval at its November 2026 meeting.The committee…, CHMP statistics Key figures from the November 2026 CHMP meeting are…",
+      "enlace": "https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-9-12-november-2026",
+      "timestamp": 1794567600,
+      "fecha": "13/11 12:00"
     },
     {
-      "fuente": "EMA",
-      "categoria": "regulacion",
+      "medio": "FDA (EE.UU.)",
+      "ambito": "internacional",
+      "area": "Cardiología",
+      "titulo": "FDA Approves First Factor Xla Inhibitor to Help Prevent Stroke in Certain Adults at High Risk",
+      "resumen": "FDA today approved Sunharbo (asundexian) 50 mg tablets, the first factor XIa (FXIa) inhibitor for use in combination with antiplatelet therapy to reduce the risk of stroke in adults following a recent mild-to-moderate non-cardioembolic…",
+      "enlace": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-factor-xla-inhibitor-help-prevent-stroke-certain-adults-high-risk",
+      "timestamp": 1794262546,
+      "fecha": "09/11 23:15"
+    },
+    {
+      "medio": "EMA",
+      "ambito": "regulacion",
+      "area": "Otros / Gestión",
       "titulo": "Meeting highlights from the Committee for Veterinary Medicinal Products (CVMP) 3-5 November 2026",
-      "url": "https://www.ema.europa.eu/en/news/meeting-highlights-committee-veterinary-medicinal-products-cvmp-3-5-november-2026",
       "resumen": "CVMP opinions on veterinary medicinal products Further to the re-examination of the opinion adopted by the Committee during its June 2026 meeting, the Committee adopted a…",
-      "fecha_legible": "06/11 14:20"
+      "enlace": "https://www.ema.europa.eu/en/news/meeting-highlights-committee-veterinary-medicinal-products-cvmp-3-5-november-2026",
+      "timestamp": 1793971200,
+      "fecha": "06/11 14:20"
+    },
+    {
+      "medio": "FDA (EE.UU.)",
+      "ambito": "internacional",
+      "area": "Oncología y Hemato",
+      "titulo": "FDA Grants Accelerated Approval to a New Treatment for Head and Neck Squamous Cell Carcinoma",
+      "resumen": "The U.S. Food and Drug Administration today granted accelerated approval to Rybrevant Faspro (amivantamab and hyaluronidase-lpuj) for the treatment of adults with recurrent or metastatic head and neck squamous cell carcinoma (HNSCC) whose…",
+      "enlace": "http://www.fda.gov/news-events/press-announcements/fda-grants-accelerated-approval-new-treatment-head-and-neck-squamous-cell-carcinoma",
+      "timestamp": 1793917838,
+      "fecha": "05/11 23:30"
+    },
+    {
+      "medio": "FDA (EE.UU.)",
+      "ambito": "internacional",
+      "area": "Enf. Raras",
+      "titulo": "FDA Provides Clarity to Support Cell and Gene Therapy Development and Quality",
+      "resumen": "The U.S. Food and Drug Administration today issued final guidance for manufacturers of cellular and gene therapy (CGT) products to implement a comprehensive, science- and risk-based plan for making sure their products meet potency…",
+      "enlace": "http://www.fda.gov/news-events/press-announcements/fda-provides-clarity-support-cell-and-gene-therapy-development-and-quality",
+      "timestamp": 1793627766,
+      "fecha": "02/11 14:56"
+    },
+    {
+      "medio": "FDA (EE.UU.)",
+      "ambito": "internacional",
+      "area": "Otros / Gestión",
+      "titulo": "FDA Approves First Plasmid DNA-based Immunotherapy for Adults with Recurrent Respiratory Papillomatosis",
+      "resumen": "The U.S. Food and Drug Administration today granted accelerated approval for Voceryq (doruxapapogene ralaplasmid and lalikinogene sifuplasmid-gxfd) for treatment of adults with recurrent respiratory papillomatosis (RRP).",
+      "enlace": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-plasmid-dna-based-immunotherapy-adults-recurrent-respiratory-papillomatosis",
+      "timestamp": 1793392328,
+      "fecha": "30/10 21:32"
+    },
+    {
+      "medio": "FDA (EE.UU.)",
+      "ambito": "internacional",
+      "area": "Otros / Gestión",
+      "titulo": "FDA Launches New Program to Advance Neuroscience Medical Product Development",
+      "resumen": "FDA announces the launch of the Neuroscience Advancement and Innovation Nexus (NAIN), a new agency program aligned with the Trump Administration’s efforts to accelerate medical innovation and deliver breakthrough treatments.",
+      "enlace": "http://www.fda.gov/news-events/press-announcements/fda-launches-new-program-advance-neuroscience-medical-product-development",
+      "timestamp": 1792688299,
+      "fecha": "22/10 18:58"
     }
   ]
 }
