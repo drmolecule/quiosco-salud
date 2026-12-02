@@ -1,7 +1,15 @@
 {
-  "generado_el": "01/12/2026 23:15",
+  "generado_el": "02/12/2026 08:31",
   "total": 86,
   "articulos": [
+    {
+      "fuente": "Diario Médico",
+      "categoria": "prensa",
+      "titulo": "Seis años del dictamen de reconstrucción: las grandes reformas sanitarias siguen a medias",
+      "url": "https://www.diariomedico.com/medicina/politica/seis-anos-dictamen-reconstruccion-grandes-reformas-sanitarias-siguen-medias.html",
+      "resumen": "Política y Normativa Rosalía Sierra Mié, 02/12/2026 - 08:00 Tras la pandemia La pandemia de covid-19 abrió en 2020 una ventana política excepcional. Con hospitales desbordados y las debilidades del sistema sanitario a la vista , el Congreso",
+      "fecha_legible": "02/12 07:00"
+    },
     {
       "fuente": "Diariofarma",
       "categoria": "prensa",
@@ -127,7 +135,7 @@
       "categoria": "prensa",
       "titulo": "Descienden los casos de VIH en España, pero preocupan los diagnósticos tardíos",
       "url": "https://www.diariomedico.com/medicina/enfermedades-infecciosas/descienden-casos-vih-espana-preocupan-diagnosticos-tardios.html",
-      "resumen": "cristinaff@uni… Mar, 01/12/2026 - 15:50 El informe del Instituto de Salud Carlos III muestra que en 2025 se notificaron 3.239 nuevos diagnósticos de VIH, un 7,8% menos que en 2024. Sin embargo, el 49,9% fueron tardíos. Lee más sobre Descien",
+      "resumen": "Microbiología y Enfermedades Infecciosas cristinaff@uni… Mar, 01/12/2026 - 15:50 Día Mundial del Sida Los casos de VIH en nuestro país siguen descendiendo: en 2025 se notificaron 3.239 nuevos diagnósticos de VIH (tasa de 6,59 por 100.000 ha",
       "fecha_legible": "01/12 14:50"
     },
     {
@@ -135,7 +143,7 @@
       "categoria": "prensa",
       "titulo": "Descienden los casos de VIH en España, pero preocupan los diagnósticos tardíos",
       "url": "https://www.diariomedico.com/medicina/enfermedades-infecciosas/descienden-casos-vih-espana-preocupan-diagnosticos-tardios.html",
-      "resumen": "cristinaff@uni… Mar, 01/12/2026 - 15:50 El informe del Instituto de Salud Carlos III muestra que en 2025 se notificaron 3.239 nuevos diagnósticos de VIH, un 7,8% menos que en 2024. Sin embargo, el 49,9% fueron tardíos. Lee más sobre Descien",
+      "resumen": "Microbiología y Enfermedades Infecciosas cristinaff@uni… Mar, 01/12/2026 - 15:50 Día Mundial del Sida Los casos de VIH en nuestro país siguen descendiendo: en 2025 se notificaron 3.239 nuevos diagnósticos de VIH (tasa de 6,59 por 100.000 ha",
       "fecha_legible": "01/12 14:50"
     },
     {
@@ -159,7 +167,7 @@
       "categoria": "prensa",
       "titulo": "\"Esto no es una negociación. Es un muro\": Madrid y los médicos vuelven a chocar",
       "url": "https://www.diariomedico.com/medicina/profesion/negociacion-muro-madrid-medicos-vuelven-chocar.html",
-      "resumen": "Rosalía Sierra Mar, 01/12/2026 - 14:33 El comité de huelga denuncia que la Consejería no ha presentado propuestas para negociar sus reivindicaciones y mantiene la cuarta tanda de paros para la próxima semana. Lee más sobre \"Esto no es una n",
+      "resumen": "Profesión Rosalía Sierra Mar, 01/12/2026 - 14:33 Huelga La vuelta a la mesa de negociación entre los médicos y la Consejería de Sanidad de Madrid se ha saldado sin avances . El Comité de Huelga Médica y Facultativa, integrado por Amyts, AME",
       "fecha_legible": "01/12 13:33"
     },
     {
@@ -167,8 +175,16 @@
       "categoria": "prensa",
       "titulo": "\"Esto no es una negociación. Es un muro\": Madrid y los médicos vuelven a chocar",
       "url": "https://www.diariomedico.com/medicina/profesion/negociacion-muro-madrid-medicos-vuelven-chocar.html",
-      "resumen": "Rosalía Sierra Mar, 01/12/2026 - 14:33 El comité de huelga denuncia que la Consejería no ha presentado propuestas para negociar sus reivindicaciones y mantiene la cuarta tanda de paros para la próxima semana. Lee más sobre \"Esto no es una n",
+      "resumen": "Profesión Rosalía Sierra Mar, 01/12/2026 - 14:33 Huelga La vuelta a la mesa de negociación entre los médicos y la Consejería de Sanidad de Madrid se ha saldado sin avances . El Comité de Huelga Médica y Facultativa, integrado por Amyts, AME",
       "fecha_legible": "01/12 13:33"
+    },
+    {
+      "fuente": "Agencia SINC",
+      "categoria": "prensa",
+      "titulo": "Crean bebidas 0,0 con cuerpo, sabor y que ‘rascan’ como las alcohólicas",
+      "url": "https://www.agenciasinc.es/Noticias/crean-bebidas-0-0-con-cuerpo-sabor-y-que-rascan-como-las-alcoholicas",
+      "resumen": "Un equipo de investigadores belgas ha utilizado modelos de aprendizaje automático para descifrar las moléculas que aportan cuerpo, aroma y sensación de calor en la cerveza y el gin tonic. La combinación de compuestos como el glicerol, la pi",
+      "fecha_legible": "01/12 14:20"
     },
     {
       "fuente": "Diariofarma",
@@ -279,7 +295,7 @@
       "categoria": "prensa",
       "titulo": "El hipolipemiante semestral inclisirán demuestra eficacia cardiovascular",
       "url": "https://www.diariomedico.com/farmacia/industria/hipolipemiante-semestral-inclisiran-demuestra-eficacia-cardiovascular.html",
-      "resumen": "naiarabrocal Mar, 01/12/2026 - 12:24 Por primera vez se comunican resultados que muestran protección frente a eventos y que confirman el beneficio de su efecto reductor del LDL. Lee más sobre El hipolipemiante semestral inclisirán demuestra",
+      "resumen": "Industria Farmacéutica naiarabrocal Mar, 01/12/2026 - 12:24 De Novartis Novartis anuncia resultados preliminares del ensayo de fase III Orion-4, que aporta la primera evidencia de reducción de eventos cardiovasculares con inclisirán ( Leqvi",
       "fecha_legible": "01/12 11:24"
     },
     {
@@ -287,7 +303,7 @@
       "categoria": "prensa",
       "titulo": "El hipolipemiante semestral inclisirán demuestra eficacia cardiovascular",
       "url": "https://www.diariomedico.com/farmacia/industria/hipolipemiante-semestral-inclisiran-demuestra-eficacia-cardiovascular.html",
-      "resumen": "naiarabrocal Mar, 01/12/2026 - 12:24 Por primera vez se comunican resultados que muestran protección frente a eventos y que confirman el beneficio de su efecto reductor del LDL. Lee más sobre El hipolipemiante semestral inclisirán demuestra",
+      "resumen": "Industria Farmacéutica naiarabrocal Mar, 01/12/2026 - 12:24 De Novartis Novartis anuncia resultados preliminares del ensayo de fase III Orion-4, que aporta la primera evidencia de reducción de eventos cardiovasculares con inclisirán ( Leqvi",
       "fecha_legible": "01/12 11:24"
     },
     {
@@ -295,7 +311,7 @@
       "categoria": "prensa",
       "titulo": "El hipolipemiante semestral inclisirán demuestra eficacia cardiovascular",
       "url": "https://www.diariomedico.com/farmacia/industria/hipolipemiante-semestral-inclisiran-demuestra-eficacia-cardiovascular.html",
-      "resumen": "naiarabrocal Mar, 01/12/2026 - 12:24 Por primera vez se comunican resultados que muestran protección frente a eventos y que confirman el beneficio de su efecto reductor del LDL. Lee más sobre El hipolipemiante semestral inclisirán demuestra",
+      "resumen": "Industria Farmacéutica naiarabrocal Mar, 01/12/2026 - 12:24 De Novartis Novartis anuncia resultados preliminares del ensayo de fase III Orion-4, que aporta la primera evidencia de reducción de eventos cardiovasculares con inclisirán ( Leqvi",
       "fecha_legible": "01/12 11:24"
     },
     {
@@ -303,7 +319,7 @@
       "categoria": "prensa",
       "titulo": "El hipolipemiante semestral inclisirán demuestra eficacia cardiovascular",
       "url": "https://www.diariomedico.com/farmacia/industria/hipolipemiante-semestral-inclisiran-demuestra-eficacia-cardiovascular.html",
-      "resumen": "naiarabrocal Mar, 01/12/2026 - 12:24 Por primera vez se comunican resultados que muestran protección frente a eventos y que confirman el beneficio de su efecto reductor del LDL. Lee más sobre El hipolipemiante semestral inclisirán demuestra",
+      "resumen": "Industria Farmacéutica naiarabrocal Mar, 01/12/2026 - 12:24 De Novartis Novartis anuncia resultados preliminares del ensayo de fase III Orion-4, que aporta la primera evidencia de reducción de eventos cardiovasculares con inclisirán ( Leqvi",
       "fecha_legible": "01/12 11:24"
     },
     {
@@ -399,15 +415,7 @@
       "categoria": "prensa",
       "titulo": "La memoria emocional ofrece pistas sobre la respuesta al tratamiento antidepresivo",
       "url": "https://www.diariomedico.com/medicina/psiquiatria/memoria-emocional-ofrece-pistas-respuesta-tratamiento-antidepresivo.html",
-      "resumen": "naiarabrocal Mar, 01/12/2026 - 09:57 Los cambios en los circuitos cerebrales implicados en el sesgo de negatividad de la depresión abren una nueva vía para identificar biomarcadores de respuesta. Lee más sobre La memoria emocional ofrece pi",
-      "fecha_legible": "01/12 08:57"
-    },
-    {
-      "fuente": "Diario Médico",
-      "categoria": "prensa",
-      "titulo": "La memoria emocional ofrece pistas sobre la respuesta al tratamiento antidepresivo",
-      "url": "https://www.diariomedico.com/medicina/psiquiatria/memoria-emocional-ofrece-pistas-respuesta-tratamiento-antidepresivo.html",
-      "resumen": "naiarabrocal Mar, 01/12/2026 - 09:57 Los cambios en los circuitos cerebrales implicados en el sesgo de negatividad de la depresión abren una nueva vía para identificar biomarcadores de respuesta. Lee más sobre La memoria emocional ofrece pi",
+      "resumen": "Psiquiatría naiarabrocal Mar, 01/12/2026 - 09:57 'Translational Psychiatry' Prescribir un antidepresivo que resulte eficaz y presente una tolerabilidad aceptable implica con frecuencia un proceso de ensayo y error . Algunos medicamentos fun",
       "fecha_legible": "01/12 08:57"
     },
     {
@@ -529,14 +537,6 @@
       "url": "https://www.aemps.gob.es/informa/la-aemps-informa-de-la-finalizacion-del-periodo-transitorio-para-realizar-las-comunicaciones-de-comercializacion-en-recops-y-actualiza-la-informacion-para-los-agentes-economicos/",
       "resumen": "Generar PDF Fecha de publicación: 27 de noviembre de 2026 Categoría: productos sanitarios Referencia: PS, 50/2026 El 28 de noviembre de 2026 finaliza el periodo transitorio para realizar las comunicaciones de comercialización en RECOPS, de ",
       "fecha_legible": "27/11 13:14"
-    },
-    {
-      "fuente": "Agencia SINC",
-      "categoria": "prensa",
-      "titulo": "Los votantes de los partidos perdedores desconfían más del resto de la sociedad",
-      "url": "https://www.agenciasinc.es/Noticias/los-votantes-de-los-partidos-perdedores-desconfian-mas-del-resto-de-la-sociedad",
-      "resumen": "El sistema electoral sirve para tener unos comicios justos y elegir a nuestros representantes. Sin embargo, en contextos donde abunda la polarización política, puede provocar que los seguidores de los partidos políticos que pierden las elec",
-      "fecha_legible": "27/11 13:20"
     },
     {
       "fuente": "EMA",
