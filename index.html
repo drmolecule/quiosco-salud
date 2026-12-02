@@ -1,213 +1,321 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Quiosco Salud · Regulación y Actualidad Sanitaria</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiosco Salud — Regulación, Farma y Ciencia</title>
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Quiosco Salud">
   <style>
     :root {
-      --bg: #f6f8fa;
-      --card: #ffffff;
-      --text: #1f2328;
-      --muted: #656d76;
-      --border: #d0d7de;
-      --accent: #0969da;
-      --reg-bg: #ddf4ff;
-      --reg-fg: #0969da;
-      --prensa-bg: #dafbe1;
-      --prensa-fg: #1a7f37;
-    }
-    @media (prefers-color-scheme: dark) {
-      :root {
-        --bg: #0d1117;
-        --card: #161b22;
-        --text: #e6edf3;
-        --muted: #8b949e;
-        --border: #30363d;
-        --accent: #58a6ff;
-        --reg-bg: rgba(56,139,253,0.15);
-        --reg-fg: #58a6ff;
-        --prensa-bg: rgba(46,160,67,0.15);
-        --prensa-fg: #3fb950;
-      }
+      --bg: #0f172a;
+      --card: #1e293b;
+      --card-hover: #263349;
+      --border: #334155;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --pill-bg: #1e293b;
+      --badge-reg: #065f46;
+      --badge-reg-txt: #6ee7b7;
+      --badge-int: #3730a3;
+      --badge-int-txt: #c7d2fe;
+      --badge-area: #1e3a5f;
+      --badge-area-txt: #7dd3fc;
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
       background: var(--bg);
       color: var(--text);
       line-height: 1.5;
-      padding: 1.25rem;
+      padding: 20px;
+      max-width: 1280px;
+      margin: 0 auto;
     }
     header {
-      max-width: 1200px;
-      margin: 0 auto 1.25rem;
       display: flex;
       flex-wrap: wrap;
       justify-content: space-between;
-      align-items: baseline;
-      gap: 0.5rem;
+      align-items: center;
+      gap: 12px;
+      padding-bottom: 16px;
       border-bottom: 1px solid var(--border);
-      padding-bottom: 0.75rem;
+      margin-bottom: 18px;
     }
-    h1 { font-size: 1.5rem; font-weight: 700; letter-spacing: -0.02em; }
-    .meta { font-size: 0.85rem; color: var(--muted); }
-    .controls {
-      max-width: 1200px;
-      margin: 0 auto 1.25rem;
+    h1 {
+      font-size: 1.5rem;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    h1 img {
+      width: 34px;
+      height: 34px;
+      border-radius: 8px;
+    }
+    .meta {
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+    .toolbar {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-bottom: 22px;
+    }
+    .filter-row {
       display: flex;
       flex-wrap: wrap;
-      gap: 0.5rem;
       align-items: center;
+      gap: 7px;
     }
-    button {
-      background: var(--card);
+    .filter-label {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--muted);
+      margin-right: 4px;
+      font-weight: 600;
+    }
+    button.pill {
+      background: var(--pill-bg);
       color: var(--text);
       border: 1px solid var(--border);
+      padding: 6px 13px;
       border-radius: 999px;
-      padding: 0.35rem 0.85rem;
-      font-size: 0.85rem;
+      font-size: 0.82rem;
       cursor: pointer;
       transition: all 0.15s ease;
     }
-    button:hover { border-color: var(--accent); }
-    button.active {
+    button.pill:hover { border-color: var(--accent); }
+    button.pill.active {
       background: var(--accent);
-      color: #ffffff;
+      color: #0f172a;
       border-color: var(--accent);
       font-weight: 600;
     }
-    input[type="search"] {
+    .search-box {
       margin-left: auto;
-      background: var(--card);
-      color: var(--text);
-      border: 1px solid var(--border);
-      border-radius: 6px;
-      padding: 0.4rem 0.75rem;
-      font-size: 0.9rem;
-      min-width: 220px;
     }
+    input[type="search"] {
+      background: var(--card);
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 7px 14px;
+      border-radius: 8px;
+      font-size: 0.88rem;
+      min-width: 230px;
+      outline: none;
+    }
+    input[type="search"]:focus { border-color: var(--accent); }
     .grid {
-      max-width: 1200px;
-      margin: 0 auto;
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
-      gap: 1rem;
+      grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+      gap: 16px;
     }
     .card {
       background: var(--card);
       border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 1rem;
+      border-radius: 12px;
+      padding: 16px;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      gap: 0.65rem;
+      text-decoration: none;
+      color: inherit;
+      transition: transform 0.12s ease, background 0.12s ease, border-color 0.12s ease;
+    }
+    .card:hover {
+      background: var(--card-hover);
+      border-color: var(--accent);
+      transform: translateY(-2px);
     }
     .card-top {
       display: flex;
       justify-content: space-between;
       align-items: center;
-      gap: 0.5rem;
-      font-size: 0.78rem;
+      gap: 8px;
+      margin-bottom: 10px;
+      flex-wrap: wrap;
+    }
+    .badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      align-items: center;
     }
     .badge {
-      padding: 0.15rem 0.5rem;
-      border-radius: 999px;
-      font-weight: 600;
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 3px 8px;
+      border-radius: 6px;
+      background: var(--badge-reg);
+      color: var(--badge-reg-txt);
       text-transform: uppercase;
       letter-spacing: 0.03em;
     }
-    .badge.regulacion { background: var(--reg-bg); color: var(--reg-fg); }
-    .badge.prensa { background: var(--prensa-bg); color: var(--prensa-fg); }
-    .fuente { font-weight: 600; color: var(--muted); }
-    .card a {
-      color: var(--text);
-      text-decoration: none;
-      font-weight: 600;
-      font-size: 1rem;
-      line-height: 1.35;
+    .badge.int {
+      background: var(--badge-int);
+      color: var(--badge-int-txt);
     }
-    .card a:hover { color: var(--accent); text-decoration: underline; }
-    .resumen {
-      font-size: 0.87rem;
+    .badge.area {
+      background: var(--badge-area);
+      color: var(--badge-area-txt);
+      text-transform: none;
+      font-weight: 600;
+    }
+    .date {
+      font-size: 0.78rem;
+      color: var(--muted);
+      white-space: nowrap;
+    }
+    .card h2 {
+      font-size: 1.02rem;
+      font-weight: 600;
+      margin-bottom: 8px;
+      color: #f8fafc;
+    }
+    .card p {
+      font-size: 0.86rem;
       color: var(--muted);
       display: -webkit-box;
       -webkit-line-clamp: 3;
       -webkit-box-orient: vertical;
       overflow: hidden;
     }
-    .fecha { font-size: 0.78rem; color: var(--muted); }
-    .empty { grid-column: 1 / -1; text-align: center; color: var(--muted); padding: 2rem; }
+    .empty {
+      grid-column: 1 / -1;
+      text-align: center;
+      padding: 40px;
+      color: var(--muted);
+    }
+    @media (max-width: 720px) {
+      .search-box { margin-left: 0; width: 100%; }
+      input[type="search"] { width: 100%; }
+    }
   </style>
-  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
-  <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
-  <meta name="apple-mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-  <meta name="apple-mobile-web-app-title" content="Quiosco Salud">
 </head>
 <body>
   <header>
-    <h1 style="display:flex;align-items:center;gap:12px;"><img src="icon-192.png" alt="Logo" style="width:34px;height:34px;border-radius:8px;">Quiosco Salud</h1>
-    <span class="meta" id="actualizado">Cargando edición...</span>
+    <h1><img src="icon-192.png" alt="Logo">Quiosco Salud</h1>
+    <div class="meta" id="meta">Cargando titulares…</div>
   </header>
-  <div class="controls" id="filtros">
-    <button class="active" data-filter="ALL">Todos</button>
-    <button data-filter="regulacion">Regulación (AEMPS / EMA / Sanidad)</button>
-    <button data-filter="prensa">Prensa Farma y Ciencia</button>
-    <input type="search" id="buscador" placeholder="Filtrar titulares..." />
+
+  <div class="toolbar">
+    <div class="filter-row" id="filtros-ambito">
+      <span class="filter-label">Ámbito:</span>
+      <button class="pill active" data-ambito="todos">Todos</button>
+      <button class="pill" data-ambito="regulacion">Regulación (AEMPS / EMA / Sanidad)</button>
+      <button class="pill" data-ambito="prensa">Prensa Farma y Ciencia</button>
+      <button class="pill" data-ambito="internacional">Internacional (EE. UU. / Global)</button>
+      <div class="search-box">
+        <input type="search" id="buscador" placeholder="Filtrar titulares o fármacos…">
+      </div>
+    </div>
+
+    <div class="filter-row" id="filtros-area">
+      <span class="filter-label">Área Médica:</span>
+      <button class="pill active" data-area="todas">Todas</button>
+      <button class="pill" data-area="Oncología y Hemato">Oncología y Hemato</button>
+      <button class="pill" data-area="Cardiología">Cardiología</button>
+      <button class="pill" data-area="Neurología">Neurología</button>
+      <button class="pill" data-area="Respiratorio">Respiratorio</button>
+      <button class="pill" data-area="Nefrología">Nefrología</button>
+      <button class="pill" data-area="Endocrino y Metab.">Endocrino y Metab.</button>
+      <button class="pill" data-area="Inmunología y Reuma">Inmunología y Reuma</button>
+      <button class="pill" data-area="Infecciosas y Vacunas">Infecciosas y Vacunas</button>
+      <button class="pill" data-area="Enf. Raras">Enf. Raras</button>
+      <button class="pill" data-area="Otros / Gestión">Otros / Gestión</button>
+    </div>
   </div>
+
   <main class="grid" id="grid"></main>
 
   <script>
     let noticias = [];
-    let filtroActivo = "ALL";
+    let ambitoActual = "todos";
+    let areaActual = "todas";
+    let textoBusqueda = "";
+
+    function escapar(str) {
+      const div = document.createElement("div");
+      div.textContent = str || "";
+      return div.innerHTML;
+    }
 
     function render() {
-      const q = document.getElementById("buscador").value.toLowerCase().trim();
       const grid = document.getElementById("grid");
+      const q = textoBusqueda.toLowerCase().trim();
       const filtradas = noticias.filter(n => {
-        const okCat = filtroActivo === "ALL" || n.categoria === filtroActivo || n.fuente === filtroActivo;
-        const okTxt = !q || n.titulo.toLowerCase().includes(q) || n.fuente.toLowerCase().includes(q);
-        return okCat && okTxt;
+        const okAmbito = ambitoActual === "todos" || n.ambito === ambitoActual;
+        const okArea = areaActual === "todas" || (n.area || "Otros / Gestión") === areaActual;
+        const okTexto = !q ||
+          n.titulo.toLowerCase().includes(q) ||
+          n.resumen.toLowerCase().includes(q) ||
+          n.medio.toLowerCase().includes(q) ||
+          (n.area || "").toLowerCase().includes(q);
+        return okAmbito && okArea && okTexto;
       });
+
       if (!filtradas.length) {
-        grid.innerHTML = '<div class="empty">No hay noticias que coincidan con el filtro actual.</div>';
+        grid.innerHTML = '<div class="empty">No hay titulares que coincidan con esta combinación de filtros.</div>';
         return;
       }
+
       grid.innerHTML = filtradas.map(n => `
-        <article class="card">
+        <a class="card" href="${escapar(n.enlace)}" target="_blank" rel="noopener noreferrer">
           <div>
             <div class="card-top">
-              <span class="badge ${n.categoria}">${n.fuente}</span>
-              <span class="fecha">${n.fecha_legible || ""}</span>
+              <div class="badges">
+                <span class="badge ${n.ambito === 'internacional' ? 'int' : ''}">${escapar(n.medio)}</span>
+                <span class="badge area">${escapar(n.area || 'Otros / Gestión')}</span>
+              </div>
+              <span class="date">${escapar(n.fecha)}</span>
             </div>
-            <h2 style="margin-top:0.5rem"><a href="${n.url}" target="_blank" rel="noopener noreferrer">${n.titulo}</a></h2>
-            ${n.resumen ? `<p class="resumen" style="margin-top:0.4rem">${n.resumen}</p>` : ""}
+            <h2>${escapar(n.titulo)}</h2>
           </div>
-        </article>
+          <p>${escapar(n.resumen)}</p>
+        </a>
       `).join("");
     }
 
-    document.getElementById("filtros").addEventListener("click", e => {
-      if (e.target.tagName !== "BUTTON") return;
-      document.querySelectorAll("#filtros button").forEach(b => b.classList.remove("active"));
-      e.target.classList.add("active");
-      filtroActivo = e.target.dataset.filter;
+    document.querySelectorAll("#filtros-ambito .pill").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll("#filtros-ambito .pill").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        ambitoActual = btn.dataset.ambito;
+        render();
+      });
+    });
+
+    document.querySelectorAll("#filtros-area .pill").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll("#filtros-area .pill").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        areaActual = btn.dataset.area;
+        render();
+      });
+    });
+
+    document.getElementById("buscador").addEventListener("input", e => {
+      textoBusqueda = e.target.value;
       render();
     });
-    document.getElementById("buscador").addEventListener("input", render);
 
-    fetch("noticias.json?t=" + Date.now())
+    fetch("noticias.json?v=" + Date.now())
       .then(r => r.json())
       .then(data => {
-        noticias = data.articulos || [];
-        document.getElementById("actualizado").textContent =
-          `Actualizado: ${data.generado_el} · ${noticias.length} titulares`;
+        noticias = data.noticias || [];
+        document.getElementById("meta").textContent =
+          `Actualizado: ${data.actualizado} · ${noticias.length} titulares (${data.fuentes_ok || 13} fuentes)`;
         render();
       })
       .catch(() => {
-        document.getElementById("actualizado").textContent = "Sin datos disponibles aún";
+        document.getElementById("meta").textContent = "Error cargando noticias.json";
       });
   </script>
 </body>
