@@ -1,8 +1,248 @@
 {
-  "actualizado": "03/12/2026 14:01",
+  "actualizado": "03/12/2026 19:32",
   "fuentes_ok": 10,
   "total": 74,
   "noticias": [
+    {
+      "medio": "Diariofarma",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Andalucía crea su Red de I+D de Salud Pública y relanza la EASP hasta 2030",
+      "resumen": "El proyecto que incluye la primera Red Andaluza de Investigación de Salud Pública y una alianza directa con el Servicio Andaluz de Salud.",
+      "enlace": "https://diariofarma.com/2026/12/03/andalucia-crea-su-red-de-investigacion-de-salud-publica-y-relanza-la-easp-hasta-2030",
+      "timestamp": 1796322155,
+      "fecha": "03/12 19:22"
+    },
+    {
+      "medio": "ConSalud",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "profesionales | Defensa convoca nuevas plazas fijas para médicos en el Gómez Ulla: estas son las especialidades y requisitos",
+      "resumen": "profesionales: Defensa convoca nuevas plazas fijas para médicos en el Gómez Ulla: estas son las especialidades y requisitos",
+      "enlace": "https://www.consalud.es/profesionales/defensa-convoca-nuevas-plazas-fijas-para-medicos-en-el-gomez-ulla-estas-son-las-especialidades-y-requisitos.html",
+      "timestamp": 1796319091,
+      "fecha": "03/12 18:31"
+    },
+    {
+      "medio": "El Global",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Gate2Health aterriza en Euskadi: GSK y Basque Health Cluster unen fuerzas para impulsar la innovación sanitaria",
+      "resumen": "GSK, Business Partner de Basque Health Cluster, impulsa junto al clúster esta iniciativa en Euskadi, que celebra su cuarta edición bajo el lema From Open Innovation to Real Healthcare Impac",
+      "enlace": "https://elglobalfarma.com/industria/gate2health-euskadi-gsk-basque-health-cluster-innovacion-sanitaria/",
+      "timestamp": 1796318915,
+      "fecha": "03/12 18:28"
+    },
+    {
+      "medio": "ConSalud",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "farmacéutica | La versión de Wegovy 7,2 mg en pluma monodosis ya está disponible en España",
+      "resumen": "farmacéutica: La versión de Wegovy 7,2 mg en pluma monodosis ya está disponible en España",
+      "enlace": "https://www.consalud.es/industria/farmaceutica/la-version-de-wegovy-72-mg-en-pluma-monodosis-ya-esta-disponible-en-espana.html",
+      "timestamp": 1796317942,
+      "fecha": "03/12 18:12"
+    },
+    {
+      "medio": "ConSalud",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "cataluña | El Parlament reclama al Govern negociar \"inmediatamente\" con los sindicatos médicos en huelga",
+      "resumen": "cataluña: El Parlament reclama al Govern negociar \"inmediatamente\" con los sindicatos médicos en huelga",
+      "enlace": "https://www.consalud.es/autonomias/cataluna/el-parlament-reclama-al-govern-negociar-inmediatamente-con-los-sindicatos-medicos-en-huelga.html",
+      "timestamp": 1796316511,
+      "fecha": "03/12 17:48"
+    },
+    {
+      "medio": "FDA (EE.UU.)",
+      "ambito": "internacional",
+      "area": "Oncología y Hemato",
+      "titulo": "FDA Approval Delivers a New Treatment Option for Adults with Rare Brain Cancer",
+      "resumen": "FDA today granted accelerated approval to Velexbru (tirabrutinib) for adults with primary central nervous system lymphoma, making it the first FDA-approved treatment specifically indicated for this rare cancer.",
+      "enlace": "http://www.fda.gov/news-events/press-announcements/fda-approval-delivers-new-treatment-option-adults-rare-brain-cancer",
+      "timestamp": 1796314263,
+      "fecha": "03/12 17:11"
+    },
+    {
+      "medio": "Diariofarma",
+      "ambito": "prensa",
+      "area": "Infecciosas y Vacunas",
+      "titulo": "Europa pierde peso en ensayos de vacunas pese a contar con 85 candidatos clínicos",
+      "resumen": "La cuota europea en ensayos mundiales de vacunas cayó del 17% al 8%. La patronal reclama previsibilidad regulatoria y agilidad en evaluación para garantizar el acceso.",
+      "enlace": "https://diariofarma.com/2026/12/03/europa-pierde-peso-en-ensayos-de-vacunas-pese-a-contar-con-85-candidatos-clinicos",
+      "timestamp": 1796314015,
+      "fecha": "03/12 17:06"
+    },
+    {
+      "medio": "Gaceta Médica",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Las heridas abiertas del ‘Caso Koldo’ en la sanidad española",
+      "resumen": "La Audiencia Nacional se aproxima a la resolución sobre el procedimiento abreviado tras rechazar el sobreseimiento solicitado por Koldo García en una causa que investiga las adjudicaciones sanitarias de Canarias y Baleares no enjuiciadas…",
+      "enlace": "https://gacetamedica.com/politica/caso-koldo-sanidad-heridas-abiertas/",
+      "timestamp": 1796313667,
+      "fecha": "03/12 17:01"
+    },
+    {
+      "medio": "ConSalud",
+      "ambito": "prensa",
+      "area": "Enf. Raras",
+      "titulo": "profesionales | Un informe legislativo propone 15 medidas para garantizar la transición asistencial de pediatría a adultos en enfermedades raras",
+      "resumen": "profesionales: Un informe legislativo propone 15 medidas para garantizar la transición asistencial de pediatría a adultos en enfermedades raras",
+      "enlace": "https://www.consalud.es/profesionales/un-informe-legislativo-propone-15-medidas-para-garantizar-la-transicion-asistencial-de-pediatria-a-adultos-en-enfermedades-raras.html",
+      "timestamp": 1796313385,
+      "fecha": "03/12 16:56"
+    },
+    {
+      "medio": "ConSalud",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "lupa sanitaria | Los Reyes inaugurarán el nuevo Hospital de Puertollano a principios de 2027",
+      "resumen": "lupa sanitaria: Los Reyes inaugurarán el nuevo Hospital de Puertollano a principios de 2027",
+      "enlace": "https://www.consalud.es/lupa-sanitaria/los-reyes-inauguraran-el-nuevo-hospital-de-puertollano-a-principios-de-2027.html",
+      "timestamp": 1796313362,
+      "fecha": "03/12 16:56"
+    },
+    {
+      "medio": "Gaceta Médica",
+      "ambito": "prensa",
+      "area": "Oncología y Hemato",
+      "titulo": "‘Parlamentarios contra el Cáncer. Innovación, equidad y acción legislativa frente al cáncer’",
+      "resumen": "Descarga aquí el documento resumen de la jornada",
+      "enlace": "https://gacetamedica.com/profesion/jornada-cancer-now-senado-fundamed/",
+      "timestamp": 1796312671,
+      "fecha": "03/12 16:44"
+    },
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Cardiología",
+      "titulo": "Lo que no preguntamos a las mujeres y puede ser clave para prevenir su riesgo cardiovascular",
+      "resumen": "Medicina Familiar y Comunitaria mar.sevilla Jue, 03/12/2026 - 16:44 Atención primaria Las enfermedades cardiovasculares siguen siendo la principal causa de mortalidad entre las mujeres. Sin embargo, ellas reciben el diagnóstico de…",
+      "enlace": "https://www.diariomedico.com/medicina/medicina-familiar/preguntamos-mujeres-clave-prevenir-riesgo-cardiovascular.html",
+      "timestamp": 1796312666,
+      "fecha": "03/12 16:44"
+    },
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Infecciosas y Vacunas",
+      "titulo": "El bloqueo administrativo puede aplazar hasta 2040 los primeros MIR de Infecciosas",
+      "resumen": "Microbiología y Enfermedades Infecciosas Rosalía Sierra Jue, 03/12/2026 - 16:42 SEIMC La creación de la especialidad de Enfermedades Infecciosas podría sufrir un nuevo retraso de varios años. La Sociedad Española de Enfermedades…",
+      "enlace": "https://www.diariomedico.com/medicina/enfermedades-infecciosas/bloqueo-administrativo-aplazar-2040-primeros-mir-infecciosas.html",
+      "timestamp": 1796312575,
+      "fecha": "03/12 16:42"
+    },
+    {
+      "medio": "ConSalud",
+      "ambito": "prensa",
+      "area": "Infecciosas y Vacunas",
+      "titulo": "medicina | Sanidad prorroga otra vez el plazo para aprobar la especialidad de Infecciosas: si en marzo no ha salido, vuelta a empezar",
+      "resumen": "medicina: Sanidad prorroga otra vez el plazo para aprobar la especialidad de Infecciosas: si en marzo no ha salido, vuelta a empezar",
+      "enlace": "https://www.consalud.es/profesionales/medicina/sanidad-prorroga-otra-vez-el-plazo-para-aprobar-la-especialidad-de-infecciosas-si-en-marzo-no-ha-salido-vuelta-a-empezar.html",
+      "timestamp": 1796312186,
+      "fecha": "03/12 16:36"
+    },
+    {
+      "medio": "ConSalud",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "pacientes | Los psicólogos alertan del impacto de la menopausia en la salud mental: los síntomas afectan hasta al 50% de las mujeres",
+      "resumen": "pacientes: Los psicólogos alertan del impacto de la menopausia en la salud mental: los síntomas afectan hasta al 50% de las mujeres",
+      "enlace": "https://www.consalud.es/pacientes/los-psicologos-alertan-del-impacto-de-la-menopausia-en-la-salud-mental-los-sintomas-afectan-hasta-al-50-de-las-mujeres.html",
+      "timestamp": 1796312142,
+      "fecha": "03/12 16:35"
+    },
+    {
+      "medio": "Diariofarma",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "La Aemps da la bienvenida a la reforma farmacéutica y anuncia tres medidas clave para diciembre",
+      "resumen": "Aunque la aplicación general de la reforma farmacéutica europea será en diciembre de 2028, la agencia recuerda que tres disposiciones regirán desde el 23 de diciembre: entornos de prueba regulatorios, incentivos contra la resistencia…",
+      "enlace": "https://diariofarma.com/2026/12/03/la-aemps-da-la-bienvenida-a-la-reforma-farmaceutica-y-anuncia-tres-medidas-clave-para-diciembre",
+      "timestamp": 1796311692,
+      "fecha": "03/12 16:28"
+    },
+    {
+      "medio": "El Global",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Faus Moliner ficha a Beatriz Cocina como socia para reforzar su presencia en Madrid",
+      "resumen": "Beatriz, reconocida por Chambers en Band 1 en Life Sciences, liderará el crecimiento de Faus Moliner en Madrid",
+      "enlace": "https://elglobalfarma.com/mas/faus-moliner-ficha-beatriz-cocina-socia-reforzar-presencia-madrid/",
+      "timestamp": 1796310900,
+      "fecha": "03/12 16:15"
+    },
+    {
+      "medio": "ConSalud",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "castilla y león | Castilla y León destina 1,2 millones para la prueba del talón que alcanza 29 enfermedades congénitas, ocho nuevas",
+      "resumen": "castilla y león: Castilla y León destina 1,2 millones para la prueba del talón que alcanza 29 enfermedades congénitas, ocho nuevas",
+      "enlace": "https://www.consalud.es/autonomias/castilla-y-leon/castilla-y-leon-destina-12-millones-para-la-prueba-del-talon-que-alcanza-29-enfermedades-congenitas-ocho-nuevas.html",
+      "timestamp": 1796310218,
+      "fecha": "03/12 16:03"
+    },
+    {
+      "medio": "ConSalud",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "la rioja | La Rioja incorpora Neurocirugía en el Hospital San Pedro y evita el traslado de cerca de 300 pacientes al año",
+      "resumen": "la rioja: La Rioja incorpora Neurocirugía en el Hospital San Pedro y evita el traslado de cerca de 300 pacientes al año",
+      "enlace": "https://www.consalud.es/autonomias/la-rioja/la-rioja-incorpora-la-especialidad-de-neurocirugia-en-el-hospital-san-pedro-y-evitara-el-traslado-de-cerca-de-300-pacientes-al-ano.html",
+      "timestamp": 1796309522,
+      "fecha": "03/12 15:52"
+    },
+    {
+      "medio": "ConSalud",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "industria | La nueva legislación farmacéutica europea entra en vigor con cambios en innovación, acceso y suministro",
+      "resumen": "industria: La nueva legislación farmacéutica europea entra en vigor con cambios en innovación, acceso y suministro",
+      "enlace": "https://www.consalud.es/industria/la-aemps-informa-de-la-entrada-en-vigor-de-la-nueva-legislacion-farmaceutica-de-la-ue.html",
+      "timestamp": 1796309384,
+      "fecha": "03/12 15:49"
+    },
+    {
+      "medio": "Gaceta Médica",
+      "ambito": "prensa",
+      "area": "Infecciosas y Vacunas",
+      "titulo": "Sanidad prorrogará otros tres meses la decisión sobre la especialidad de Infecciosas: decidirá el próximo Gobierno",
+      "resumen": "El Ministerio ha comunicado a la SEIMC el uso de otra prórroga extraordinaria de tres meses para resolver el expediente de creación de la especialidad vía MIR hasta el próximo 3 de marzo",
+      "enlace": "https://gacetamedica.com/profesion/infecciosas-sanidad-prorrogara-decision-especialidad-proximo-gobierno/",
+      "timestamp": 1796309262,
+      "fecha": "03/12 15:47"
+    },
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Ideación, intento y muerte por suicidio: un mapa genético compartido, pero no idéntico",
+      "resumen": "Psiquiatría mariasanchezmonge Jue, 03/12/2026 - 15:23 Estudio en 'Nature Genetics' Uno de los mayores estudios sobre genética del riesgo de suicidio describe múltiples regiones del genoma humano asociadas con la ideación y los actos…",
+      "enlace": "https://www.diariomedico.com/medicina/psiquiatria/ideacion-muerte-suicidio-mapa-genetico-compartido-identico.html",
+      "timestamp": 1796307809,
+      "fecha": "03/12 15:23"
+    },
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Infecciosas y Vacunas",
+      "titulo": "La levadura que descubre cómo la covid puede resistir a los antivirales",
+      "resumen": "Industria Farmacéutica carmentorrente Jue, 03/12/2026 - 14:46 Publicado en la revista 'Antiviral Research' El equipo de investigación dirigido por Víctor J. Cid y Teresa Fernández-Acero , del departamento de Microbiología y Parasitología…",
+      "enlace": "https://www.diariomedico.com/farmacia/industria/levadura-descubre-covid-resistir-antivirales.html",
+      "timestamp": 1796305560,
+      "fecha": "03/12 14:46"
+    },
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "El modelo catalán se burocratiza: los gestores reclaman recuperar capacidad de decisión",
+      "resumen": "Política y Normativa carmenfernandez Jue, 03/12/2026 - 14:33 Comunidades autónomas La Sociedad Catalana de Gestión Sanitaria (SCGS) , que ha comenzado hoy su III Congreso en Sitges , Barcelona, alerta de la pérdida de autonomía de gestión…",
+      "enlace": "https://www.diariomedico.com/medicina/politica/modelo-catalan-burocratiza-gestores-reclaman-recuperar-capacidad-decision.html",
+      "timestamp": 1796304799,
+      "fecha": "03/12 14:33"
+    },
     {
       "medio": "El Global",
       "ambito": "prensa",
@@ -24,26 +264,6 @@
       "fecha": "03/12 13:38"
     },
     {
-      "medio": "ConSalud",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "c. valenciana | La Generalitat impulsará espacios terapéuticos para personas con TDAH en los parques inundables",
-      "resumen": "c. valenciana: La Generalitat impulsará espacios terapéuticos para personas con TDAH en los parques inundables",
-      "enlace": "https://www.consalud.es/autonomias/c-valenciana/la-generalitat-impulsara-espacios-terapeuticos-para-personas-con-tdah-en-los-parques-inundables.html",
-      "timestamp": 1796301340,
-      "fecha": "03/12 13:35"
-    },
-    {
-      "medio": "ConSalud",
-      "ambito": "prensa",
-      "area": "Oncología y Hemato",
-      "titulo": "avances | Extraer un tumor desde Shanghái en Madrid: Diego González Rivas realiza la primera cirugía robótica intercontinental",
-      "resumen": "avances: Extraer un tumor desde Shanghái en Madrid: Diego González Rivas realiza la primera cirugía robótica intercontinental",
-      "enlace": "https://www.consalud.es/pacientes/pacientes-avances/extraer-un-tumor-desde-shanghai-en-madrid-diego-gonzalez-rivas-realiza-la-primera-cirugia-robotica-intercontinental.html",
-      "timestamp": 1796301241,
-      "fecha": "03/12 13:34"
-    },
-    {
       "medio": "Diariofarma",
       "ambito": "prensa",
       "area": "Endocrino y Metab.",
@@ -52,16 +272,6 @@
       "enlace": "https://diariofarma.com/2026/12/03/el-horizon-scanning-holandes-anticipa-mas-farmacos-de-obesidad-y-vacunas-oncologicas",
       "timestamp": 1796301126,
       "fecha": "03/12 13:32"
-    },
-    {
-      "medio": "ConSalud",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "pacientes | Manos frías, pero también sequedad ocular y lesiones en la superficie del ojo: oftalmólogos alertan de los efectos del frío y nieve",
-      "resumen": "pacientes: Manos frías, pero también sequedad ocular y lesiones en la superficie del ojo: oftalmólogos alertan de los efectos del frío y nieve",
-      "enlace": "https://www.consalud.es/pacientes/manos-frias-pero-tambien-sequedad-ocular-y-lesiones-en-la-superficie-del-ojo-oftalmologos-alertan-de-los-efectos-del-frio-y-nieve.html",
-      "timestamp": 1796299970,
-      "fecha": "03/12 13:12"
     },
     {
       "medio": "Gaceta Médica",
@@ -82,16 +292,6 @@
       "enlace": "https://diariofarma.com/2026/12/03/espana-destina-el-582-de-su-gasto-sanitario-a-atencion-curativa-frente-al-53-de-la-ue",
       "timestamp": 1796299015,
       "fecha": "03/12 12:56"
-    },
-    {
-      "medio": "ConSalud",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Comunidad Madrid | Madrid presenta el balance de la primera Estrategia de Salud Comunitaria, que ha extendido actividades de prevención y promoción",
-      "resumen": "Comunidad Madrid: Madrid presenta el balance de la primera Estrategia de Salud Comunitaria, que ha extendido actividades de prevención y promoción",
-      "enlace": "https://www.consalud.es/autonomias/c-madrid/la-comunidad-de-madrid-ha-reunido-a-casi-280000-pacientes-y-profesionales-en-talleres-de-prevencion-y-promocion-de-la-salud-en-cuatro-anos.html",
-      "timestamp": 1796298507,
-      "fecha": "03/12 12:48"
     },
     {
       "medio": "Gaceta Médica",
@@ -144,24 +344,14 @@
       "fecha": "03/12 12:10"
     },
     {
-      "medio": "ConSalud",
+      "medio": "Diario Médico",
       "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "c. valenciana | La Historia Clínica Única de la Comunidad Valenciana se estrenará en la segunda mitad de 2027",
-      "resumen": "c. valenciana: La Historia Clínica Única de la Comunidad Valenciana se estrenará en la segunda mitad de 2027",
-      "enlace": "https://www.consalud.es/autonomias/c-valenciana/la-historia-clinica-unica-de-la-comunidad-valenciana-se-estrenara-en-la-segunda-mitad-de-2027.html",
-      "timestamp": 1796296216,
-      "fecha": "03/12 12:10"
-    },
-    {
-      "medio": "ConSalud",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "murcia | Murcia crea nuevas plazas de Psicología Clínica, Psiquiatría y Enfermería para reforzar la red de Salud Mental",
-      "resumen": "murcia: Murcia crea nuevas plazas de Psicología Clínica, Psiquiatría y Enfermería para reforzar la red de Salud Mental",
-      "enlace": "https://www.consalud.es/autonomias/murcia/murcia-crea-nuevas-plazas-de-psicologia-clinica-psiquiatria-y-enfermeria-para-reforzar-la-red-de-salud-mental.html",
-      "timestamp": 1796295309,
-      "fecha": "03/12 11:55"
+      "area": "Endocrino y Metab.",
+      "titulo": "El uso paterno de antidepresivos antes del embarazo parece elevar el riesgo metabólico infantil",
+      "resumen": "Psiquiatría raquelserrano Jue, 03/12/2026 - 12:00 Estudio en 'BMJ' sobre más de un millón de niños El uso de antidepresivos entre los hombres en edad reproductiva ha aumentado en los últimos años. Diversos estudios han examinado…",
+      "enlace": "https://www.diariomedico.com/medicina/psiquiatria/paterno-antidepresivos-embarazo-parece-elevar-riesgo-metabolico-infantil.html",
+      "timestamp": 1796295621,
+      "fecha": "03/12 12:00"
     },
     {
       "medio": "Diariofarma",
@@ -174,16 +364,6 @@
       "fecha": "03/12 11:53"
     },
     {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "La Aemps avanza en la aplicación del Reglamento europeo de Evaluación de Tecnologías Sanitarias",
-      "resumen": "Política y Normativa Lucía de Mingo Jue, 03/12/2026 - 11:50 Un paso adelante La Agencia Española de Medicamentos y Productos Sanitarios (Aemps) ha completado una nueva fase del proyecto de apoyo a la implementación del Reglamento (UE)…",
-      "enlace": "https://www.diariomedico.com/farmacia/politica/aemps-avanza-aplicacion-reglamento-europeo-evaluacion-tecnologias-sanitarias.html",
-      "timestamp": 1796295045,
-      "fecha": "03/12 11:50"
-    },
-    {
       "medio": "Agencia SINC",
       "ambito": "prensa",
       "area": "Otros / Gestión",
@@ -192,16 +372,6 @@
       "enlace": "https://www.agenciasinc.es/Noticias/revelan-como-los-genes-determinan-el-patron-colorido-del-pavo-real",
       "timestamp": 1796294898,
       "fecha": "03/12 11:48"
-    },
-    {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Enf. Raras",
-      "titulo": "Los sindicatos médicos quieren empezar de cero con el próximo Gobierno",
-      "resumen": "Profesión Rosalía Sierra Jue, 03/12/2026 - 11:47 Reivindicaciones El Comité de Huelga integrado por CESM, el Sindicato Médico Andaluz (SMA) y el Sindicato Médico de Euskadi (SME) confía en que el cambio de ciclo político permita abrir una…",
-      "enlace": "https://www.diariomedico.com/medicina/profesion/sindicatos-medicos-quieren-empezar-cero-proximo-gobierno.html",
-      "timestamp": 1796294838,
-      "fecha": "03/12 11:47"
     },
     {
       "medio": "EMA",
@@ -224,64 +394,14 @@
       "fecha": "03/12 11:40"
     },
     {
-      "medio": "ConSalud",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "pacientes | La SENEP reclama mantener los cuidados de los niños con discapacidad más allá de los seis años",
-      "resumen": "pacientes: La SENEP reclama mantener los cuidados de los niños con discapacidad más allá de los seis años",
-      "enlace": "https://www.consalud.es/pacientes/la-senep-reclama-mantener-los-cuidados-de-los-ninos-con-discapacidad-mas-alla-de-los-seis-anos.html",
-      "timestamp": 1796294293,
-      "fecha": "03/12 11:38"
-    },
-    {
-      "medio": "ConSalud",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "profesionales | Los cambios de temperatura y la acidez facilitan la transmisión del dengue",
-      "resumen": "profesionales: Los cambios de temperatura y la acidez facilitan la transmisión del dengue",
-      "enlace": "https://www.consalud.es/profesionales/los-cambios-de-temperatura-y-la-acidez-facilitan-la-transmision-del-dengue.html",
-      "timestamp": 1796294187,
-      "fecha": "03/12 11:36"
-    },
-    {
-      "medio": "ConSalud",
-      "ambito": "prensa",
-      "area": "Oncología y Hemato",
-      "titulo": "industria | El Sistema Nacional de Salud financia tislelizumab para el tratamiento perioperatorio del cáncer de pulmón",
-      "resumen": "industria: El Sistema Nacional de Salud financia tislelizumab para el tratamiento perioperatorio del cáncer de pulmón",
-      "enlace": "https://www.consalud.es/industria/el-sistema-nacional-de-salud-financia-tislelizumab-para-el-tratamiento-perioperatorio-del-cancer-de-pulmon.html",
-      "timestamp": 1796294147,
-      "fecha": "03/12 11:35"
-    },
-    {
-      "medio": "ConSalud",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "la rioja | La Rioja se sitúa como la CCAA donde menos se espera para una consulta con especialista",
-      "resumen": "la rioja: La Rioja se sitúa como la CCAA donde menos se espera para una consulta con especialista",
-      "enlace": "https://www.consalud.es/autonomias/la-rioja/la-rioja-se-situa-como-la-ccaa-donde-menos-se-espera-para-una-consulta-con-especialista.html",
-      "timestamp": 1796294109,
-      "fecha": "03/12 11:35"
-    },
-    {
       "medio": "Diariofarma",
       "ambito": "prensa",
       "area": "Otros / Gestión",
-      "titulo": "La Aemps completa el piloto nacional de PICO para aplicar el reglamento de HTA",
+      "titulo": "España completa el piloto nacional de PICO para aplicar el reglamento de HTA",
       "resumen": "El piloto del proceso nacional sobre población, intervención, comparador y resultados permitió a la Aemps confirmar roles, puntos de decisión y herramientas reutilizables para integrar a España en las evaluaciones clínicas conjuntas de la…",
       "enlace": "https://diariofarma.com/2026/12/03/la-aemps-completa-el-piloto-nacional-de-pico-para-aplicar-el-reglamento-europeo-de-ets",
       "timestamp": 1796293692,
       "fecha": "03/12 11:28"
-    },
-    {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Oncología y Hemato",
-      "titulo": "Tislelizumab, de BeOne Medicines, financiado por el SNS en cáncer de pulmón no microcítico",
-      "resumen": "Empresas cristinareal Jue, 03/12/2026 - 11:18 Tratamiento perioperatorio La filial española de la multinacional BeOne Medicines , ha anunciado que su anticuerpo monoclonal anti-PD-1 Tevimbra -tislelizumab- entra en financiación por el…",
-      "enlace": "https://www.diariomedico.com/medicina/empresas/tislelizumab-beone-medicines-financiado-sns-cancer-pulmon-microcitico.html",
-      "timestamp": 1796293118,
-      "fecha": "03/12 11:18"
     },
     {
       "medio": "Gaceta Médica",
@@ -354,16 +474,6 @@
       "fecha": "03/12 09:28"
     },
     {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Neurología",
-      "titulo": "Del diagnóstico tardío a la Neurología proactiva: el reto de detectar antes el Alzheimer",
-      "resumen": "Neurología saradomingo Jue, 03/12/2026 - 09:27 Reto organizativo Muchos hospitales españoles están avanzando en la reorganización de sus circuitos asistenciales para mejorar la atención a la enfermedad de Alzheimer , una patología cuyo…",
-      "enlace": "https://www.diariomedico.com/medicina/neurologia/diagnostico-tardio-neurologia-proactiva-reto-detectar-alzheimer.html",
-      "timestamp": 1796286444,
-      "fecha": "03/12 09:27"
-    },
-    {
       "medio": "Gaceta Médica",
       "ambito": "prensa",
       "area": "Otros / Gestión",
@@ -384,16 +494,6 @@
       "fecha": "03/12 08:56"
     },
     {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Neurología",
-      "titulo": "Las otras células del alzhéimer: microglía y astrocitos entran en escena",
-      "resumen": "Neurología mariasanchezmonge Jue, 03/12/2026 - 08:00 Investigación La investigación reciente está ampliando el foco de la enfermedad de Alzheimer más allá de las neuronas y de las proteínas beta-amiloide y tau. Las células no neuronales…",
-      "enlace": "https://www.diariomedico.com/medicina/neurologia/celulas-alzheimer-microglia-astrocitos-entran-escena.html",
-      "timestamp": 1796281200,
-      "fecha": "03/12 08:00"
-    },
-    {
       "medio": "Agencia SINC",
       "ambito": "prensa",
       "area": "Otros / Gestión",
@@ -402,26 +502,6 @@
       "enlace": "https://www.agenciasinc.es/Noticias/los-parasitos-de-la-malaria-circulan-entre-humanos-y-grandes-simios-que-viven-en-estrecho-contacto",
       "timestamp": 1796238005,
       "fecha": "02/12 20:00"
-    },
-    {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Cardiología",
-      "titulo": "Muere Alain Carpentier, pionero mundial de la cirugía cardíaca",
-      "resumen": "Cardiología carmentorrente Mié, 02/12/2026 - 18:41 A los 93 años El cirujano francés Alain Carpentier , pionero de las técnicas que permiten reparar y sustituir válvulas cardíacas y uno de los impulsores del corazón artificial, ha muerto…",
-      "enlace": "https://www.diariomedico.com/medicina/cardiologia/muere-alain-carpentier-pionero-mundial-cirugia-cardiaca.html",
-      "timestamp": 1796233264,
-      "fecha": "02/12 18:41"
-    },
-    {
-      "medio": "Diariofarma",
-      "ambito": "prensa",
-      "area": "Neurología",
-      "titulo": "El circuito asistencial y los biomarcadores, claves en el diagnóstico precoz del Alzheimer",
-      "resumen": "Las demoras asistenciales y el desconocimiento de los primeros síntomas de la enfermedad de Alzheimer dificultan su diagnóstico precoz. Los expertos abogan por establecer circuitos protocolizados que incorporen los biomarcadores y…",
-      "enlace": "https://diariofarma.com/2026/12/02/el-circuito-asistencial-y-los-biomarcadores-claves-en-el-diagnostico-precoz-del-alzheimer",
-      "timestamp": 1796232387,
-      "fecha": "02/12 18:26"
     },
     {
       "medio": "El Global",
@@ -444,56 +524,6 @@
       "fecha": "02/12 18:23"
     },
     {
-      "medio": "Diariofarma",
-      "ambito": "prensa",
-      "area": "Enf. Raras",
-      "titulo": "Los jefes de Agencias de HTA reclaman financiación estable ante el alza de las JCA",
-      "resumen": "Ante la ampliación del Reglamento HTA a medicamentos huérfanos en 2028 y a todos los fármacos centralizados en 2030, las agencias europeas de evaluación sanitaria piden recursos sostenidos para preservar la calidad y los plazos de los…",
-      "enlace": "https://diariofarma.com/2026/12/02/el-grupo-de-jefes-de-agencias-de-hta-reclama-financiacion-estable-ante-el-alza-de-evaluaciones-conjuntas",
-      "timestamp": 1796230629,
-      "fecha": "02/12 17:57"
-    },
-    {
-      "medio": "Gaceta Médica",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Osakidetza encara la fase final del Acuerdo Regulador del personal sanitario 2027-2030 y activa un plan especial de refuerzo para Navidad",
-      "resumen": "El borrador consolidado abarca materias como jornada, licencias, euskera e igualdad, mientras se activa un protocolo de relevo generacional mediante jubilaciones parciales",
-      "enlace": "https://gacetamedica.com/profesion/osakidetza-acuerdo-regulador-personal-sanitario-plan-especial-navidad/",
-      "timestamp": 1796230452,
-      "fecha": "02/12 17:54"
-    },
-    {
-      "medio": "Diariofarma",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Bruselas inicia el trámite para definir la etiqueta de calidad de datos en el EEDS",
-      "resumen": "La Comisión Europea abre el plazo de consulta pública sobre el proyecto de Reglamento de ejecución que fijará las especificaciones técnicas y características visuales de la etiqueta de calidad y utilidad del Espacio Europeo de Datos de…",
-      "enlace": "https://diariofarma.com/2026/12/02/bruselas-inicia-el-tramite-para-definir-la-etiqueta-de-calidad-de-datos-en-el-eeds",
-      "timestamp": 1796229774,
-      "fecha": "02/12 17:42"
-    },
-    {
-      "medio": "Gaceta Médica",
-      "ambito": "prensa",
-      "area": "Infecciosas y Vacunas",
-      "titulo": "Las aguas residuales permiten detectar cadenas de transmisión del sarampión que escapan a la vigilancia sanitaria",
-      "resumen": "Un estudio publicado en Nature Medicine demuestra que la combinación de muestras clínicas y aguas residuales mejora el seguimiento de la circulación del virus y permite identificar conexiones entre brotes que los métodos convencionales no…",
-      "enlace": "https://gacetamedica.com/investigacion/aguas-residuales-detectar-cadenas-transmision-sarampion-escapan-vigilancia-sanitaria/",
-      "timestamp": 1796229637,
-      "fecha": "02/12 17:40"
-    },
-    {
-      "medio": "Gaceta Médica",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "La Sanidad valenciana invierte 70 millones en la Historia Clínica Única y destina 235 millones a la transformación digital hasta 2027",
-      "resumen": "La Conselleria de Sanidad arranca la convergencia de sus 21 departamentos de salud para unificar el historial médico de los pacientes a finales de 2027, dentro de una estrategia que suma además 67,3 millones en equipamiento de alta…",
-      "enlace": "https://gacetamedica.com/politica/comunidad-valenciana-historia-clinica-unica-235-millones-transformacion-digital-2027/",
-      "timestamp": 1796229335,
-      "fecha": "02/12 17:35"
-    },
-    {
       "medio": "El Global",
       "ambito": "prensa",
       "area": "Endocrino y Metab.",
@@ -512,26 +542,6 @@
       "enlace": "https://www.agenciasinc.es/Noticias/huevos-de-emu-revelan-el-secreto-de-la-cascara-fuerte-por-fuera-y-fragil-por-dentro",
       "timestamp": 1796227205,
       "fecha": "02/12 17:00"
-    },
-    {
-      "medio": "El Global",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Trastuzumab deruxtecán, disponible en España para pacientes con adenocarcinoma gástrico o de la unión gastroesofágica HER2-positivo avanzado",
-      "resumen": "La disponibilidad en el SNS de este ADC de la Alianza Daiichi Sankyo | AstraZeneca se basa en los resultados positivos obtenidos en el ensayo de Fase III DESTINY-Gastric04",
-      "enlace": "https://elglobalfarma.com/industria/trastuzumab-deruxtecan-espana-adenocarcinoma-gastrico-union-gastroesofagica-her2-positivo-avanzado/",
-      "timestamp": 1796214109,
-      "fecha": "02/12 13:21"
-    },
-    {
-      "medio": "El Global",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "El programa de atención farmacéutica personalizada llega a 71 municipios de Gipuzkoa con la adhesión de Asteasu",
-      "resumen": "Con esta incorporación, ya son 71 los municipios guipuzcoanos que participan en esta iniciativa, impulsada y financiada por el Departamento de Salud del Gobierno Vasco en colaboración con el COFG",
-      "enlace": "https://elglobalfarma.com/farmacia/programa-atencion-farmaceutica-personalizada-municipios-gipuzkoa-asteasu/",
-      "timestamp": 1796208095,
-      "fecha": "02/12 11:41"
     },
     {
       "medio": "Agencia SINC",
@@ -732,16 +742,6 @@
       "enlace": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-plasmid-dna-based-immunotherapy-adults-recurrent-respiratory-papillomatosis",
       "timestamp": 1793392328,
       "fecha": "30/10 21:32"
-    },
-    {
-      "medio": "FDA (EE.UU.)",
-      "ambito": "internacional",
-      "area": "Otros / Gestión",
-      "titulo": "FDA Launches New Program to Advance Neuroscience Medical Product Development",
-      "resumen": "FDA announces the launch of the Neuroscience Advancement and Innovation Nexus (NAIN), a new agency program aligned with the Trump Administration’s efforts to accelerate medical innovation and deliver breakthrough treatments.",
-      "enlace": "http://www.fda.gov/news-events/press-announcements/fda-launches-new-program-advance-neuroscience-medical-product-development",
-      "timestamp": 1792688299,
-      "fecha": "22/10 18:58"
     }
   ]
 }
