@@ -1,8 +1,28 @@
 {
-  "actualizado": "02/12/2026 19:31",
+  "actualizado": "03/12/2026 08:30",
   "fuentes_ok": 10,
-  "total": 71,
+  "total": 72,
   "noticias": [
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Neurología",
+      "titulo": "Las otras células del alzhéimer: microglía y astrocitos entran en escena",
+      "resumen": "Neurología mariasanchezmonge Jue, 03/12/2026 - 08:00 Investigación La investigación reciente está ampliando el foco de la enfermedad de Alzheimer más allá de las neuronas y de las proteínas beta-amiloide y tau. Las células no neuronales…",
+      "enlace": "https://www.diariomedico.com/medicina/neurologia/celulas-alzheimer-microglia-astrocitos-entran-escena.html",
+      "timestamp": 1796281200,
+      "fecha": "03/12 08:00"
+    },
+    {
+      "medio": "Agencia SINC",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Los parásitos de la malaria circulan entre humanos y grandes simios que viven en estrecho contacto",
+      "resumen": "Un estudio realizado en Gabón revela que el 12,8 % de las infecciones detectadas por Plasmodium corresponden a especies presentes en hospedadores no habituales. El fenómeno es más frecuente en entornos domésticos y de semicautividad, lo…",
+      "enlace": "https://www.agenciasinc.es/Noticias/los-parasitos-de-la-malaria-circulan-entre-humanos-y-grandes-simios-que-viven-en-estrecho-contacto",
+      "timestamp": 1796238005,
+      "fecha": "02/12 20:00"
+    },
     {
       "medio": "Diario Médico",
       "ambito": "prensa",
@@ -542,16 +562,6 @@
       "enlace": "https://www.agenciasinc.es/Noticias/mas-de-4-000-especies-animales-afrontaran-temperaturas-record-durante-el-nino",
       "timestamp": 1796118568,
       "fecha": "01/12 10:49"
-    },
-    {
-      "medio": "Agencia SINC",
-      "ambito": "prensa",
-      "area": "Infecciosas y Vacunas",
-      "titulo": "El diagnóstico tardío del VIH acelera el envejecimiento celular",
-      "resumen": "Según una investigación liderada por el Hospital Clínic de Barcelona, la infección por VIH refuerza la senescencia celular, especialmente en personas diagnosticadas en fases avanzadas. En el mundo, 41 millones de personas viven con el…",
-      "enlace": "https://www.agenciasinc.es/Noticias/el-diagnostico-tardio-del-vih-acelera-el-envejecimiento-celular",
-      "timestamp": 1796080209,
-      "fecha": "01/12 00:10"
     },
     {
       "medio": "EMA",
