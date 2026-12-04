@@ -1,14 +1,44 @@
 {
-  "actualizado": "03/12/2026 19:32",
+  "actualizado": "04/12/2026 08:30",
   "fuentes_ok": 10,
-  "total": 74,
+  "total": 72,
   "noticias": [
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Endocrino y Metab.",
+      "titulo": "GLP-1 ante el examen de la vida real: la falta de persistencia limita su efectividad",
+      "resumen": "Endocrinología naiarabrocal Vie, 04/12/2026 - 08:01 Investigación Millones de personas en todo el mundo utilizan fármacos basados en el GLP-1 para perder peso. En Estados Unidos, el 11% de la población adulta afirma utilizar estos…",
+      "enlace": "https://www.diariomedico.com/medicina/endocrinologia/glp-1-examen-vida-real-falta-persistencia-limita-efectividad.html",
+      "timestamp": 1796367660,
+      "fecha": "04/12 08:01"
+    },
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Cochrane cuestiona la eficacia del láser vaginal y la radiofrecuencia en menopausia",
+      "resumen": "Ginecología y Obstetricia naiarabrocal Vie, 04/12/2026 - 01:57 Metaanálisis El láser vaginal y la radiofrecuencia para el tratamiento del síndrome genitourinario de la menopausia no parecen aportar beneficios clínicamente relevantes a…",
+      "enlace": "https://www.diariomedico.com/medicina/ginecologia/cochrane-cuestiona-eficacia-laser-vaginal-radiofrecuencia-menopausia.html",
+      "timestamp": 1796345820,
+      "fecha": "04/12 01:57"
+    },
+    {
+      "medio": "Agencia SINC",
+      "ambito": "prensa",
+      "area": "Neurología",
+      "titulo": "Los calamares nacen con una ‘fuente de neuronas’ externa que ayuda a desarrollar su cerebro",
+      "resumen": "Las denominadas fontes neurales actúan como autopistas celulares que abastecen al sistema nervioso central tras la eclosión y revelan una vía evolutiva completamente distinta a la de los vertebrados.",
+      "enlace": "https://www.agenciasinc.es/Noticias/los-calamares-nacen-con-una-fuente-de-neuronas-externa-que-ayuda-a-desarrollar-su-cerebro",
+      "timestamp": 1796324407,
+      "fecha": "03/12 20:00"
+    },
     {
       "medio": "Diariofarma",
       "ambito": "prensa",
       "area": "Otros / Gestión",
       "titulo": "Andalucía crea su Red de I+D de Salud Pública y relanza la EASP hasta 2030",
-      "resumen": "El proyecto que incluye la primera Red Andaluza de Investigación de Salud Pública y una alianza directa con el Servicio Andaluz de Salud.",
+      "resumen": "El proyecto incluye la primera Red Andaluza de Investigación de Salud Pública y una alianza directa con el Servicio Andaluz de Salud.",
       "enlace": "https://diariofarma.com/2026/12/03/andalucia-crea-su-red-de-investigacion-de-salud-publica-y-relanza-la-easp-hasta-2030",
       "timestamp": 1796322155,
       "fecha": "03/12 19:22"
@@ -224,26 +254,6 @@
       "fecha": "03/12 15:23"
     },
     {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Infecciosas y Vacunas",
-      "titulo": "La levadura que descubre cómo la covid puede resistir a los antivirales",
-      "resumen": "Industria Farmacéutica carmentorrente Jue, 03/12/2026 - 14:46 Publicado en la revista 'Antiviral Research' El equipo de investigación dirigido por Víctor J. Cid y Teresa Fernández-Acero , del departamento de Microbiología y Parasitología…",
-      "enlace": "https://www.diariomedico.com/farmacia/industria/levadura-descubre-covid-resistir-antivirales.html",
-      "timestamp": 1796305560,
-      "fecha": "03/12 14:46"
-    },
-    {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "El modelo catalán se burocratiza: los gestores reclaman recuperar capacidad de decisión",
-      "resumen": "Política y Normativa carmenfernandez Jue, 03/12/2026 - 14:33 Comunidades autónomas La Sociedad Catalana de Gestión Sanitaria (SCGS) , que ha comenzado hoy su III Congreso en Sitges , Barcelona, alerta de la pérdida de autonomía de gestión…",
-      "enlace": "https://www.diariomedico.com/medicina/politica/modelo-catalan-burocratiza-gestores-reclaman-recuperar-capacidad-decision.html",
-      "timestamp": 1796304799,
-      "fecha": "03/12 14:33"
-    },
-    {
       "medio": "El Global",
       "ambito": "prensa",
       "area": "Otros / Gestión",
@@ -304,16 +314,6 @@
       "fecha": "03/12 12:35"
     },
     {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "La justicia declara que el Hospital Doctor Negrín vulneró el derecho a la huelga",
-      "resumen": "Profesión soledadvalle Jue, 03/12/2026 - 12:24 Sentencia El Tribunal Superior de Justicia de Canarias ha declarado que el Hospital Universitario de Gran Canaria Doctor Negrín vulneró el derecho de huelga de los médicos al promover la…",
-      "enlace": "https://www.diariomedico.com/medicina/profesion/justicia-declara-hospital-doctor-negrin-vulnero-derecho-huelga.html",
-      "timestamp": 1796297040,
-      "fecha": "03/12 12:24"
-    },
-    {
       "medio": "Diariofarma",
       "ambito": "prensa",
       "area": "Otros / Gestión",
@@ -342,16 +342,6 @@
       "enlace": "https://diariofarma.com/2026/12/03/el-virgen-del-rocio-se-incorpora-al-servicio-de-entrega-de-medicacion-en-farmacias",
       "timestamp": 1796296230,
       "fecha": "03/12 12:10"
-    },
-    {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Endocrino y Metab.",
-      "titulo": "El uso paterno de antidepresivos antes del embarazo parece elevar el riesgo metabólico infantil",
-      "resumen": "Psiquiatría raquelserrano Jue, 03/12/2026 - 12:00 Estudio en 'BMJ' sobre más de un millón de niños El uso de antidepresivos entre los hombres en edad reproductiva ha aumentado en los últimos años. Diversos estudios han examinado…",
-      "enlace": "https://www.diariomedico.com/medicina/psiquiatria/paterno-antidepresivos-embarazo-parece-elevar-riesgo-metabolico-infantil.html",
-      "timestamp": 1796295621,
-      "fecha": "03/12 12:00"
     },
     {
       "medio": "Diariofarma",
@@ -582,16 +572,6 @@
       "enlace": "https://www.agenciasinc.es/Noticias/eva-rodriguez-de-sinc-gana-el-premio-de-la-catedra-fundacion-asisa-de-comunicacion-sanitaria",
       "timestamp": 1796137203,
       "fecha": "01/12 16:00"
-    },
-    {
-      "medio": "Agencia SINC",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Crean bebidas 0,0 con cuerpo, sabor y que ‘rascan’ como las alcohólicas",
-      "resumen": "Un equipo de investigadores belgas ha utilizado modelos de aprendizaje automático para descifrar las moléculas que aportan cuerpo, aroma y sensación de calor en la cerveza y el gin tonic. La combinación de compuestos como el glicerol, la…",
-      "enlace": "https://www.agenciasinc.es/Noticias/crean-bebidas-0-0-con-cuerpo-sabor-y-que-rascan-como-las-alcoholicas",
-      "timestamp": 1796131252,
-      "fecha": "01/12 14:20"
     },
     {
       "medio": "EMA",
