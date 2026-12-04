@@ -1,8 +1,88 @@
 {
-  "actualizado": "04/12/2026 14:01",
+  "actualizado": "04/12/2026 19:30",
   "fuentes_ok": 10,
   "total": 73,
   "noticias": [
+    {
+      "medio": "Gaceta Médica",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Discordia en el Interterritorial hasta el último minuto: intrahistoria de la última polémica por la Agencia de Salud Pública",
+      "resumen": "Sanidad desconvoca el CISNS previsto para el 11 de diciembre tras la ausencia de las comunidades del PP en la Comisión Delegada en un contexto de hartazgo de las autonomías con la gestión del órgano por parte del Ministerio",
+      "enlace": "https://gacetamedica.com/politica/discordia-interterritorial-polemica-agencia-estatal-salud-publica/",
+      "timestamp": 1796404465,
+      "fecha": "04/12 18:14"
+    },
+    {
+      "medio": "Diariofarma",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Las exigencias documentales de las JCA provocan ya la suspensión de cuatro evaluaciones",
+      "resumen": "El sistema europeo de evaluación clínica conjunta acumula cinco procedimientos suspendidos frente a seis informes publicados y otros 19 en curso. Las deficiencias de los dosieres han motivado cuatro interrupciones, casi once meses…",
+      "enlace": "https://diariofarma.com/2026/12/04/las-exigencias-documentales-de-las-jca-provocan-ya-la-suspension-de-cuatro-evaluaciones",
+      "timestamp": 1796400180,
+      "fecha": "04/12 17:03"
+    },
+    {
+      "medio": "EMA",
+      "ambito": "regulacion",
+      "area": "Otros / Gestión",
+      "titulo": "EMA welcomes publication of new EU pharmaceutical legislation",
+      "resumen": "EMA welcomes the publication of the new European Union (EU) pharmaceutical legislation (NPL), concluding the legislative process of what is the most significant reform of the…, Today marks the beginning of an exciting new chapter for…",
+      "enlace": "https://www.ema.europa.eu/en/news/ema-welcomes-publication-new-eu-pharmaceutical-legislation",
+      "timestamp": 1796398680,
+      "fecha": "04/12 16:38"
+    },
+    {
+      "medio": "ConSalud",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "castilla-la mancha | Castilla-La Mancha refuerza su apuesta por la salud digital para mejorar la atención a los pacientes",
+      "resumen": "castilla-la mancha: Castilla-La Mancha refuerza su apuesta por la salud digital para mejorar la atención a los pacientes",
+      "enlace": "https://www.consalud.es/autonomias/castilla-la-mancha/castilla-la-mancha-refuerza-su-apuesta-por-la-salud-digital-para-mejorar-la-atencion-a-los-pacientes.html",
+      "timestamp": 1796391872,
+      "fecha": "04/12 14:44"
+    },
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Los resultados sanitarios los marca la gestión, no la titularidad de los centros",
+      "resumen": "Política y Normativa carmenfernandez Vie, 04/12/2026 - 14:42 Evaluación sanitaria Un informe de La Unió , Asociación de Entidades Sanitarias y Sociales, sobre la evolución de 2017 a 2024 de los datos de indicadores recogidos por la…",
+      "enlace": "https://www.diariomedico.com/medicina/politica/resultados-sanitarios-marca-gestion-titularidad-centros.html",
+      "timestamp": 1796391764,
+      "fecha": "04/12 14:42"
+    },
+    {
+      "medio": "Diariofarma",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "MedTech Europe apoya el voto europeo sobre productos sanitarios in vitro, pero pide varios ajustes",
+      "resumen": "La patronal europea celebró el voto de la comisión de Salud Pública sobre la reforma de los reglamentos de productos sanitarios y diagnóstico in vitro. Pese al respaldo general, la entidad reclamó ajustes en ciberseguridad, plazos y…",
+      "enlace": "https://diariofarma.com/2026/12/04/medtech-europe-apoya-el-voto-europeo-sobre-productos-sanitarios-pero-pide-varios-ajustes",
+      "timestamp": 1796390926,
+      "fecha": "04/12 14:28"
+    },
+    {
+      "medio": "Agencia SINC",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Detectan 'contaminantes eternos' en todas las aves analizadas de cuatro grandes humedales españoles",
+      "resumen": "Un estudio de SEO/BirdLife y el IDAEA-CSIC confirma la presencia de PFAS en 376 flamencos y gaviotas del delta del Ebro, Doñana, las marismas del Odiel y la laguna de Fuente de Piedra, con concentraciones especialmente elevadas en los…",
+      "enlace": "https://www.agenciasinc.es/Noticias/detectan-contaminantes-eternos-en-todas-las-aves-analizadas-de-cuatro-grandes-humedales-espanoles",
+      "timestamp": 1796389477,
+      "fecha": "04/12 14:04"
+    },
+    {
+      "medio": "Agencia SINC",
+      "ambito": "prensa",
+      "area": "Oncología y Hemato",
+      "titulo": "Asocian nuevos rasgos genéticos al riesgo y supervivencia del cáncer de páncreas",
+      "resumen": "Una investigación del Centro Nacional de Investigaciones Oncológicas identifica características del genoma que estiman el riesgo de desarrollar cáncer de páncreas. El hallazgo da pistas para identificar pacientes que podrían responder a…",
+      "enlace": "https://www.agenciasinc.es/Noticias/asocian-nuevos-rasgos-geneticos-al-riesgo-y-supervivencia-del-cancer-de-pancreas",
+      "timestamp": 1796389428,
+      "fecha": "04/12 14:03"
+    },
     {
       "medio": "ConSalud",
       "ambito": "prensa",
@@ -264,16 +344,6 @@
       "fecha": "04/12 12:06"
     },
     {
-      "medio": "ConSalud",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "sanidad privada | Quirónprevención se suma a la Carrera de las Empresas de Madrid y Barcelona 2026",
-      "resumen": "sanidad privada: Quirónprevención se suma a la Carrera de las Empresas de Madrid y Barcelona 2026",
-      "enlace": "https://www.consalud.es/industria/sanidad-privada/quironprevencion-se-suma-a-la-carrera-de-las-empresas-de-madrid-y-barcelona-2026.html",
-      "timestamp": 1796380894,
-      "fecha": "04/12 11:41"
-    },
-    {
       "medio": "Agencia SINC",
       "ambito": "prensa",
       "area": "Otros / Gestión",
@@ -284,14 +354,14 @@
       "fecha": "04/12 11:40"
     },
     {
-      "medio": "EMA",
-      "ambito": "regulacion",
-      "area": "Otros / Gestión",
-      "titulo": "EMA welcomes publication of new EU pharmaceutical legislation",
-      "resumen": "EMA welcomes the publication of the new European Union (EU) pharmaceutical legislation (NPL), concluding the legislative process of what is the most significant reform of the…, Today marks the beginning of an exciting new chapter for…",
-      "enlace": "https://www.ema.europa.eu/en/news/ema-welcomes-publication-new-eu-pharmaceutical-legislation",
-      "timestamp": 1796380500,
-      "fecha": "04/12 11:35"
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Oncología y Hemato",
+      "titulo": "Paso de gigante: nuevos rasgos genéticos acercan la prevención al cáncer de páncreas",
+      "resumen": "Oncología raquelserrano Vie, 04/12/2026 - 11:32 Una 'app' recogerá riesgo personal Conseguir la prevención del cáncer de páncreas , enfermedad que registra una de las mortalidades más elevadas por cáncer. Según datos de la Sociedad…",
+      "enlace": "https://www.diariomedico.com/medicina/oncologia/paso-gigante-nuevos-rasgos-geneticos-acercan-prevencion-cancer-pancreas.html",
+      "timestamp": 1796380325,
+      "fecha": "04/12 11:32"
     },
     {
       "medio": "Diariofarma",
@@ -362,26 +432,6 @@
       "enlace": "https://gacetamedica.com/profesion/medicos-culpan-gestion-ministerio-listas-espera-maquilladas/",
       "timestamp": 1796369995,
       "fecha": "04/12 08:39"
-    },
-    {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Endocrino y Metab.",
-      "titulo": "GLP-1 ante el examen de la vida real: la falta de persistencia limita su efectividad",
-      "resumen": "Endocrinología naiarabrocal Vie, 04/12/2026 - 08:01 Investigación Millones de personas en todo el mundo utilizan fármacos basados en el GLP-1 para perder peso. En Estados Unidos, el 11% de la población adulta afirma utilizar estos…",
-      "enlace": "https://www.diariomedico.com/medicina/endocrinologia/glp-1-examen-vida-real-falta-persistencia-limita-efectividad.html",
-      "timestamp": 1796367660,
-      "fecha": "04/12 08:01"
-    },
-    {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Cochrane cuestiona la eficacia del láser vaginal y la radiofrecuencia en menopausia",
-      "resumen": "Ginecología y Obstetricia naiarabrocal Vie, 04/12/2026 - 01:57 Metaanálisis El láser vaginal y la radiofrecuencia para el tratamiento del síndrome genitourinario de la menopausia no parecen aportar beneficios clínicamente relevantes a…",
-      "enlace": "https://www.diariomedico.com/medicina/ginecologia/cochrane-cuestiona-eficacia-laser-vaginal-radiofrecuencia-menopausia.html",
-      "timestamp": 1796345820,
-      "fecha": "04/12 01:57"
     },
     {
       "medio": "Agencia SINC",
@@ -474,16 +524,6 @@
       "fecha": "03/12 16:15"
     },
     {
-      "medio": "Gaceta Médica",
-      "ambito": "prensa",
-      "area": "Infecciosas y Vacunas",
-      "titulo": "Sanidad prorrogará otros tres meses la decisión sobre la especialidad de Infecciosas: decidirá el próximo Gobierno",
-      "resumen": "El Ministerio ha comunicado a la SEIMC el uso de otra prórroga extraordinaria de tres meses para resolver el expediente de creación de la especialidad vía MIR hasta el próximo 3 de marzo",
-      "enlace": "https://gacetamedica.com/profesion/infecciosas-sanidad-prorrogara-decision-especialidad-proximo-gobierno/",
-      "timestamp": 1796309262,
-      "fecha": "03/12 15:47"
-    },
-    {
       "medio": "El Global",
       "ambito": "prensa",
       "area": "Otros / Gestión",
@@ -492,26 +532,6 @@
       "enlace": "https://elglobalfarma.com/politica/nueva-legislacion-farmaceutica-ue-vigor-23-diciembre/",
       "timestamp": 1796301605,
       "fecha": "03/12 13:40"
-    },
-    {
-      "medio": "Diariofarma",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "“Necesitamos que más comunidades participen con voto, no solamente con voz”",
-      "resumen": "Entrevista con la subdirectora general de Farmacia del Sermas, María José Calvo, en la que avanza la aprobación de la Comisión de Farmacia, la incorporación de criterios de calidad en las compras centralizadas y reclama un mayor peso…",
-      "enlace": "https://diariofarma.com/2026/12/03/necesitamos-que-mas-comunidades-participen-con-voto-no-solamente-con-voz",
-      "timestamp": 1796301480,
-      "fecha": "03/12 13:38"
-    },
-    {
-      "medio": "Diariofarma",
-      "ambito": "prensa",
-      "area": "Endocrino y Metab.",
-      "titulo": "El ‘horizon scanning’ holandés anticipa más fármacos de obesidad y vacunas oncológicas",
-      "resumen": "El sistema neerlandés de identificación temprana de medicamentos prevé la llegada de 569 nuevos fármacos al mercado europeo en dos años y destaca la expansión de los tratamientos contra la obesidad y las vacunas para prevenir recurrencias…",
-      "enlace": "https://diariofarma.com/2026/12/03/el-horizon-scanning-holandes-anticipa-mas-farmacos-de-obesidad-y-vacunas-oncologicas",
-      "timestamp": 1796301126,
-      "fecha": "03/12 13:32"
     },
     {
       "medio": "El Global",
@@ -562,26 +582,6 @@
       "enlace": "https://www.agenciasinc.es/Noticias/los-parasitos-de-la-malaria-circulan-entre-humanos-y-grandes-simios-que-viven-en-estrecho-contacto",
       "timestamp": 1796238005,
       "fecha": "02/12 20:00"
-    },
-    {
-      "medio": "Agencia SINC",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Huevos de emú revelan el secreto de la cáscara: fuerte por fuera y frágil por dentro",
-      "resumen": "La cáscara de los huevos de ave aguanta presión desde fuera, pero se rompe con facilidad cuando el pollito la pica desde dentro. Un estudio con huevos de emú publicado en Nature muestra que la clave está en la unión entre la cáscara dura…",
-      "enlace": "https://www.agenciasinc.es/Noticias/huevos-de-emu-revelan-el-secreto-de-la-cascara-fuerte-por-fuera-y-fragil-por-dentro",
-      "timestamp": 1796227205,
-      "fecha": "02/12 17:00"
-    },
-    {
-      "medio": "Agencia SINC",
-      "ambito": "prensa",
-      "area": "Endocrino y Metab.",
-      "titulo": "El efecto de la restricción calórica en la preservación de la memoria varía según el sexo",
-      "resumen": "Un estudio del Instituto de Neurociencias de la UAB analiza cómo la restricción calórica en la dieta y la administración de butirato sódico influyen en el aprendizaje, la memoria y el metabolismo de ratas envejecidas. Los resultados…",
-      "enlace": "https://www.agenciasinc.es/Noticias/el-efecto-de-la-restriccion-calorica-en-la-preservacion-de-la-memoria-varia-segun-el-sexo",
-      "timestamp": 1796206804,
-      "fecha": "02/12 11:20"
     },
     {
       "medio": "EMA",
