@@ -1,33 +1,43 @@
 {
-  "actualizado": "05/12/2026 08:30",
+  "actualizado": "05/12/2026 14:00",
   "fuentes_ok": 10,
   "total": 72,
   "noticias": [
     {
       "medio": "Diario Médico",
       "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "¿Aprobarías el MIR sin volver a estudiar? Un médico lleva diez años poniéndose a prueba",
-      "resumen": "MIR saradomingo Sáb, 05/12/2026 - 08:00 FSE El examen MIR es uno de esos días que quedan grabados a fuego en la memoria de un médico. Unos tienen un recuerdo maravilloso y en otros muchos su memoria sitúa esas sensaciones en el apartado…",
-      "enlace": "https://www.diariomedico.com/medicina/medico-joven/mir/aprobarias-mir-volver-estudiar-medico-lleva-diez-anos-poniendose-prueba.html",
-      "timestamp": 1796454000,
-      "fecha": "05/12 08:00"
+      "area": "Cardiología",
+      "titulo": "No es hipertensión, pero las arterias ya empiezan a notar la aterosclerosis",
+      "resumen": "Cardiología raquelserrano Sáb, 05/12/2026 - 11:00 Daño vascular subclínico Tener una presión arterial en cifras elevadas, 120-139/70-89 mmHg , sin que se considere un diagnóstico de hipertensión arterial (HTA), socava la salud…",
+      "enlace": "https://www.diariomedico.com/medicina/cardiologia/hipertension-arterias-empiezan-notar-aterosclerosis.html",
+      "timestamp": 1796464800,
+      "fecha": "05/12 11:00"
     },
     {
       "medio": "Diario Médico",
       "ambito": "prensa",
       "area": "Otros / Gestión",
-      "titulo": "Condena al Ib-Salut por omitir una nasofibroscopia antes de cerrar un traqueostoma: la paciente falleció",
-      "resumen": "Política y Normativa soledadvalle Sáb, 05/12/2026 - 08:00 Sala Contenciosa-administrativa La paciente, una mujer con antecedentes relevantes de afectación de otorrinolaringología y tras haber superado un proceso oncológico, falleció horas…",
-      "enlace": "https://www.diariomedico.com/medicina/politica/condena-ib-salut-omitir-nasofibroscopia-cerrar-traqueostoma-paciente-fallecio.html",
-      "timestamp": 1796454000,
-      "fecha": "05/12 08:00"
+      "titulo": "La Comunidad Valenciana busca reducir un 25% las citas imprevistas para renovar la medicación crónica",
+      "resumen": "Atención Primaria saradomingo Sáb, 05/12/2026 - 10:20 Farmacia asistencial El 1 de octubre se puso en marcha en la Comunidad Valenciana un nuevo programa para facilitar la continuidad asistencial farmacoterapéutica de los pacientes con…",
+      "enlace": "https://www.diariomedico.com/farmacia/primaria/comunidad-valenciana-busca-reducir-25-citas-imprevistas-renovar-medicacion-cronica.html",
+      "timestamp": 1796462437,
+      "fecha": "05/12 10:20"
     },
     {
       "medio": "Diario Médico",
       "ambito": "prensa",
       "area": "Otros / Gestión",
-      "titulo": "Los 'snacks' que comemos de adolescentes puede pasar factura a nuestra salud intestinal años después",
+      "titulo": "Detectar la fatiga antes de la lesión: el experimento que llevará los biosensores al maratón",
+      "resumen": "Medicina de la Educación Física y el Deporte saradomingo Sáb, 05/12/2026 - 09:55 Campo de pruebas Mañana, 6 de diciembre, se celebra la maratón de Valencia y, además de un espectáculo deportivo y lúdico, se convertirá en un auténtico…",
+      "enlace": "https://www.diariomedico.com/medicina/medicina-deporte/detectar-fatiga-lesion-experimento-llevara-biosensores-maraton.html",
+      "timestamp": 1796460931,
+      "fecha": "05/12 09:55"
+    },
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Los 'snacks' que comemos de adolescentes pueden pasar factura a nuestra salud intestinal años después",
       "resumen": "Aparato Digestivo raquelserrano Sáb, 05/12/2026 - 08:00 Frutas y pescado limitan la posibilidad Un elevado consumo de aperitivos salados o una dieta no saludable con exceso de este tipo de 'snacks' eleva el riesgo de desarrollar…",
       "enlace": "https://www.diariomedico.com/medicina/aparato-digestivo/snacks-comemos-adolescentes-pasar-factura-salud-intestinal-anos-despues.html",
       "timestamp": 1796454000,
@@ -102,16 +112,6 @@
       "enlace": "https://www.consalud.es/autonomias/castilla-la-mancha/castilla-la-mancha-refuerza-su-apuesta-por-la-salud-digital-para-mejorar-la-atencion-a-los-pacientes.html",
       "timestamp": 1796391872,
       "fecha": "04/12 14:44"
-    },
-    {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Los resultados sanitarios los marca la gestión, no la titularidad de los centros",
-      "resumen": "Política y Normativa carmenfernandez Vie, 04/12/2026 - 14:42 Evaluación sanitaria Un informe de La Unió , Asociación de Entidades Sanitarias y Sociales, sobre la evolución de 2017 a 2024 de los datos de indicadores recogidos por la…",
-      "enlace": "https://www.diariomedico.com/medicina/politica/resultados-sanitarios-marca-gestion-titularidad-centros.html",
-      "timestamp": 1796391764,
-      "fecha": "04/12 14:42"
     },
     {
       "medio": "Diariofarma",
