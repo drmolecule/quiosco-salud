@@ -1,8 +1,28 @@
 {
-  "actualizado": "05/12/2026 14:00",
+  "actualizado": "05/12/2026 19:32",
   "fuentes_ok": 10,
-  "total": 72,
+  "total": 70,
   "noticias": [
+    {
+      "medio": "ConSalud",
+      "ambito": "prensa",
+      "area": "Neurología",
+      "titulo": "pacientes | ¿Puede un aroma mejorar la memoria? Así influyen las experiencias sensoriales en el cerebro",
+      "resumen": "pacientes: ¿Puede un aroma mejorar la memoria? Así influyen las experiencias sensoriales en el cerebro",
+      "enlace": "https://www.consalud.es/pacientes/puede-un-aroma-mejorar-la-memoria-asi-influyen-las-experiencias-sensoriales-en-el-cerebro.html",
+      "timestamp": 1796482802,
+      "fecha": "05/12 16:00"
+    },
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Confirmado: las sustancias químicas presentes en la vida cotidiana dañan la salud",
+      "resumen": "Investigación raquelserrano Sáb, 05/12/2026 - 13:35 Nuevo informe de la OMS y de la PNUMA Un nuevo informe de la Organización Mundial de la Salud (OMS) y el Programa de Naciones Unidas para el Medio Ambiente (PNUMA) confirma que la…",
+      "enlace": "https://www.diariomedico.com/farmacia/investigacion/confirmado-sustancias-quimicas-presentes-vida-cotidiana-danan-salud.html",
+      "timestamp": 1796474142,
+      "fecha": "05/12 13:35"
+    },
     {
       "medio": "Diario Médico",
       "ambito": "prensa",
@@ -12,36 +32,6 @@
       "enlace": "https://www.diariomedico.com/medicina/cardiologia/hipertension-arterias-empiezan-notar-aterosclerosis.html",
       "timestamp": 1796464800,
       "fecha": "05/12 11:00"
-    },
-    {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "La Comunidad Valenciana busca reducir un 25% las citas imprevistas para renovar la medicación crónica",
-      "resumen": "Atención Primaria saradomingo Sáb, 05/12/2026 - 10:20 Farmacia asistencial El 1 de octubre se puso en marcha en la Comunidad Valenciana un nuevo programa para facilitar la continuidad asistencial farmacoterapéutica de los pacientes con…",
-      "enlace": "https://www.diariomedico.com/farmacia/primaria/comunidad-valenciana-busca-reducir-25-citas-imprevistas-renovar-medicacion-cronica.html",
-      "timestamp": 1796462437,
-      "fecha": "05/12 10:20"
-    },
-    {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Detectar la fatiga antes de la lesión: el experimento que llevará los biosensores al maratón",
-      "resumen": "Medicina de la Educación Física y el Deporte saradomingo Sáb, 05/12/2026 - 09:55 Campo de pruebas Mañana, 6 de diciembre, se celebra la maratón de Valencia y, además de un espectáculo deportivo y lúdico, se convertirá en un auténtico…",
-      "enlace": "https://www.diariomedico.com/medicina/medicina-deporte/detectar-fatiga-lesion-experimento-llevara-biosensores-maraton.html",
-      "timestamp": 1796460931,
-      "fecha": "05/12 09:55"
-    },
-    {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Los 'snacks' que comemos de adolescentes pueden pasar factura a nuestra salud intestinal años después",
-      "resumen": "Aparato Digestivo raquelserrano Sáb, 05/12/2026 - 08:00 Frutas y pescado limitan la posibilidad Un elevado consumo de aperitivos salados o una dieta no saludable con exceso de este tipo de 'snacks' eleva el riesgo de desarrollar…",
-      "enlace": "https://www.diariomedico.com/medicina/aparato-digestivo/snacks-comemos-adolescentes-pasar-factura-salud-intestinal-anos-despues.html",
-      "timestamp": 1796454000,
-      "fecha": "05/12 08:00"
     },
     {
       "medio": "Diariofarma",
@@ -362,16 +352,6 @@
       "enlace": "https://diariofarma.com/2026/12/04/la-sefh-refuerza-la-integracion-del-farmaceutico-hospitalario-en-urgencias",
       "timestamp": 1796382496,
       "fecha": "04/12 12:08"
-    },
-    {
-      "medio": "ConSalud",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "murcia | Ribera Hospital de Molina organiza una jornada de hemodonación",
-      "resumen": "murcia: Ribera Hospital de Molina organiza una jornada de hemodonación",
-      "enlace": "https://www.consalud.es/autonomias/murcia/ribera-hospital-de-molina-organiza-una-jornada-de-hemodonacion.html",
-      "timestamp": 1796382403,
-      "fecha": "04/12 12:06"
     },
     {
       "medio": "Agencia SINC",
