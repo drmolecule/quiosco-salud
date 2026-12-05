@@ -1,8 +1,68 @@
 {
-  "actualizado": "04/12/2026 19:30",
+  "actualizado": "05/12/2026 08:30",
   "fuentes_ok": 10,
-  "total": 73,
+  "total": 72,
   "noticias": [
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "¿Aprobarías el MIR sin volver a estudiar? Un médico lleva diez años poniéndose a prueba",
+      "resumen": "MIR saradomingo Sáb, 05/12/2026 - 08:00 FSE El examen MIR es uno de esos días que quedan grabados a fuego en la memoria de un médico. Unos tienen un recuerdo maravilloso y en otros muchos su memoria sitúa esas sensaciones en el apartado…",
+      "enlace": "https://www.diariomedico.com/medicina/medico-joven/mir/aprobarias-mir-volver-estudiar-medico-lleva-diez-anos-poniendose-prueba.html",
+      "timestamp": 1796454000,
+      "fecha": "05/12 08:00"
+    },
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Condena al Ib-Salut por omitir una nasofibroscopia antes de cerrar un traqueostoma: la paciente falleció",
+      "resumen": "Política y Normativa soledadvalle Sáb, 05/12/2026 - 08:00 Sala Contenciosa-administrativa La paciente, una mujer con antecedentes relevantes de afectación de otorrinolaringología y tras haber superado un proceso oncológico, falleció horas…",
+      "enlace": "https://www.diariomedico.com/medicina/politica/condena-ib-salut-omitir-nasofibroscopia-cerrar-traqueostoma-paciente-fallecio.html",
+      "timestamp": 1796454000,
+      "fecha": "05/12 08:00"
+    },
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Los 'snacks' que comemos de adolescentes puede pasar factura a nuestra salud intestinal años después",
+      "resumen": "Aparato Digestivo raquelserrano Sáb, 05/12/2026 - 08:00 Frutas y pescado limitan la posibilidad Un elevado consumo de aperitivos salados o una dieta no saludable con exceso de este tipo de 'snacks' eleva el riesgo de desarrollar…",
+      "enlace": "https://www.diariomedico.com/medicina/aparato-digestivo/snacks-comemos-adolescentes-pasar-factura-salud-intestinal-anos-despues.html",
+      "timestamp": 1796454000,
+      "fecha": "05/12 08:00"
+    },
+    {
+      "medio": "Diariofarma",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "La Red Únicas arranca en Cataluña para compartir datos EE.RR. pediátricas",
+      "resumen": "Los hospitales Sant Joan de Déu, Vall d’Hebron y Parc Taulí iniciaron la fase piloto del Proyecto Únicas en Cataluña. La plataforma comparte información clínica pediátrica y activa sus primeros circuitos asistenciales junto a Asturias y…",
+      "enlace": "https://diariofarma.com/2026/12/04/la-red-unicas-arranca-en-cataluna-para-compartir-datos-ee-rr-pediatricas",
+      "timestamp": 1796410528,
+      "fecha": "04/12 19:55"
+    },
+    {
+      "medio": "Diariofarma",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "El CGCOF traslada al Rey el compromiso social y asistencial de la farmacia española",
+      "resumen": "Felipe VI recibe en audiencia en el Palacio de La Zarzuela a la Asamblea General del Consejo General de Colegios Oficiales de Farmacéuticos con motivo del 110 aniversario de la institución, que representa a más de 82.300 colegiados.",
+      "enlace": "https://diariofarma.com/2026/12/04/el-cgcof-traslada-al-rey-el-compromiso-social-y-asistencial-de-la-farmacia-espanola",
+      "timestamp": 1796409707,
+      "fecha": "04/12 19:41"
+    },
+    {
+      "medio": "Diariofarma",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "La Eurocámara avala reformar los reglamentos europeos de productos sanitarios e in vitro",
+      "resumen": "SANT aprueba el informe dpara simplificar los reglamentos de productos sanitarios y diagnóstico in vitro, agilizar certificaciones y reforzar el papel de la EMA ante faltas de suministro. Además elimina la caducidad general de los…",
+      "enlace": "https://diariofarma.com/2026/12/04/la-eurocamara-avala-reformar-los-reglamentos-europeos-de-productos-sanitarios-e-in-vitro",
+      "timestamp": 1796408949,
+      "fecha": "04/12 19:29"
+    },
     {
       "medio": "Gaceta Médica",
       "ambito": "prensa",
@@ -17,7 +77,7 @@
       "medio": "Diariofarma",
       "ambito": "prensa",
       "area": "Otros / Gestión",
-      "titulo": "Las exigencias documentales de las JCA provocan ya la suspensión de cuatro evaluaciones",
+      "titulo": "Las exigencias documentales de las JCA causan ya la suspensión de cuatro evaluaciones",
       "resumen": "El sistema europeo de evaluación clínica conjunta acumula cinco procedimientos suspendidos frente a seis informes publicados y otros 19 en curso. Las deficiencias de los dosieres han motivado cuatro interrupciones, casi once meses…",
       "enlace": "https://diariofarma.com/2026/12/04/las-exigencias-documentales-de-las-jca-provocan-ya-la-suspension-de-cuatro-evaluaciones",
       "timestamp": 1796400180,
@@ -204,16 +264,6 @@
       "fecha": "04/12 12:59"
     },
     {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Endocrino y Metab.",
-      "titulo": "La FDA aprueba 'Ozempic' oral de 25 mg para la diabetes tipo 2",
-      "resumen": "Empresas cristinareal Vie, 04/12/2026 - 12:55 De Novo La multinacional danesa Novo ha recibido la aprobación de la FDA estadounidense para la dosis de 25 mg de su agonista del receptor GLP-1 Ozempic -semaglutida oral de administración…",
-      "enlace": "https://www.diariomedico.com/medicina/empresas/fda-aprueba-ozempic-oral-25-mg-diabetes-tipo-2.html",
-      "timestamp": 1796385341,
-      "fecha": "04/12 12:55"
-    },
-    {
       "medio": "Diariofarma",
       "ambito": "prensa",
       "area": "Infecciosas y Vacunas",
@@ -222,16 +272,6 @@
       "enlace": "https://diariofarma.com/2026/12/04/preavisos-y-control-de-comercio-paralelo-asi-afecta-la-norma-ue-a-farmacia-comunitaria",
       "timestamp": 1796384761,
       "fecha": "04/12 12:46"
-    },
-    {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "IDIS insta al futuro Gobierno a sumar sanidad pública y privada para afrontar los retos del sistema",
-      "resumen": "Empresas cristinareal Vie, 04/12/2026 - 12:34 Ante la próxima legislatura La Fundación IDIS pide al futuro Gobierno avanzar hacia un modelo de convergencia que permita aprovechar las capacidades de la sanidad pública y privada para…",
-      "enlace": "https://www.diariomedico.com/medicina/empresas/idis-insta-futuro-gobierno-sumar-sanidad-publica-privada-afrontar-retos-sistema.html",
-      "timestamp": 1796384080,
-      "fecha": "04/12 12:34"
     },
     {
       "medio": "ConSalud",
@@ -272,16 +312,6 @@
       "enlace": "https://www.ema.europa.eu/en/news/ema-recommends-first-veterinary-therapeutic-vaccine-eu-wide-authorisation",
       "timestamp": 1796383800,
       "fecha": "04/12 12:30"
-    },
-    {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Oncología y Hemato",
-      "titulo": "La OMS advierte del potencial cancerígeno de fumar cannabis",
-      "resumen": "Oncología saradomingo Vie, 04/12/2026 - 12:24 Agencia Internacional para la Investigación del Cáncer La Agencia Internacional para la Investigación del Cáncer (IARC) ha evaluado el riesgo de cáncer asociado al consumo de cannabis fumado y…",
-      "enlace": "https://www.diariomedico.com/medicina/oncologia/oms-advierte-potencial-cancerigeno-fumar-cannabis.html",
-      "timestamp": 1796383469,
-      "fecha": "04/12 12:24"
     },
     {
       "medio": "El Global",
@@ -352,16 +382,6 @@
       "enlace": "https://www.agenciasinc.es/Noticias/los-ensayos-clinicos-excluyen-a-gran-parte-de-la-poblacion-afectada-por-las-enfermedades-que-estudian",
       "timestamp": 1796380804,
       "fecha": "04/12 11:40"
-    },
-    {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Oncología y Hemato",
-      "titulo": "Paso de gigante: nuevos rasgos genéticos acercan la prevención al cáncer de páncreas",
-      "resumen": "Oncología raquelserrano Vie, 04/12/2026 - 11:32 Una 'app' recogerá riesgo personal Conseguir la prevención del cáncer de páncreas , enfermedad que registra una de las mortalidades más elevadas por cáncer. Según datos de la Sociedad…",
-      "enlace": "https://www.diariomedico.com/medicina/oncologia/paso-gigante-nuevos-rasgos-geneticos-acercan-prevencion-cancer-pancreas.html",
-      "timestamp": 1796380325,
-      "fecha": "04/12 11:32"
     },
     {
       "medio": "Diariofarma",
@@ -444,16 +464,6 @@
       "fecha": "03/12 20:00"
     },
     {
-      "medio": "Diariofarma",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Andalucía crea su Red de I+D de Salud Pública y relanza la EASP hasta 2030",
-      "resumen": "El proyecto incluye la primera Red Andaluza de Investigación de Salud Pública y una alianza directa con el Servicio Andaluz de Salud.",
-      "enlace": "https://diariofarma.com/2026/12/03/andalucia-crea-su-red-de-investigacion-de-salud-publica-y-relanza-la-easp-hasta-2030",
-      "timestamp": 1796322155,
-      "fecha": "03/12 19:22"
-    },
-    {
       "medio": "El Global",
       "ambito": "prensa",
       "area": "Otros / Gestión",
@@ -474,16 +484,6 @@
       "fecha": "03/12 17:11"
     },
     {
-      "medio": "Diariofarma",
-      "ambito": "prensa",
-      "area": "Infecciosas y Vacunas",
-      "titulo": "Europa pierde peso en ensayos de vacunas pese a contar con 85 candidatos clínicos",
-      "resumen": "La cuota europea en ensayos mundiales de vacunas cayó del 17% al 8%. La patronal reclama previsibilidad regulatoria y agilidad en evaluación para garantizar el acceso.",
-      "enlace": "https://diariofarma.com/2026/12/03/europa-pierde-peso-en-ensayos-de-vacunas-pese-a-contar-con-85-candidatos-clinicos",
-      "timestamp": 1796314015,
-      "fecha": "03/12 17:06"
-    },
-    {
       "medio": "Gaceta Médica",
       "ambito": "prensa",
       "area": "Otros / Gestión",
@@ -502,16 +502,6 @@
       "enlace": "https://gacetamedica.com/profesion/jornada-cancer-now-senado-fundamed/",
       "timestamp": 1796312671,
       "fecha": "03/12 16:44"
-    },
-    {
-      "medio": "Diariofarma",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "La Aemps da la bienvenida a la reforma farmacéutica y anuncia tres medidas clave para diciembre",
-      "resumen": "Aunque la aplicación general de la reforma farmacéutica europea será en diciembre de 2028, la agencia recuerda que tres disposiciones regirán desde el 23 de diciembre: entornos de prueba regulatorios, incentivos contra la resistencia…",
-      "enlace": "https://diariofarma.com/2026/12/03/la-aemps-da-la-bienvenida-a-la-reforma-farmaceutica-y-anuncia-tres-medidas-clave-para-diciembre",
-      "timestamp": 1796311692,
-      "fecha": "03/12 16:28"
     },
     {
       "medio": "El Global",
