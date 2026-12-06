@@ -1,8 +1,48 @@
 {
-  "actualizado": "05/12/2026 19:32",
+  "actualizado": "06/12/2026 08:31",
   "fuentes_ok": 10,
-  "total": 70,
+  "total": 72,
   "noticias": [
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Neurología",
+      "titulo": "¿Está la inteligencia artificial debilitando nuestro cerebro?",
+      "resumen": "Psiquiatría raquelserrano Dom, 06/12/2026 - 08:00 Memoria y juicio crítico, lo más afectado No hay marcha atrás. La inteligencia artificial (IA) forma ya parte de nuestras vidas. Y lo ha hecho un a un ritmo vertiginoso convirtiéndose en…",
+      "enlace": "https://www.diariomedico.com/medicina/psiquiatria/inteligencia-artificial-debilitando-cerebro.html",
+      "timestamp": 1796540400,
+      "fecha": "06/12 08:00"
+    },
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Endocrino y Metab.",
+      "titulo": "Cómo hacer de las bacterias intestinales aliadas frente a obesidad y depresión",
+      "resumen": "Endocrinología raquelserrano Dom, 06/12/2026 - 08:00 Relación de mutualismo La microbiota intestinal nos protege frente al impacto de factores ambientales adversos, como dietas hipercalóricas y proinflamatorias, efectos secundarios por…",
+      "enlace": "https://www.diariomedico.com/medicina/endocrinologia/bacterias-intestinales-aliadas-frente-obesidad-depresion.html",
+      "timestamp": 1796540400,
+      "fecha": "06/12 08:00"
+    },
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Rostro, iris o huella: la AEPD exige minimizar los datos biométricos en sistemas de acceso",
+      "resumen": "Política y Normativa soledadvalle Dom, 06/12/2026 - 08:00 Nueva guía La Agencia Española de Protección de Datos (AEPD) ha publicado una nueva Guía sobre tratamientos de datos biométricos en sistemas de control de acceso físico , un…",
+      "enlace": "https://www.diariomedico.com/medicina/politica/rostro-iris-o-huella-aepd-exige-minimizar-datos-biometricos-sistemas-acceso.html",
+      "timestamp": 1796540400,
+      "fecha": "06/12 08:00"
+    },
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Cardiología",
+      "titulo": "Enfermedad cardiovascular: compartir lo que ya existe, cocrear lo que falta por hacer",
+      "resumen": "Cardiología saradomingo Dom, 06/12/2026 - 08:00 Innovación La enfermedad cardiovascular es una de las principales causas de muerte en todo el mundo. Prevenirla y abordarla centra los esfuerzos de la comunidad médica, no solo a nivel…",
+      "enlace": "https://www.diariomedico.com/medicina/cardiologia/enfermedad-cardiovascular-compartir-existe-cocrear-falta.html",
+      "timestamp": 1796540400,
+      "fecha": "06/12 08:00"
+    },
     {
       "medio": "ConSalud",
       "ambito": "prensa",
@@ -12,26 +52,6 @@
       "enlace": "https://www.consalud.es/pacientes/puede-un-aroma-mejorar-la-memoria-asi-influyen-las-experiencias-sensoriales-en-el-cerebro.html",
       "timestamp": 1796482802,
       "fecha": "05/12 16:00"
-    },
-    {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Confirmado: las sustancias químicas presentes en la vida cotidiana dañan la salud",
-      "resumen": "Investigación raquelserrano Sáb, 05/12/2026 - 13:35 Nuevo informe de la OMS y de la PNUMA Un nuevo informe de la Organización Mundial de la Salud (OMS) y el Programa de Naciones Unidas para el Medio Ambiente (PNUMA) confirma que la…",
-      "enlace": "https://www.diariomedico.com/farmacia/investigacion/confirmado-sustancias-quimicas-presentes-vida-cotidiana-danan-salud.html",
-      "timestamp": 1796474142,
-      "fecha": "05/12 13:35"
-    },
-    {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Cardiología",
-      "titulo": "No es hipertensión, pero las arterias ya empiezan a notar la aterosclerosis",
-      "resumen": "Cardiología raquelserrano Sáb, 05/12/2026 - 11:00 Daño vascular subclínico Tener una presión arterial en cifras elevadas, 120-139/70-89 mmHg , sin que se considere un diagnóstico de hipertensión arterial (HTA), socava la salud…",
-      "enlace": "https://www.diariomedico.com/medicina/cardiologia/hipertension-arterias-empiezan-notar-aterosclerosis.html",
-      "timestamp": 1796464800,
-      "fecha": "05/12 11:00"
     },
     {
       "medio": "Diariofarma",
