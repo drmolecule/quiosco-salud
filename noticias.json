@@ -1,5 +1,5 @@
 {
-  "actualizado": "07/12/2026 14:01",
+  "actualizado": "07/12/2026 19:30",
   "fuentes_ok": 10,
   "total": 72,
   "noticias": [
@@ -12,6 +12,46 @@
       "enlace": "https://www.ema.europa.eu/en/news/new-report-provides-first-eu-level-analysis-antimicrobial-use-animal-species",
       "timestamp": 1796677828,
       "fecha": "07/12 22:10"
+    },
+    {
+      "medio": "Diariofarma",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "La SEFH traslada desde Orlando las novedades farmacoterapéuticas del encuentro ASHP",
+      "resumen": "La Sociedad Española de Farmacia Hospitalaria despliega un equipo de nueve facultativos en el 61.º Midyear Clinical Meeting & Exhibition de la ASHP, en Orlando, para trasladar las novedades farmacoterapéuticas y tecnológicas a los…",
+      "enlace": "https://diariofarma.com/2026/12/07/la-sefh-traslada-desde-orlando-las-novedades-farmacoterapeuticas-del-encuentro-ashp",
+      "timestamp": 1796664248,
+      "fecha": "07/12 18:24"
+    },
+    {
+      "medio": "Agencia SINC",
+      "ambito": "prensa",
+      "area": "Oncología y Hemato",
+      "titulo": "De las ecuaciones de fluidos al sobrevuelo de la Luna: los diez protagonistas de la ciencia en 2026 según Nature",
+      "resumen": "La revista científica publica su tradicional selección anual de figuras clave, entre las que destacan un matemático que plantó cara a OpenAI, una geóloga de la NASA en la misión Artemis II y un oncólogo que ha logrado frenar el cáncer de…",
+      "enlace": "https://www.agenciasinc.es/Noticias/de-las-ecuaciones-de-fluidos-al-sobrevuelo-de-la-luna-los-diez-protagonistas-de-la-ciencia-en-2026-segun-nature",
+      "timestamp": 1796659205,
+      "fecha": "07/12 17:00"
+    },
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Infecciosas y Vacunas",
+      "titulo": "La venta de antibióticos veterinarios en la UE encadena tres años de subidas",
+      "resumen": "Profesión carmentorrente Lun, 07/12/2026 - 16:40 En ganado vacuno, cerdo, pollos y pavos La venta de antimicrobianos veterinarios en la UE ha aumentado por tercer año consecutivo, según el tercer informe europeo ESUAvet de la Agencia…",
+      "enlace": "https://www.diariomedico.com/farmacia/profesion/venta-antibioticos-veterinarios-ue-encadena-tres-anos-subidas.html",
+      "timestamp": 1796658033,
+      "fecha": "07/12 16:40"
+    },
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Cardiología",
+      "titulo": "Las escalas cardiovasculares no dicen lo mismo: un estudio propone cómo corregirlo",
+      "resumen": "Cardiología carmenfernandez Lun, 07/12/2026 - 15:25 Investigación Un estudio sobre más de 1,08 millones de participantes propone reclasificar el riesgo de eventos cardiovasculares (ECV, entre ellos, infarto de miocardio, ictus o muerte…",
+      "enlace": "https://www.diariomedico.com/medicina/cardiologia/escalas-cardiovasculares-dicen-estudio-propone-corregirlo.html",
+      "timestamp": 1796653557,
+      "fecha": "07/12 15:25"
     },
     {
       "medio": "Diario Médico",
@@ -82,26 +122,6 @@
       "enlace": "https://www.diariomedico.com/medicina/oncologia/cancer-colon-paso-mas-prevencion-precision.html",
       "timestamp": 1796630460,
       "fecha": "07/12 09:01"
-    },
-    {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Neurología",
-      "titulo": "Nuevas evidencias a favor de espaciar el tratamiento anti-CD20 en esclerosis múltiple",
-      "resumen": "Neurología naiarabrocal Lun, 07/12/2026 - 08:01 'The Lancet Regional Health – Europe' En el tratamiento de mantenimiento de pacientes con esclerosis múltiple remitente-recurrente (EMRR), la administración de rituximab una vez al año no…",
-      "enlace": "https://www.diariomedico.com/medicina/neurologia/nuevas-evidencias-favor-espaciar-tratamiento-anti-cd20-esclerosis-multiple.html",
-      "timestamp": 1796626860,
-      "fecha": "07/12 08:01"
-    },
-    {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Oncología y Hemato",
-      "titulo": "Indemnización por 18 meses de retraso en el diagnóstico de un tumor rectal",
-      "resumen": "Política y Normativa soledadvalle Lun, 07/12/2026 - 08:00 Vía administrativa Un dictamen del Consejo Jurídico Consultivo reconoce una indemnización de 157.696,83 euros para una paciente atendida en un hospital público valenciano que,…",
-      "enlace": "https://www.diariomedico.com/medicina/politica/indemnizacion-18-meses-retraso-diagnostico-tumor-rectal.html",
-      "timestamp": 1796626800,
-      "fecha": "07/12 08:00"
     },
     {
       "medio": "Diariofarma",
@@ -334,16 +354,6 @@
       "fecha": "04/12 13:06"
     },
     {
-      "medio": "Diariofarma",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Agentes sanitarios y tecnológicos debaten en Bilbao sobre innovación y uso de datos",
-      "resumen": "La cuarta edición de ‘Gate2Health’, organizada por GSK y Basque Health Cluster en Bilbao, reúne a representantes institucionales, sanitarios y tecnológicos para analizar cómo acelerar la incorporación de soluciones innovadoras en el…",
-      "enlace": "https://diariofarma.com/2026/12/04/agentes-sanitarios-y-tecnologicos-debaten-en-bilbao-sobre-innovacion-y-uso-de-datos",
-      "timestamp": 1796385547,
-      "fecha": "04/12 12:59"
-    },
-    {
       "medio": "ConSalud",
       "ambito": "prensa",
       "area": "Nefrología",
@@ -572,16 +582,6 @@
       "enlace": "https://www.agenciasinc.es/Noticias/la-onu-alerta-del-rapido-aumento-de-los-residuos-de-baterias-en-el-mundo",
       "timestamp": 1796284573,
       "fecha": "03/12 08:56"
-    },
-    {
-      "medio": "Agencia SINC",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Los parásitos de la malaria circulan entre humanos y grandes simios que viven en estrecho contacto",
-      "resumen": "Un estudio realizado en Gabón revela que el 12,8 % de las infecciones detectadas por Plasmodium corresponden a especies presentes en hospedadores no habituales. El fenómeno es más frecuente en entornos domésticos y de semicautividad, lo…",
-      "enlace": "https://www.agenciasinc.es/Noticias/los-parasitos-de-la-malaria-circulan-entre-humanos-y-grandes-simios-que-viven-en-estrecho-contacto",
-      "timestamp": 1796238005,
-      "fecha": "02/12 20:00"
     },
     {
       "medio": "EMA",
