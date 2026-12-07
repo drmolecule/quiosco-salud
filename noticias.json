@@ -1,8 +1,48 @@
 {
-  "actualizado": "06/12/2026 19:31",
+  "actualizado": "07/12/2026 08:30",
   "fuentes_ok": 10,
-  "total": 72,
+  "total": 73,
   "noticias": [
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Neurología",
+      "titulo": "Nuevas evidencias a favor de espaciar el tratamiento anti-CD20 en esclerosis múltiple",
+      "resumen": "Neurología naiarabrocal Lun, 07/12/2026 - 08:01 'The Lancet Regional Health – Europe' En el tratamiento de mantenimiento de pacientes con esclerosis múltiple remitente-recurrente (EMRR), la administración de rituximab una vez al año no…",
+      "enlace": "https://www.diariomedico.com/medicina/neurologia/nuevas-evidencias-favor-espaciar-tratamiento-anti-cd20-esclerosis-multiple.html",
+      "timestamp": 1796626860,
+      "fecha": "07/12 08:01"
+    },
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Oncología y Hemato",
+      "titulo": "Indemnización por 18 meses de retraso en el diagnóstico de un tumor rectal",
+      "resumen": "Política y Normativa soledadvalle Lun, 07/12/2026 - 08:00 Vía administrativa Un dictamen del Consejo Jurídico Consultivo reconoce una indemnización de 157.696,83 euros para una paciente atendida en un hospital público valenciano que,…",
+      "enlace": "https://www.diariomedico.com/medicina/politica/indemnizacion-18-meses-retraso-diagnostico-tumor-rectal.html",
+      "timestamp": 1796626800,
+      "fecha": "07/12 08:00"
+    },
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Cardiología",
+      "titulo": "Helen Hobbs, la médica que cambió la forma de combatir el colesterol: “Nos falta saber en qué momento de la vida hay que empezar a reducirlo”",
+      "resumen": "Cardiología Francisco-Sanchez Lun, 07/12/2026 - 08:00 Entrevista Durante décadas, la investigación genética se centró en identificar las alteraciones del ADN que predisponen a las personas a desarrollar enfermedades. La médica y genetista…",
+      "enlace": "https://www.diariomedico.com/medicina/cardiologia/helen-hobbs-medica-cambio-forma-combatir-colesterol-falta-momento-vida-hay-empezar-reducirlo.html",
+      "timestamp": 1796626800,
+      "fecha": "07/12 08:00"
+    },
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Llega un test pionero para detectar el 'burnout' en autónomos y empresarios",
+      "resumen": "Farmacia Comunitaria carmentorrente Lun, 07/12/2026 - 08:00 Impulsado por el psiquiatra Benedikt Amann Muchos farmacéuticos titulares trabajan enfermos. Lo sabe bien Carme Rigall, presidenta de la Federación de Asociaciones de Farmacias…",
+      "enlace": "https://www.diariomedico.com/farmacia/comunitaria/llega-test-pionero-detectar-burnout-autonomos-empresarios.html",
+      "timestamp": 1796626800,
+      "fecha": "07/12 08:00"
+    },
     {
       "medio": "Diariofarma",
       "ambito": "prensa",
@@ -22,36 +62,6 @@
       "enlace": "https://www.diariomedico.com/medicina/cardiologia/farmacos-ic-tambien-mejorar-funcion-valvulas-cardiacas.html",
       "timestamp": 1796569200,
       "fecha": "06/12 16:00"
-    },
-    {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Neurología",
-      "titulo": "¿Está la inteligencia artificial debilitando nuestro cerebro?",
-      "resumen": "Psiquiatría raquelserrano Dom, 06/12/2026 - 08:00 Memoria y juicio crítico, lo más afectado No hay marcha atrás. La inteligencia artificial (IA) forma ya parte de nuestras vidas. Y lo ha hecho un a un ritmo vertiginoso convirtiéndose en…",
-      "enlace": "https://www.diariomedico.com/medicina/psiquiatria/inteligencia-artificial-debilitando-cerebro.html",
-      "timestamp": 1796540400,
-      "fecha": "06/12 08:00"
-    },
-    {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Endocrino y Metab.",
-      "titulo": "Cómo hacer de las bacterias intestinales aliadas frente a obesidad y depresión",
-      "resumen": "Endocrinología raquelserrano Dom, 06/12/2026 - 08:00 Relación de mutualismo La microbiota intestinal nos protege frente al impacto de factores ambientales adversos, como dietas hipercalóricas y proinflamatorias, efectos secundarios por…",
-      "enlace": "https://www.diariomedico.com/medicina/endocrinologia/bacterias-intestinales-aliadas-frente-obesidad-depresion.html",
-      "timestamp": 1796540400,
-      "fecha": "06/12 08:00"
-    },
-    {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Rostro, iris o huella: la AEPD exige minimizar los datos biométricos en sistemas de acceso",
-      "resumen": "Política y Normativa soledadvalle Dom, 06/12/2026 - 08:00 Nueva guía La Agencia Española de Protección de Datos (AEPD) ha publicado una nueva Guía sobre tratamientos de datos biométricos en sistemas de control de acceso físico , un…",
-      "enlace": "https://www.diariomedico.com/medicina/politica/rostro-iris-o-huella-aepd-exige-minimizar-datos-biometricos-sistemas-acceso.html",
-      "timestamp": 1796540400,
-      "fecha": "06/12 08:00"
     },
     {
       "medio": "ConSalud",
