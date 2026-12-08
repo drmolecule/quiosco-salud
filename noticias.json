@@ -1,8 +1,48 @@
 {
-  "actualizado": "08/12/2026 08:30",
+  "actualizado": "08/12/2026 14:00",
   "fuentes_ok": 10,
   "total": 73,
   "noticias": [
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Neurología",
+      "titulo": "Más de 630 millones de personas sufren dolor lumbar, la primera causa de discapacidad en el mundo",
+      "resumen": "Neurología carmentorrente Mar, 08/12/2026 - 13:51 Estudio en la revista 'The Lancet Rheumatology' Muchos reconocerán, por haberlo vivido en primera persona, ese dolor, en la parte baja de la espalda que puede volverse un tormento y a…",
+      "enlace": "https://www.diariomedico.com/medicina/neurologia/mas-630-millones-personas-sufren-dolor-lumbar-primera-causa-discapacidad-mundo.html",
+      "timestamp": 1796734290,
+      "fecha": "08/12 13:51"
+    },
+    {
+      "medio": "Diariofarma",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "España avala simplificar productos sanitarios e in vitro y exige vigilancia en alto riesgo",
+      "resumen": "La ministra en funciones, Mónica García, respalda en EPSCO el acuerdo del Consejo para simplificar el reglamento de productos sanitarios y de diagnóstico in vitro, aunque reclamA mantener la supervisión y el muestreo en los dispositivos…",
+      "enlace": "https://diariofarma.com/2026/12/08/espana-avala-simplificar-productos-sanitarios-e-in-vitro-y-exige-vigilancia-en-alto-riesgo",
+      "timestamp": 1796733126,
+      "fecha": "08/12 13:32"
+    },
+    {
+      "medio": "Diariofarma",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Alicante suma un segundo robot para dosificar fármacos en centros sociosanitarios",
+      "resumen": "El Servicio de Farmacia Sociosanitario La Florida sumará a mediados de diciembre un segundo equipo automatizado de dosis unitarias para absorber su volumen de 15.327 unidades diarias y reforzar la seguridad en 19 centros sociosanitarios…",
+      "enlace": "https://diariofarma.com/2026/12/08/alicante-refuerza-con-un-segundo-robot-la-preparacion-de-dosis-unitarias-en-centros-sociosanitarios",
+      "timestamp": 1796731181,
+      "fecha": "08/12 12:59"
+    },
+    {
+      "medio": "Diariofarma",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Bruselas evalúa el Reglamento ETS y sopesa cobrar tasas a la industria por consultas",
+      "resumen": "Bruselas inicia la revisión del Reglamento de ETS para comprobar su utilidad en los Estados miembros y el impacto en la carga administrativa. El proceso, abierto hasta el 18 de enero, valorará si los desarrolladores deben financiar…",
+      "enlace": "https://diariofarma.com/2026/12/08/bruselas-evalua-el-reglamento-de-ets-y-sopesa-cobrar-tasas-a-la-industria-por-consultas",
+      "timestamp": 1796730610,
+      "fecha": "08/12 12:50"
+    },
     {
       "medio": "Diario Médico",
       "ambito": "prensa",
@@ -50,16 +90,6 @@
       "titulo": "\"Aún no sabemos cómo debe comportarse un robot para ganarse la confianza del paciente\"",
       "resumen": "Investigación mariasanchezmonge Mar, 08/12/2026 - 08:00 Robótica sanitaria El auge e impacto de las nuevas tecnologías es imparable. En especial, el potencial de los robots humanoides y cuadrúpedos es constantemente analizado y el ámbito…",
       "enlace": "https://www.diariomedico.com/medicina/investigacion/debe-comportarse-robot-ganarse-confianza-paciente.html",
-      "timestamp": 1796713200,
-      "fecha": "08/12 08:00"
-    },
-    {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "¿Qué asignaturas tendrán más peso en el próximo MIR y EIR? Las academias analizan las tendencias",
-      "resumen": "MIR saradomingo Mar, 08/12/2026 - 08:00 FSE En los últimos años han ido ganando peso los casos clínicos largos en los que se combinan conocimientos de varias especialidades, obligando al opositor a interpretar pruebas complementarias,…",
-      "enlace": "https://www.diariomedico.com/medicina/medico-joven/mir/asignaturas-tendran-mas-peso-proximo-mir-eir-academias-analizan-tendencias.html",
       "timestamp": 1796713200,
       "fecha": "08/12 08:00"
     },
@@ -184,16 +214,6 @@
       "fecha": "04/12 19:41"
     },
     {
-      "medio": "Diariofarma",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "La Eurocámara avala reformar los reglamentos europeos de productos sanitarios e in vitro",
-      "resumen": "SANT aprueba el informe para simplificar los reglamentos de productos sanitarios y diagnóstico in vitro, agilizar certificaciones y reforzar el papel de la EMA ante faltas de suministro.. Además elimina la caducidad general de los…",
-      "enlace": "https://diariofarma.com/2026/12/04/la-eurocamara-avala-reformar-los-reglamentos-europeos-de-productos-sanitarios-e-in-vitro",
-      "timestamp": 1796408949,
-      "fecha": "04/12 19:29"
-    },
-    {
       "medio": "Gaceta Médica",
       "ambito": "prensa",
       "area": "Otros / Gestión",
@@ -202,16 +222,6 @@
       "enlace": "https://gacetamedica.com/politica/discordia-interterritorial-polemica-agencia-estatal-salud-publica/",
       "timestamp": 1796404465,
       "fecha": "04/12 18:14"
-    },
-    {
-      "medio": "Diariofarma",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Las exigencias documentales de las JCA causan ya la suspensión de cuatro evaluaciones",
-      "resumen": "El sistema europeo de evaluación clínica conjunta acumula cinco procedimientos suspendidos frente a seis informes publicados y otros 19 en curso. Las deficiencias de los dosieres han motivado cuatro interrupciones, casi once meses…",
-      "enlace": "https://diariofarma.com/2026/12/04/las-exigencias-documentales-de-las-jca-provocan-ya-la-suspension-de-cuatro-evaluaciones",
-      "timestamp": 1796400180,
-      "fecha": "04/12 17:03"
     },
     {
       "medio": "EMA",
@@ -232,16 +242,6 @@
       "enlace": "https://www.consalud.es/autonomias/castilla-la-mancha/castilla-la-mancha-refuerza-su-apuesta-por-la-salud-digital-para-mejorar-la-atencion-a-los-pacientes.html",
       "timestamp": 1796391872,
       "fecha": "04/12 14:44"
-    },
-    {
-      "medio": "Diariofarma",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "MedTech Europe apoya el voto europeo sobre productos sanitarios in vitro, pero pide varios ajustes",
-      "resumen": "La patronal europea celebró el voto de la comisión de Salud Pública sobre la reforma de los reglamentos de productos sanitarios y diagnóstico in vitro. Pese al respaldo general, la entidad reclamó ajustes en ciberseguridad, plazos y…",
-      "enlace": "https://diariofarma.com/2026/12/04/medtech-europe-apoya-el-voto-europeo-sobre-productos-sanitarios-pero-pide-varios-ajustes",
-      "timestamp": 1796390926,
-      "fecha": "04/12 14:28"
     },
     {
       "medio": "Agencia SINC",
