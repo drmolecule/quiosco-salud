@@ -1,8 +1,28 @@
 {
-  "actualizado": "08/12/2026 14:00",
+  "actualizado": "08/12/2026 19:31",
   "fuentes_ok": 10,
-  "total": 73,
+  "total": 75,
   "noticias": [
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "García exige una Europa unida frente al tabaquismo y la política farmacéutica de EEUU",
+      "resumen": "Política y Normativa carmentorrente Mar, 08/12/2026 - 17:16 Consejo de Sanidad de la Unión Europea Mónica García , ministra de Sanidad en funciones, ha participado este martes en el Consejo de Empleo, Política Social, Sanidad y…",
+      "enlace": "https://www.diariomedico.com/medicina/politica/garcia-exige-europa-unida-frente-tabaquismo-politica-farmaceutica-eeuu.html",
+      "timestamp": 1796746617,
+      "fecha": "08/12 17:16"
+    },
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Salud trans: médicos, farmacéuticos y enfermeros, mano a mano",
+      "resumen": "Farmacia Comunitaria carmentorrente Mar, 08/12/2026 - 16:40 Distinguido por Salud Festival Las personas trans ya no están solas en el Sistema Nacional de Salud gracias a personas como Hugo Jiménez Palomar . Farmacéutico trans y pionero en…",
+      "enlace": "https://www.diariomedico.com/farmacia/comunitaria/salud-trans-medicos-farmaceuticos-enfermeros-mano-mano.html",
+      "timestamp": 1796744407,
+      "fecha": "08/12 16:40"
+    },
     {
       "medio": "Diario Médico",
       "ambito": "prensa",
@@ -18,7 +38,7 @@
       "ambito": "prensa",
       "area": "Otros / Gestión",
       "titulo": "España avala simplificar productos sanitarios e in vitro y exige vigilancia en alto riesgo",
-      "resumen": "La ministra en funciones, Mónica García, respalda en EPSCO el acuerdo del Consejo para simplificar el reglamento de productos sanitarios y de diagnóstico in vitro, aunque reclamA mantener la supervisión y el muestreo en los dispositivos…",
+      "resumen": "La ministra en funciones, Mónica García, respalda en EPSCO el acuerdo del Consejo para simplificar el reglamento de productos sanitarios y de diagnóstico in vitro, aunque reclama mantener la supervisión y el muestreo en los dispositivos…",
       "enlace": "https://diariofarma.com/2026/12/08/espana-avala-simplificar-productos-sanitarios-e-in-vitro-y-exige-vigilancia-en-alto-riesgo",
       "timestamp": 1796733126,
       "fecha": "08/12 13:32"
