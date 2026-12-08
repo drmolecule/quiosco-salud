@@ -1,8 +1,68 @@
 {
-  "actualizado": "07/12/2026 19:30",
+  "actualizado": "08/12/2026 08:30",
   "fuentes_ok": 10,
-  "total": 72,
+  "total": 73,
   "noticias": [
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Oncología y Hemato",
+      "titulo": "¿Aspirina o anticoagulantes para prevenir la trombosis tras una artroplastia?",
+      "resumen": "Hematología y Hemoterapia naiarabrocal Mar, 08/12/2026 - 08:01 'New England' La profilaxis farmacológica del tromboembolismo venoso (TEV) tras una artroplastia se contrapone al incremento del riesgo de hemorragias y complicaciones en la…",
+      "enlace": "https://www.diariomedico.com/medicina/hematologia/aspirina-o-anticoagulantes-prevenir-trombosis-artroplastia.html",
+      "timestamp": 1796713260,
+      "fecha": "08/12 08:01"
+    },
+    {
+      "medio": "ConSalud",
+      "ambito": "prensa",
+      "area": "Neurología",
+      "titulo": "profesionales | La galectina-3 modifica las placas del alzhéimer y podría contribuir al daño de las neuronas",
+      "resumen": "profesionales: La galectina-3 modifica las placas del alzhéimer y podría contribuir al daño de las neuronas",
+      "enlace": "https://www.consalud.es/profesionales/la-galectina-3-modifica-las-placas-del-alzheimer-y-podria-contribuir-al-dano-de-las-neuronas.html",
+      "timestamp": 1796713201,
+      "fecha": "08/12 08:00"
+    },
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Enf. Raras",
+      "titulo": "Un informe alerta de la falta de protocolos para el paso de pediatría a adultos en enfermedades raras",
+      "resumen": "Política y Normativa soledadvalle Mar, 08/12/2026 - 08:00 Legislación El Observatorio Legislativo de Enfermedades Rara y Medicamentos Huérfanos ha presentado el informe Transición asistencial en enfermedades raras: de pediatría a atención…",
+      "enlace": "https://www.diariomedico.com/medicina/politica/informe-alerta-falta-protocolos-paso-pediatria-adultos-enfermedades-raras.html",
+      "timestamp": 1796713200,
+      "fecha": "08/12 08:00"
+    },
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Inmunología y Reuma",
+      "titulo": "Las fracturas vertebrales \"ocultas\": el 58% de los casos no se detectan",
+      "resumen": "Reumatología carmenfernandez Mar, 08/12/2026 - 08:00 Investigación Un estudio pone de manifiesto que las fracturas vertebrales osteoporóticas (por fragilidad) son relativamente frecuentes en la población española y que una gran proporción…",
+      "enlace": "https://www.diariomedico.com/medicina/reumatologia/fracturas-vertebrales-ocultas-58-casos-detectan.html",
+      "timestamp": 1796713200,
+      "fecha": "08/12 08:00"
+    },
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "\"Aún no sabemos cómo debe comportarse un robot para ganarse la confianza del paciente\"",
+      "resumen": "Investigación mariasanchezmonge Mar, 08/12/2026 - 08:00 Robótica sanitaria El auge e impacto de las nuevas tecnologías es imparable. En especial, el potencial de los robots humanoides y cuadrúpedos es constantemente analizado y el ámbito…",
+      "enlace": "https://www.diariomedico.com/medicina/investigacion/debe-comportarse-robot-ganarse-confianza-paciente.html",
+      "timestamp": 1796713200,
+      "fecha": "08/12 08:00"
+    },
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "¿Qué asignaturas tendrán más peso en el próximo MIR y EIR? Las academias analizan las tendencias",
+      "resumen": "MIR saradomingo Mar, 08/12/2026 - 08:00 FSE En los últimos años han ido ganando peso los casos clínicos largos en los que se combinan conocimientos de varias especialidades, obligando al opositor a interpretar pruebas complementarias,…",
+      "enlace": "https://www.diariomedico.com/medicina/medico-joven/mir/asignaturas-tendran-mas-peso-proximo-mir-eir-academias-analizan-tendencias.html",
+      "timestamp": 1796713200,
+      "fecha": "08/12 08:00"
+    },
     {
       "medio": "EMA",
       "ambito": "regulacion",
@@ -32,36 +92,6 @@
       "enlace": "https://www.agenciasinc.es/Noticias/de-las-ecuaciones-de-fluidos-al-sobrevuelo-de-la-luna-los-diez-protagonistas-de-la-ciencia-en-2026-segun-nature",
       "timestamp": 1796659205,
       "fecha": "07/12 17:00"
-    },
-    {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Infecciosas y Vacunas",
-      "titulo": "La venta de antibióticos veterinarios en la UE encadena tres años de subidas",
-      "resumen": "Profesión carmentorrente Lun, 07/12/2026 - 16:40 En ganado vacuno, cerdo, pollos y pavos La venta de antimicrobianos veterinarios en la UE ha aumentado por tercer año consecutivo, según el tercer informe europeo ESUAvet de la Agencia…",
-      "enlace": "https://www.diariomedico.com/farmacia/profesion/venta-antibioticos-veterinarios-ue-encadena-tres-anos-subidas.html",
-      "timestamp": 1796658033,
-      "fecha": "07/12 16:40"
-    },
-    {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Cardiología",
-      "titulo": "Las escalas cardiovasculares no dicen lo mismo: un estudio propone cómo corregirlo",
-      "resumen": "Cardiología carmenfernandez Lun, 07/12/2026 - 15:25 Investigación Un estudio sobre más de 1,08 millones de participantes propone reclasificar el riesgo de eventos cardiovasculares (ECV, entre ellos, infarto de miocardio, ictus o muerte…",
-      "enlace": "https://www.diariomedico.com/medicina/cardiologia/escalas-cardiovasculares-dicen-estudio-propone-corregirlo.html",
-      "timestamp": 1796653557,
-      "fecha": "07/12 15:25"
-    },
-    {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Infecciosas y Vacunas",
-      "titulo": "Antibióticos: el reto de recetar menos y acertar más",
-      "resumen": "Profesión carmentorrente Lun, 07/12/2026 - 11:51 Abordaje multidisciplinar \"La resistencia a los antimicrobianos es una amenaza real, creciente y sin fronteras\". Así de claro ha sido el consejero de Sanidad de Castilla y León , Alejandro…",
-      "enlace": "https://www.diariomedico.com/farmacia/profesion/antibioticos-reto-recetar-acertar-mas.html",
-      "timestamp": 1796640702,
-      "fecha": "07/12 11:51"
     },
     {
       "medio": "Diariofarma",
@@ -112,16 +142,6 @@
       "enlace": "https://gacetamedica.com/profesion/hoja-ruta-comunidades-semergen-fomentar-investigacion-atencion-primaria/",
       "timestamp": 1796636204,
       "fecha": "07/12 10:36"
-    },
-    {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Oncología y Hemato",
-      "titulo": "Cáncer de colon: un paso más hacia la prevención de precisión",
-      "resumen": "Oncología mariasanchezmonge Lun, 07/12/2026 - 09:01 Estudio en 'Cancer' La medicina de precisión no es solo una estrategia de tratamiento individualizado. Las terapias personalizadas en función de los factores genéticos, ambientales y de…",
-      "enlace": "https://www.diariomedico.com/medicina/oncologia/cancer-colon-paso-mas-prevencion-precision.html",
-      "timestamp": 1796630460,
-      "fecha": "07/12 09:01"
     },
     {
       "medio": "Diariofarma",
@@ -372,16 +392,6 @@
       "enlace": "https://www.consalud.es/autonomias/canarias/sanidad-detecta-dos-brotes-leves-de-meningitis-virica-en-tenerife-que-afectan-a-nueve-menores.html",
       "timestamp": 1796383876,
       "fecha": "04/12 12:31"
-    },
-    {
-      "medio": "ConSalud",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "canarias | Un grupo de investigación del Doctor Negrín se une a una red europea de colaboración e investigación del sistema nervioso",
-      "resumen": "canarias: Un grupo de investigación del Doctor Negrín se une a una red europea de colaboración e investigación del sistema nervioso",
-      "enlace": "https://www.consalud.es/autonomias/canarias/un-grupo-de-investigacion-del-doctor-negrin-se-une-a-una-red-europea-de-colaboracion-e-investigacion-del-sistema-nervioso.html",
-      "timestamp": 1796383819,
-      "fecha": "04/12 12:30"
     },
     {
       "medio": "EMA",
