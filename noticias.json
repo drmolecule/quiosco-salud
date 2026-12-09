@@ -1,8 +1,18 @@
 {
-  "actualizado": "08/12/2026 19:31",
+  "actualizado": "09/12/2026 08:30",
   "fuentes_ok": 10,
-  "total": 75,
+  "total": 74,
   "noticias": [
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "La factura sanitaria absorbe el 71,6% de toda la morosidad global de las CCAA",
+      "resumen": "Política y Normativa cristinaff@uni… Mié, 09/12/2026 - 07:57 Pago a proveedores La compra de medicamentos, tecnología médica y suministros hospitalarios continúa representando la parte sustancial del pasivo comercial de las…",
+      "enlace": "https://www.diariomedico.com/medicina/politica/factura-sanitaria-absorbe-716-morosidad-global-ccaa.html",
+      "timestamp": 1796799420,
+      "fecha": "09/12 07:57"
+    },
     {
       "medio": "Diario Médico",
       "ambito": "prensa",
@@ -86,30 +96,10 @@
     {
       "medio": "Diario Médico",
       "ambito": "prensa",
-      "area": "Enf. Raras",
-      "titulo": "Un informe alerta de la falta de protocolos para el paso de pediatría a adultos en enfermedades raras",
-      "resumen": "Política y Normativa soledadvalle Mar, 08/12/2026 - 08:00 Legislación El Observatorio Legislativo de Enfermedades Rara y Medicamentos Huérfanos ha presentado el informe Transición asistencial en enfermedades raras: de pediatría a atención…",
-      "enlace": "https://www.diariomedico.com/medicina/politica/informe-alerta-falta-protocolos-paso-pediatria-adultos-enfermedades-raras.html",
-      "timestamp": 1796713200,
-      "fecha": "08/12 08:00"
-    },
-    {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
       "area": "Inmunología y Reuma",
       "titulo": "Las fracturas vertebrales \"ocultas\": el 58% de los casos no se detectan",
       "resumen": "Reumatología carmenfernandez Mar, 08/12/2026 - 08:00 Investigación Un estudio pone de manifiesto que las fracturas vertebrales osteoporóticas (por fragilidad) son relativamente frecuentes en la población española y que una gran proporción…",
       "enlace": "https://www.diariomedico.com/medicina/reumatologia/fracturas-vertebrales-ocultas-58-casos-detectan.html",
-      "timestamp": 1796713200,
-      "fecha": "08/12 08:00"
-    },
-    {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "\"Aún no sabemos cómo debe comportarse un robot para ganarse la confianza del paciente\"",
-      "resumen": "Investigación mariasanchezmonge Mar, 08/12/2026 - 08:00 Robótica sanitaria El auge e impacto de las nuevas tecnologías es imparable. En especial, el potencial de los robots humanoides y cuadrúpedos es constantemente analizado y el ámbito…",
-      "enlace": "https://www.diariomedico.com/medicina/investigacion/debe-comportarse-robot-ganarse-confianza-paciente.html",
       "timestamp": 1796713200,
       "fecha": "08/12 08:00"
     },
