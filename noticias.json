@@ -1,8 +1,418 @@
 {
-  "actualizado": "09/12/2026 08:30",
+  "actualizado": "09/12/2026 14:00",
   "fuentes_ok": 10,
-  "total": 74,
+  "total": 73,
   "noticias": [
+    {
+      "medio": "El Global",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "El CGCOF respalda la renovación del Grado de Farmacia: «El paciente demanda un farmacéutico más asistencial»",
+      "resumen": "El CGCOF, la CNDFE y la FEEF han trabajado para que el Ministerio de Ciencia, Innovación y Universidades haya hecho posible esta necesaria reforma",
+      "enlace": "https://elglobalfarma.com/farmacia/cgcof-renovacion-grado-farmacia-paciente-demanda-farmaceutico-asistencial/",
+      "timestamp": 1796821169,
+      "fecha": "09/12 13:59"
+    },
+    {
+      "medio": "ConSalud",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "pacientes | Federación ASEM publica un Libro Blanco para mejorar la atención a las personas con enfermedades neuromusculares",
+      "resumen": "pacientes: Federación ASEM publica un Libro Blanco para mejorar la atención a las personas con enfermedades neuromusculares",
+      "enlace": "https://www.consalud.es/pacientes/federacion-asem-publica-un-libro-blanco-para-mejorar-la-atencion-a-las-personas-con-enfermedades-neuromusculares.html",
+      "timestamp": 1796820734,
+      "fecha": "09/12 13:52"
+    },
+    {
+      "medio": "ConSalud",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "enfermería | Idiscam reconoce la investigación de cuidados postoperatorios de enfermeras de Albacete, Cuenca y Ciudad Real",
+      "resumen": "enfermería: Idiscam reconoce la investigación de cuidados postoperatorios de enfermeras de Albacete, Cuenca y Ciudad Real",
+      "enlace": "https://www.consalud.es/profesionales/enfermeria/idiscam-reconoce-la-investigacion-de-cuidados-postoperatorios-de-enfermeras-de-albacete-cuenca-y-ciudad-real.html",
+      "timestamp": 1796820679,
+      "fecha": "09/12 13:51"
+    },
+    {
+      "medio": "El Global",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "El Grado en Farmacia se renueva: más atención farmacéutica, salud pública y nueva distribución de contenidos",
+      "resumen": "La nueva orden ministerial sustituye a la normativa de 2008 y actualiza los requisitos formativos, que deberán estar implantados en todas las universidades a partir del curso 2030-2031",
+      "enlace": "https://elglobalfarma.com/farmacia/grado-farmacia-renueva-atencion-farmaceutica-salud-publica-distribucion-contenidos/",
+      "timestamp": 1796820532,
+      "fecha": "09/12 13:48"
+    },
+    {
+      "medio": "ConSalud",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "profesionales | El Hospital Ruber Internacional incorpora el primer robot StealthAXiS de España para cirugía de columna vertebral",
+      "resumen": "profesionales: El Hospital Ruber Internacional incorpora el primer robot StealthAXiS de España para cirugía de columna vertebral",
+      "enlace": "https://www.consalud.es/profesionales/el-hospital-ruber-internacional-incorpora-el-primer-robot-stealthaxis-de-espana-para-cirugia-de-columna-vertebral.html",
+      "timestamp": 1796819940,
+      "fecha": "09/12 13:39"
+    },
+    {
+      "medio": "ConSalud",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Comunidad Madrid | Comunidad de Madrid propone una guía gratuita para elaborar planes sanitarios para la protección frente a la legionella",
+      "resumen": "Comunidad Madrid: Comunidad de Madrid propone una guía gratuita para elaborar planes sanitarios para la protección frente a la legionella",
+      "enlace": "https://www.consalud.es/autonomias/c-madrid/comunidad-de-madrid-propone-una-guia-gratuita-para-elaborar-planes-sanitarios-para-la-proteccion-frente-a-la-legionella.html",
+      "timestamp": 1796819212,
+      "fecha": "09/12 13:26"
+    },
+    {
+      "medio": "ConSalud",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "extremadura | El Materno Infantil de Badajoz realiza la cirugía mínimamente invasiva para corregir una hernia congénita en un recién nacido",
+      "resumen": "extremadura: El Materno Infantil de Badajoz realiza la cirugía mínimamente invasiva para corregir una hernia congénita en un recién nacido",
+      "enlace": "https://www.consalud.es/autonomias/extremadura/el-materno-infantil-de-badajoz-realiza-la-cirugia-minimamente-invasiva-para-corregir-una-hernia-congenita-en-un-recien-nacido.html",
+      "timestamp": 1796819138,
+      "fecha": "09/12 13:25"
+    },
+    {
+      "medio": "Gaceta Médica",
+      "ambito": "prensa",
+      "area": "Infecciosas y Vacunas",
+      "titulo": "De Ómicron a PJ.2.1: los linajes que han despertado los picos de casos en los últimos años frente a la COVID-19",
+      "resumen": "Cómo la sucesión de linajes e infecciones ha transformado la respuesta inmunitaria comunitaria mientras la variante PJ.2.1 destaca por sus más de 25 mutaciones y alta afinidad celular, sin evidenciar un mayor escape vacunal",
+      "enlace": "https://gacetamedica.com/investigacion/covid-19-variante-pj-21-omicron-linajes-picos-casos/",
+      "timestamp": 1796818992,
+      "fecha": "09/12 13:23"
+    },
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Récord de consumo de hipnosedantes y opioides y caída de alcohol, tabaco y drogas ilegales",
+      "resumen": "Medicina Preventiva y Salud Pública cristinaff@uni… Mié, 09/12/2026 - 13:22 Encuesta EDADES 2026 El Ministerio de Sanidad y el Plan Nacional sobre Drogas han presentado los resultados de la Encuesta sobre Alcohol y otras Drogas en España…",
+      "enlace": "https://www.diariomedico.com/medicina/medicina-preventiva/record-consumo-hipnosedantes-opioides-caida-alcohol-tabaco-drogas-ilegales.html",
+      "timestamp": 1796818927,
+      "fecha": "09/12 13:22"
+    },
+    {
+      "medio": "ConSalud",
+      "ambito": "prensa",
+      "area": "Neurología",
+      "titulo": "c. valenciana | El Hospital Ascires administra por primera vez en la Comunidad Valenciana el nuevo tratamiento para ralentizar el alzhéimer",
+      "resumen": "c. valenciana: El Hospital Ascires administra por primera vez en la Comunidad Valenciana el nuevo tratamiento para ralentizar el alzhéimer",
+      "enlace": "https://www.consalud.es/autonomias/c-valenciana/el-hospital-ascires-administra-por-primera-vez-en-la-comunidad-valenciana-el-nuevo-tratamiento-para-ralentizar-el-alzheimer.html",
+      "timestamp": 1796818438,
+      "fecha": "09/12 13:13"
+    },
+    {
+      "medio": "Diariofarma",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "El CGCOF sobre la orden del Grado: “Garantiza una formación sólida y de calidad”",
+      "resumen": "El Consejo General de Colegios Oficiales de Farmacéuticos celebra destaca la aprobación de la orden ministerial del Grado en Farmacia, y destaca la obligatoriedad de la enseñanza presencial y el enfoque asistencial.",
+      "enlace": "https://diariofarma.com/2026/12/09/el-cgcof-sobre-la-orden-del-grado-garantiza-una-formacion-solida-y-de-calidad",
+      "timestamp": 1796818376,
+      "fecha": "09/12 13:12"
+    },
+    {
+      "medio": "Agencia SINC",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Primeras imágenes del telescopio espacial Nancy Grace Roman",
+      "resumen": "El telescopio estadounidense presenta siete nuevas fotografías del cosmos que exponen la capacidad de esta herramienta para hacer observaciones rápidas en alta resolución y demuestran su eficacia para obtener imágenes fuera de nuestro…",
+      "enlace": "https://www.agenciasinc.es/Noticias/primeras-imagenes-del-telescopio-espacial-nancy-grace-roman",
+      "timestamp": 1796817604,
+      "fecha": "09/12 13:00"
+    },
+    {
+      "medio": "El Global",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "¿Quién compraría tu farmacia si mañana decidieras venderla?",
+      "resumen": "Detrás de cada transmisión hay miles de farmacéuticos que observan el mercado, comparan oportunidades y se preparan para convertirse en propietarios",
+      "enlace": "https://elglobalfarma.com/farmacia/farmaconsulting-quien-compra-farmacia-vender/",
+      "timestamp": 1796817539,
+      "fecha": "09/12 12:58"
+    },
+    {
+      "medio": "ConSalud",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "pacientes | Despoblación, envejecimiento y menor gasto sanitario: los factores que disparan el riesgo de suicidio en el noroeste y centro-sur de España",
+      "resumen": "pacientes: Despoblación, envejecimiento y menor gasto sanitario: los factores que disparan el riesgo de suicidio en el noroeste y centro-sur de España",
+      "enlace": "https://www.consalud.es/pacientes/despoblacion-envejecimiento-y-menor-gasto-sanitario-los-factores-que-disparan-el-riesgo-de-suicidio-en-el-noroeste-y-centro-sur-de-espana.html",
+      "timestamp": 1796816883,
+      "fecha": "09/12 12:48"
+    },
+    {
+      "medio": "El Global",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Abierto el plazo de participación en las acciones conjuntas de EU4Health correspondientes a su plan de trabajo 2026",
+      "resumen": "Sanidad ha publicado el procedimiento de concurrencia competitiva para la participación en las acciones conjuntas incluidas en el plan de trabajo 2026 del programa EU4Health",
+      "enlace": "https://elglobalfarma.com/politica/abierto-plazo-participacion-acciones-conjuntas-eu4health-plan-trabajo-2026/",
+      "timestamp": 1796816871,
+      "fecha": "09/12 12:47"
+    },
+    {
+      "medio": "ConSalud",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "farmacéutica | La mitad de los envases de medicamentos en España incorpora ya mejoras medioambientales",
+      "resumen": "farmacéutica: La mitad de los envases de medicamentos en España incorpora ya mejoras medioambientales",
+      "enlace": "https://www.consalud.es/industria/farmaceutica/la-mitad-de-los-envases-de-medicamentos-en-espana-incorpora-ya-mejoras-medioambientales.html",
+      "timestamp": 1796816816,
+      "fecha": "09/12 12:46"
+    },
+    {
+      "medio": "ConSalud",
+      "ambito": "prensa",
+      "area": "Infecciosas y Vacunas",
+      "titulo": "castilla y león | Castilla y León apuesta por optimizar el uso de antibióticos: \"No podemos conformarnos con reducir ligeramente el consumo\"",
+      "resumen": "castilla y león: Castilla y León apuesta por optimizar el uso de antibióticos: \"No podemos conformarnos con reducir ligeramente el consumo\"",
+      "enlace": "https://www.consalud.es/autonomias/castilla-y-leon/castilla-y-leon-apuesta-por-optimizar-del-uso-de-antibioticos-no-podemos-conformarnos-con-reducir-ligeramente-el-consumo.html",
+      "timestamp": 1796816730,
+      "fecha": "09/12 12:45"
+    },
+    {
+      "medio": "ConSalud",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "baleares | Baleares nombra a Ana María Rubio nueva directora gerente de Atención Intermedia, que gestionará el Hospital Son Dureta",
+      "resumen": "baleares: Baleares nombra a Ana María Rubio nueva directora gerente de Atención Intermedia, que gestionará el Hospital Son Dureta",
+      "enlace": "https://www.consalud.es/autonomias/baleares/baleares-nombra-a-ana-maria-rubio-nueva-directora-gerente-de-atencion-intermedia-que-gestionara-el-hospital-son-dureta.html",
+      "timestamp": 1796816126,
+      "fecha": "09/12 12:35"
+    },
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "\"Los MASC nos están retrasando los asuntos de seis a nueve meses, para nada\"",
+      "resumen": "Política y Normativa soledadvalle Mié, 09/12/2026 - 12:34 Acuerdo Es su experiencia profesional, como abogados especializados en reclamaciones por malas praxis médicas. Ica Aznar Congost y Juan Carlos Montealegre Bello tramitan cerca de…",
+      "enlace": "https://www.diariomedico.com/medicina/politica/masc-estan-retrasando-asuntos-seis-nueve-meses.html",
+      "timestamp": 1796816040,
+      "fecha": "09/12 12:34"
+    },
+    {
+      "medio": "Gaceta Médica",
+      "ambito": "prensa",
+      "area": "Oncología y Hemato",
+      "titulo": "Investigan el papel del envejecimiento prematuro en el cáncer colorrectal antes de los 50 años",
+      "resumen": "La Comunidad de Madrid, a través de una investigación en la que participa IMDEA Nutrición, abre nuevas vías para identificar grupos de riesgo, estudiar biomarcadores y desarrollar estrategias específicas de cribado",
+      "enlace": "https://gacetamedica.com/politica/cancer-colorrectal-jovenes-envejecimiento-prematuro/",
+      "timestamp": 1796814952,
+      "fecha": "09/12 12:15"
+    },
+    {
+      "medio": "El Global",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "La industria farmacéutica reduce en 488 toneladas anuales el peso de sus envases gracias al ecodiseño",
+      "resumen": "SIGRE destaca que las iniciativas de ecodiseño impulsadas por la industria farmacéutica han permitido reducir más de 3.900 toneladas de envases en ocho años",
+      "enlace": "https://elglobalfarma.com/farmacia/industria-farmaceutica-reduce-toneladas-peso-envases-ecodiseno/",
+      "timestamp": 1796814463,
+      "fecha": "09/12 12:07"
+    },
+    {
+      "medio": "El Global",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "El medicamento barato no tiene quien le escriba",
+      "resumen": "\"Cada vez que se da oxígeno a un medicamento útil y barato para que alguien hable de él, se le resta espacio a otro más caro y, quizá, no tan útil\"",
+      "enlace": "https://elglobalfarma.com/opinion/tribunas/el-medicamento-barato-no-tiene-quien-le-escriba/",
+      "timestamp": 1796813974,
+      "fecha": "09/12 11:59"
+    },
+    {
+      "medio": "Agencia SINC",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "El noroeste y el centro-sur de España tienen más riesgo de mortalidad por suicidio",
+      "resumen": "El País Vasco, la región central de Madrid y el suroeste de España tienen las tasas más bajas, según un análisis liderado por la Universidad Complutense de Madrid. Los resultados muestran que el riesgo se encuentra sobre todo en las…",
+      "enlace": "https://www.agenciasinc.es/Noticias/el-noroeste-y-el-centro-sur-de-espana-tienen-mas-riesgo-de-mortalidad-por-suicidio",
+      "timestamp": 1796813924,
+      "fecha": "09/12 11:58"
+    },
+    {
+      "medio": "El Global",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "España pide incluir medidas de acceso coordinado a los medicamentos en la Ley Europea de Biotecnología",
+      "resumen": "Mónica García propone crear un grupo de coordinación de las autoridades nacionales de precio, financiación y acceso, con compromisos recíprocos entre los Estados miembro y la industria farmacéutica",
+      "enlace": "https://elglobalfarma.com/politica/espana-acceso-coordinado-medicamentos-ley-europea-biotecnologia/",
+      "timestamp": 1796813887,
+      "fecha": "09/12 11:58"
+    },
+    {
+      "medio": "Agencia SINC",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Un reloj epigenético revela la edad de las mariposas y ayuda a estudiar sus migraciones",
+      "resumen": "Un equipo internacional liderado por el Instituto Botánico de Barcelona (CSIC-CMCNB) y la Universidad de Uppsala ha desarrollado una técnica basada en marcas químicas del ADN que permite estimar los días de vida adulta de estos insectos.…",
+      "enlace": "https://www.agenciasinc.es/Noticias/un-reloj-epigenetico-revela-la-edad-de-las-mariposas-y-ayuda-a-estudiar-sus-migraciones",
+      "timestamp": 1796812974,
+      "fecha": "09/12 11:42"
+    },
+    {
+      "medio": "Diariofarma",
+      "ambito": "prensa",
+      "area": "Cardiología",
+      "titulo": "Efpia y Vaccines Europe respaldan los chequeos cardiovasculares propuestos por el Consejo de la UE",
+      "resumen": "Ambas entidades celebran el nuevo marco comunitario para prevenir enfermedades cardiovasculares. Las organizaciones reclaman respaldo financiero europeo y revisar el estado vacunal en cada revisión sistemática.",
+      "enlace": "https://diariofarma.com/2026/12/09/efpia-y-vaccines-europe-respaldan-los-chequeos-cardiovasculares-propuestos-por-el-consejo-de-la-ue",
+      "timestamp": 1796812402,
+      "fecha": "09/12 11:33"
+    },
+    {
+      "medio": "El Global",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Farmaindustria y el Pacto Mundial de la ONU España se unen para impulsar y fortalecer la sostenibilidad en el sector farmacéutico",
+      "resumen": "El convenio promoverá entre las compañías el conocimiento y la aplicación de criterios ESG, facilitará la adaptación a los nuevos marcos regulatorios y fomentará la participación en iniciativas de referencia",
+      "enlace": "https://elglobalfarma.com/industria/farmaindustria-pacto-mundial-onu-espana-unen-sostenibilidad-sector-farmaceutico/",
+      "timestamp": 1796812323,
+      "fecha": "09/12 11:32"
+    },
+    {
+      "medio": "Gaceta Médica",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Villanueva (Fundación IDIS): «En 2027 queremos avanzar hacia un nuevo modelo de acceso a la innovación»",
+      "resumen": "La directora general de IDIS analiza en Gaceta Médica la evolución de la sanidad privada y los proyectos que marcarán la agenda de la Fundación durante el próximo año",
+      "enlace": "https://gacetamedica.com/profesion/villanueva-fundacion-idis-2027-queremos-avanzar-nuevo-modelo-acceso-innovacion/",
+      "timestamp": 1796812310,
+      "fecha": "09/12 11:31"
+    },
+    {
+      "medio": "Diariofarma",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Desarrollan nanopartículas para liberar dos fármacos experimentales en lesión medular",
+      "resumen": "Investigadores del Hospital Nacional de Parapléjicos desarrollaron nanopartículas de quitosano capaces de liberar de forma gradual los fármacos experimentales EC23 y ellorarxine en la zona de una lesión medular, evitando así las…",
+      "enlace": "https://diariofarma.com/2026/12/09/desarrollan-nanoparticulas-para-liberar-dos-farmacos-experimentales-en-lesion-medular",
+      "timestamp": 1796812200,
+      "fecha": "09/12 11:30"
+    },
+    {
+      "medio": "El Global",
+      "ambito": "prensa",
+      "area": "Infecciosas y Vacunas",
+      "titulo": "García Brustenga destaca la capacidad de producción de vacunas a gran escala de HIPRA",
+      "resumen": "La visita del secretario de Estado de Industria en funciones ha permitido poner en valor la capacidad industrial de la biotecnológica para desarrollar y fabricar vacunas",
+      "enlace": "https://elglobalfarma.com/industria/garcia-brustenga-produccion-vacunas-hipra/",
+      "timestamp": 1796811767,
+      "fecha": "09/12 11:22"
+    },
+    {
+      "medio": "Diariofarma",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Farmaindustria y el Pacto Mundial de la ONU firman un acuerdo sobre sostenibilidad ESG",
+      "resumen": "La patronal farmacéutica y el Pacto Mundial de la ONU España establecieron un marco estable de colaboración dirigido a integrar criterios ambientales, sociales y de buen gobierno en las empresas asociadas mediante iniciativas voluntarias.",
+      "enlace": "https://diariofarma.com/2026/12/09/farmaindustria-y-el-pacto-mundial-de-la-onu-firman-un-acuerdo-sobre-sostenibilidad-esg",
+      "timestamp": 1796811300,
+      "fecha": "09/12 11:15"
+    },
+    {
+      "medio": "Diariofarma",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Aeseg insta al Gobierno a evaluar el impacto de la directiva de aguas en los genéricos",
+      "resumen": "La asociación solicita a Sanidad y Transición Ecológica analizar la contribución real de los fármacos a las aguas residuales antes de aplicar el sistema de financiación de la normativa europea, que amenaza la viabilidad de medicamentos de…",
+      "enlace": "https://diariofarma.com/2026/12/09/aeseg-insta-al-nuevo-gobierno-a-evaluar-el-impacto-de-la-directiva-de-aguas-en-los-genericos",
+      "timestamp": 1796810867,
+      "fecha": "09/12 11:07"
+    },
+    {
+      "medio": "Diariofarma",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "La Aemps publica el IPT de retifanlimab para carcinoma de células de Merkel avanzado",
+      "resumen": "El nuevo Informe de Posicionamiento Terapéutico de la Aemps sitúa retifanlimab como opción en monoterapia para primera línea de carcinoma de células de Merkel metastásico o localmente avanzado recurrente no susceptible de cirugía curativa…",
+      "enlace": "https://diariofarma.com/2026/12/09/la-aemps-publica-el-ipt-de-retifanlimab-para-carcinoma-de-celulas-de-merkel-avanzado",
+      "timestamp": 1796810400,
+      "fecha": "09/12 11:00"
+    },
+    {
+      "medio": "El Global",
+      "ambito": "prensa",
+      "area": "Cardiología",
+      "titulo": "La EFPIA y Vaccines Europe celebran la recomendación de la UE sobre la implantación de controles de salud cardiovascular",
+      "resumen": "Ambas organizaciones señalan que supone \"un paso importante hacia un enfoque más coordinado en la UE para prevenir y detectar las enfermedades cardiovasculares\"",
+      "enlace": "https://elglobalfarma.com/industria/efpia-vaccines-europe-celebran-recomendacion-ue-controles-salud-cardiovascular/",
+      "timestamp": 1796810355,
+      "fecha": "09/12 10:59"
+    },
+    {
+      "medio": "Gaceta Médica",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "El rastro sanitario en el traspaso de poderes: El PP reclama al Gobierno las previsiones de gasto hasta 2030",
+      "resumen": "El documento de requerimientos para el traspaso de poderes incluye también la solicitud de información sobre los expedientes normativos en tramitación, los compromisos con Bruselas y los acuerdos pendientes con las comunidades autónomas",
+      "enlace": "https://gacetamedica.com/politica/pp-gobierno-previsiones-gasto-sanitario-2030/",
+      "timestamp": 1796809609,
+      "fecha": "09/12 10:46"
+    },
+    {
+      "medio": "Gaceta Médica",
+      "ambito": "prensa",
+      "area": "Cardiología",
+      "titulo": "La UE insta a adaptar los controles cardiovasculares a cada territorio y garantizar el seguimiento de los pacientes de riesgo",
+      "resumen": "El Consejo de la Unión Europea adopta una recomendación en el marco del plan Safe Hearts que prioriza la detección precoz, respeta las competencias sanitarias de los Estados miembro y establece orientaciones sobre la periodicidad de los…",
+      "enlace": "https://gacetamedica.com/politica/ue-controles-cardiovasculares-territorios-seguimiento-pacientes-riesgo/",
+      "timestamp": 1796808274,
+      "fecha": "09/12 10:24"
+    },
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Cuestionan la alerta sobre el riesgo de suicidio asociado a antidepresivos en niños y jóvenes",
+      "resumen": "Pediatría naiarabrocal Mié, 09/12/2026 - 10:09 'The American Journal of Psychiatry' La agencia reguladora estadounidense FDA debería retirar la advertencia de máximo nivel de alerta ( black box warning ) que figura en la información de…",
+      "enlace": "https://www.diariomedico.com/medicina/pediatria/cuestionan-alerta-riesgo-suicidio-asociado-antidepresivos-ninos-jovenes.html",
+      "timestamp": 1796807359,
+      "fecha": "09/12 10:09"
+    },
+    {
+      "medio": "Gaceta Médica",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Las indicaciones del Consejo de Estado que ha incorporado Sanidad al plan de preparación y respuesta frente a emergencias sanitarias",
+      "resumen": "El órgano consultivo formuló una serie de observaciones al proyecto de real decreto antes de su aprobación definitiva por el Consejo de Ministros",
+      "enlace": "https://gacetamedica.com/politica/consejo-estado-indicaciones-plan-emergencias-sanitarias/",
+      "timestamp": 1796806015,
+      "fecha": "09/12 09:46"
+    },
+    {
+      "medio": "Gaceta Médica",
+      "ambito": "prensa",
+      "area": "Infecciosas y Vacunas",
+      "titulo": "La vacunación contra la gripe estacional puede ayudar a preparar al sistema inmunitario frente al virus aviar H5N1",
+      "resumen": "Esta inmunidad cruzada, dirigida contra la neuraminidasa del virus, podría contribuir a limitar su propagación, aunque no sería suficiente para garantizar la protección frente a una eventual pandemia",
+      "enlace": "https://gacetamedica.com/investigacion/vacunacion-gripe-estacional-ayudar-preparar-sistema-inmunitario-virus-aviar-h5n1/",
+      "timestamp": 1796803701,
+      "fecha": "09/12 09:08"
+    },
+    {
+      "medio": "Gaceta Médica",
+      "ambito": "prensa",
+      "area": "Infecciosas y Vacunas",
+      "titulo": "El laberinto de Infecciosas: cuatro años, tres prórrogas y «una oportunidad perdida»",
+      "resumen": "Cuatro años después del Real Decreto 589/2022, el expediente acumula tres ampliaciones extraordinarias de plazo, un informe en contra del Consejo Nacional de Especialidades y un reajuste legal para evitar impugnaciones",
+      "enlace": "https://gacetamedica.com/profesion/infecciosas-cuatro-anos-tres-prorrogas-oportunidad-perdida/",
+      "timestamp": 1796803668,
+      "fecha": "09/12 09:07"
+    },
+    {
+      "medio": "Gaceta Médica",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "El ECDC constata una aplicación desigual de los planes de preparación ante emergencias sanitarias",
+      "resumen": "El informe Health at a Glance de la OCDE y la Comisión Europea recoge los avances registrados tras la pandemia e identifica la disponibilidad de profesionales, la coordinación y la financiación entre los retos pendiente",
+      "enlace": "https://gacetamedica.com/politica/ecdc-preparacion-respuesta-emergencias-sanitarias-ue/",
+      "timestamp": 1796803586,
+      "fecha": "09/12 09:06"
+    },
     {
       "medio": "Diario Médico",
       "ambito": "prensa",
@@ -22,26 +432,6 @@
       "enlace": "https://www.diariomedico.com/medicina/politica/garcia-exige-europa-unida-frente-tabaquismo-politica-farmaceutica-eeuu.html",
       "timestamp": 1796746617,
       "fecha": "08/12 17:16"
-    },
-    {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Salud trans: médicos, farmacéuticos y enfermeros, mano a mano",
-      "resumen": "Farmacia Comunitaria carmentorrente Mar, 08/12/2026 - 16:40 Distinguido por Salud Festival Las personas trans ya no están solas en el Sistema Nacional de Salud gracias a personas como Hugo Jiménez Palomar . Farmacéutico trans y pionero en…",
-      "enlace": "https://www.diariomedico.com/farmacia/comunitaria/salud-trans-medicos-farmaceuticos-enfermeros-mano-mano.html",
-      "timestamp": 1796744407,
-      "fecha": "08/12 16:40"
-    },
-    {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Neurología",
-      "titulo": "Más de 630 millones de personas sufren dolor lumbar, la primera causa de discapacidad en el mundo",
-      "resumen": "Neurología carmentorrente Mar, 08/12/2026 - 13:51 Estudio en la revista 'The Lancet Rheumatology' Muchos reconocerán, por haberlo vivido en primera persona, ese dolor, en la parte baja de la espalda que puede volverse un tormento y a…",
-      "enlace": "https://www.diariomedico.com/medicina/neurologia/mas-630-millones-personas-sufren-dolor-lumbar-primera-causa-discapacidad-mundo.html",
-      "timestamp": 1796734290,
-      "fecha": "08/12 13:51"
     },
     {
       "medio": "Diariofarma",
@@ -74,36 +464,6 @@
       "fecha": "08/12 12:50"
     },
     {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Oncología y Hemato",
-      "titulo": "¿Aspirina o anticoagulantes para prevenir la trombosis tras una artroplastia?",
-      "resumen": "Hematología y Hemoterapia naiarabrocal Mar, 08/12/2026 - 08:01 'New England' La profilaxis farmacológica del tromboembolismo venoso (TEV) tras una artroplastia se contrapone al incremento del riesgo de hemorragias y complicaciones en la…",
-      "enlace": "https://www.diariomedico.com/medicina/hematologia/aspirina-o-anticoagulantes-prevenir-trombosis-artroplastia.html",
-      "timestamp": 1796713260,
-      "fecha": "08/12 08:01"
-    },
-    {
-      "medio": "ConSalud",
-      "ambito": "prensa",
-      "area": "Neurología",
-      "titulo": "profesionales | La galectina-3 modifica las placas del alzhéimer y podría contribuir al daño de las neuronas",
-      "resumen": "profesionales: La galectina-3 modifica las placas del alzhéimer y podría contribuir al daño de las neuronas",
-      "enlace": "https://www.consalud.es/profesionales/la-galectina-3-modifica-las-placas-del-alzheimer-y-podria-contribuir-al-dano-de-las-neuronas.html",
-      "timestamp": 1796713201,
-      "fecha": "08/12 08:00"
-    },
-    {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Inmunología y Reuma",
-      "titulo": "Las fracturas vertebrales \"ocultas\": el 58% de los casos no se detectan",
-      "resumen": "Reumatología carmenfernandez Mar, 08/12/2026 - 08:00 Investigación Un estudio pone de manifiesto que las fracturas vertebrales osteoporóticas (por fragilidad) son relativamente frecuentes en la población española y que una gran proporción…",
-      "enlace": "https://www.diariomedico.com/medicina/reumatologia/fracturas-vertebrales-ocultas-58-casos-detectan.html",
-      "timestamp": 1796713200,
-      "fecha": "08/12 08:00"
-    },
-    {
       "medio": "EMA",
       "ambito": "regulacion",
       "area": "Infecciosas y Vacunas",
@@ -134,36 +494,6 @@
       "fecha": "07/12 17:00"
     },
     {
-      "medio": "Diariofarma",
-      "ambito": "prensa",
-      "area": "Infecciosas y Vacunas",
-      "titulo": "Castilla y León impulsa un plan hasta 2030 para frenar el consumo de antibióticos",
-      "resumen": "Castilla y León, situada en torno al quinto puesto autonómico en consumo de antibióticos, impulsará medidas asistenciales, de vigilancia genómica y de salud pública para alcanzar la meta europea de reducción del 27 % fijada para España",
-      "enlace": "https://diariofarma.com/2026/12/07/castilla-y-leon-impulsa-un-plan-hasta-2030-para-frenar-el-consumo-de-antibioticos",
-      "timestamp": 1796640145,
-      "fecha": "07/12 11:42"
-    },
-    {
-      "medio": "Diariofarma",
-      "ambito": "prensa",
-      "area": "Infecciosas y Vacunas",
-      "titulo": "Industria pone en valor el modelo integrado de fabricación de vacunas de Hipra",
-      "resumen": "El secretario de Estado de Industria en funciones, Jordi García Brustenga, visitó el Campus Hipra en Aiguaviva (Girona), donde destacó la capacidad industrial de la compañía tras producir más de 30.000 millones de dosis anuales en cinco…",
-      "enlace": "https://diariofarma.com/2026/12/07/industria-pone-en-valor-el-modelo-integrado-de-fabricacion-de-vacunas-de-hipra",
-      "timestamp": 1796639055,
-      "fecha": "07/12 11:24"
-    },
-    {
-      "medio": "Diariofarma",
-      "ambito": "prensa",
-      "area": "Infecciosas y Vacunas",
-      "titulo": "Farmacia renueva su plan de estudios y suma farmacogenómica e inteligencia artificial",
-      "resumen": "El BOE recoge los nuevos requisitos para verificar los planes de estudio del Grado en Farmacia. La orden sustituye la regulación de 2008, mantiene los 300 créditos europeos y refuerza competencias en atención farmacéutica, vacunas y salud…",
-      "enlace": "https://diariofarma.com/2026/12/07/farmacia-renueva-su-plan-de-estudios-para-sumar-farmacogenomica-e-inteligencia-artificial",
-      "timestamp": 1796638228,
-      "fecha": "07/12 11:10"
-    },
-    {
       "medio": "Gaceta Médica",
       "ambito": "prensa",
       "area": "Otros / Gestión",
@@ -174,66 +504,6 @@
       "fecha": "07/12 10:36"
     },
     {
-      "medio": "Gaceta Médica",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Las claves de la hoja de ruta acordada por las 17 comunidades para fomentar la investigación en Atención Primaria",
-      "resumen": "El documento, promovido por SEMERGEN, fija 12 medidas, como el tiempo protegido dentro de la jornada y el apoyo burocrático, para superar la paradoja que relega a los centros de salud a participar en solo el 7,5 % de los ensayos clínicos,…",
-      "enlace": "https://gacetamedica.com/profesion/hoja-ruta-comunidades-semergen-fomentar-investigacion-atencion-primaria/",
-      "timestamp": 1796636204,
-      "fecha": "07/12 10:36"
-    },
-    {
-      "medio": "Diariofarma",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "‘Farmacópolis’ logra una aceptación del 78 % al ingreso en pacientes crónicos de Hellín",
-      "resumen": "La atención farmacéutica al paciente crónico polimedicado en el área rural de Hellín reduce omisiones y tratamientos innecesarios mediante un circuito entre el hospital y Atención Primaria que suma 266 intervenciones en 18 meses de…",
-      "enlace": "https://diariofarma.com/2026/12/06/farmacopolis-logra-una-aceptacion-del-78-al-ingreso-en-pacientes-cronicos-de-hellin",
-      "timestamp": 1796573928,
-      "fecha": "06/12 17:18"
-    },
-    {
-      "medio": "ConSalud",
-      "ambito": "prensa",
-      "area": "Neurología",
-      "titulo": "pacientes | ¿Puede un aroma mejorar la memoria? Así influyen las experiencias sensoriales en el cerebro",
-      "resumen": "pacientes: ¿Puede un aroma mejorar la memoria? Así influyen las experiencias sensoriales en el cerebro",
-      "enlace": "https://www.consalud.es/pacientes/puede-un-aroma-mejorar-la-memoria-asi-influyen-las-experiencias-sensoriales-en-el-cerebro.html",
-      "timestamp": 1796482802,
-      "fecha": "05/12 16:00"
-    },
-    {
-      "medio": "Diariofarma",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "La Red Únicas arranca en Cataluña para compartir datos EE.RR. pediátricas",
-      "resumen": "Los hospitales Sant Joan de Déu, Vall d’Hebron y Parc Taulí iniciaron la fase piloto del Proyecto Únicas en Cataluña. La plataforma comparte información clínica pediátrica y activa sus primeros circuitos asistenciales junto a Asturias y…",
-      "enlace": "https://diariofarma.com/2026/12/04/la-red-unicas-arranca-en-cataluna-para-compartir-datos-ee-rr-pediatricas",
-      "timestamp": 1796410528,
-      "fecha": "04/12 19:55"
-    },
-    {
-      "medio": "Diariofarma",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "El CGCOF traslada al Rey el compromiso social y asistencial de la farmacia española",
-      "resumen": "Felipe VI recibe en audiencia en el Palacio de La Zarzuela a la Asamblea General del Consejo General de Colegios Oficiales de Farmacéuticos con motivo del 110 aniversario de la institución, que representa a más de 82.300 colegiados.",
-      "enlace": "https://diariofarma.com/2026/12/04/el-cgcof-traslada-al-rey-el-compromiso-social-y-asistencial-de-la-farmacia-espanola",
-      "timestamp": 1796409707,
-      "fecha": "04/12 19:41"
-    },
-    {
-      "medio": "Gaceta Médica",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Discordia en el Interterritorial hasta el último minuto: intrahistoria de la última polémica por la Agencia de Salud Pública",
-      "resumen": "Sanidad desconvoca el CISNS previsto para el 11 de diciembre tras la ausencia de las comunidades del PP en la Comisión Delegada en un contexto de hartazgo de las autonomías con la gestión del órgano por parte del Ministerio",
-      "enlace": "https://gacetamedica.com/politica/discordia-interterritorial-polemica-agencia-estatal-salud-publica/",
-      "timestamp": 1796404465,
-      "fecha": "04/12 18:14"
-    },
-    {
       "medio": "EMA",
       "ambito": "regulacion",
       "area": "Otros / Gestión",
@@ -242,16 +512,6 @@
       "enlace": "https://www.ema.europa.eu/en/news/ema-welcomes-publication-new-eu-pharmaceutical-legislation",
       "timestamp": 1796398680,
       "fecha": "04/12 16:38"
-    },
-    {
-      "medio": "ConSalud",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "castilla-la mancha | Castilla-La Mancha refuerza su apuesta por la salud digital para mejorar la atención a los pacientes",
-      "resumen": "castilla-la mancha: Castilla-La Mancha refuerza su apuesta por la salud digital para mejorar la atención a los pacientes",
-      "enlace": "https://www.consalud.es/autonomias/castilla-la-mancha/castilla-la-mancha-refuerza-su-apuesta-por-la-salud-digital-para-mejorar-la-atencion-a-los-pacientes.html",
-      "timestamp": 1796391872,
-      "fecha": "04/12 14:44"
     },
     {
       "medio": "Agencia SINC",
@@ -274,136 +534,6 @@
       "fecha": "04/12 14:03"
     },
     {
-      "medio": "ConSalud",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "farmacia | El Rey se reúne con los farmacéuticos para conocer su contribución a la salud, la cohesión social y el servicio a los ciudadanos",
-      "resumen": "farmacia: El Rey se reúne con los farmacéuticos para conocer su contribución a la salud, la cohesión social y el servicio a los ciudadanos",
-      "enlace": "https://www.consalud.es/profesionales/farmacia/el-rey-se-reune-con-los-farmaceuticos-para-conocer-su-contribucion-a-la-salud-la-cohesion-social-y-el-servicio-a-los-ciudadanos.html",
-      "timestamp": 1796388542,
-      "fecha": "04/12 13:49"
-    },
-    {
-      "medio": "ConSalud",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "baleares | Firman el convenio de la sanidad privada en Baleares con una subida salarial del 12%",
-      "resumen": "baleares: Firman el convenio de la sanidad privada en Baleares con una subida salarial del 12%",
-      "enlace": "https://www.consalud.es/autonomias/baleares/firman-el-convenio-de-la-sanidad-privada-en-baleares-con-una-subida-salarial-del-12.html",
-      "timestamp": 1796388045,
-      "fecha": "04/12 13:40"
-    },
-    {
-      "medio": "ConSalud",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "c. valenciana | El Hospital de La Ribera (Valencia) licita por 1,29 millones de euros un nuevo edificio de tres plantas",
-      "resumen": "c. valenciana: El Hospital de La Ribera (Valencia) licita por 1,29 millones de euros un nuevo edificio de tres plantas",
-      "enlace": "https://www.consalud.es/autonomias/c-valenciana/el-hospital-de-la-ribera-valencia-licita-por-129-millones-de-euros-un-nuevo-edificio-de-tres-plantas.html",
-      "timestamp": 1796387968,
-      "fecha": "04/12 13:39"
-    },
-    {
-      "medio": "Gaceta Médica",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "La OMS califica como «probablemente cancerígeno» fumar cannabis: las claves de la investigación",
-      "resumen": "La IARC (OMS) clasifica el cannabis fumado como probablemente carcinógeno (Grupo 2A) por la presencia de compuestos nocivos",
-      "enlace": "https://gacetamedica.com/investigacion/cannabis-cancer-fumar-marihuana-oms/",
-      "timestamp": 1796387710,
-      "fecha": "04/12 13:35"
-    },
-    {
-      "medio": "El Global",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Las seis medidas del nuevo paquete farmacéutico europeo para mejorar el acceso a los medicamentos",
-      "resumen": "La reforma introduce diferentes herramientas para abordar las barreras estructurales y favorecer una mayor disponibilidad de los medicamentos innovadores",
-      "enlace": "https://elglobalfarma.com/politica/medidas-nuevo-paquete-farmaceutico-europeo-mejorar-acceso-medicamentos/",
-      "timestamp": 1796387683,
-      "fecha": "04/12 13:34"
-    },
-    {
-      "medio": "Gaceta Médica",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Sanidad presenta el primer Atlas asistencial centrado en la atención al trauma grave",
-      "resumen": "La herramienta constituye la primera experiencia de un proyecto con el que Sanidad pretende desarrollar atlas para otros procesos asistenciales complejos del Sistema Nacional de Salud (SNS)",
-      "enlace": "https://gacetamedica.com/politica/sanidad-atlas-asistencial-enfermedad-traumatica-grave/",
-      "timestamp": 1796387319,
-      "fecha": "04/12 13:28"
-    },
-    {
-      "medio": "El Global",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "La Farmacia pone en valor ante el Rey su contribución a España: «Es una de las grandes fortalezas de nuestro SNS»",
-      "resumen": "El rey Felipe VI ha recibido en audiencia a la Asamblea General del CGCOF, encabezada por su presidente, Jesús Aguilar, con motivo del 110 aniversario de la institución",
-      "enlace": "https://elglobalfarma.com/farmacia/farmacia-rey-contribucion-espana-grandes-fortalezas-sistema-nacional-salud/",
-      "timestamp": 1796387051,
-      "fecha": "04/12 13:24"
-    },
-    {
-      "medio": "ConSalud",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "ministerio sanidad | Sanidad presenta el primer Atlas asistencial centrado en la atención al trauma grave",
-      "resumen": "ministerio sanidad: Sanidad presenta el primer Atlas asistencial centrado en la atención al trauma grave",
-      "enlace": "https://www.consalud.es/politica/ministerio-sanidad/sanidad-presenta-el-primer-atlas-asistencial-centrado-en-la-atencion-al-trauma-grave.html",
-      "timestamp": 1796387026,
-      "fecha": "04/12 13:23"
-    },
-    {
-      "medio": "El Global",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Europa no puede quedarse atrás en la carrera por la innovación",
-      "resumen": "El mapa mundial de la investigación farmacéutica está cambiando y China ha dejado de ser un actor secundario para convertirse en uno de sus principales protagonistas",
-      "enlace": "https://elglobalfarma.com/opinion/editorial/europa-atras-carrera-innovacion/",
-      "timestamp": 1796386625,
-      "fecha": "04/12 13:17"
-    },
-    {
-      "medio": "ConSalud",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "profesionales | Medicina preventiva, genómica y hospitales digitales y sostenibles: Sanitas cimenta la salud del futuro",
-      "resumen": "profesionales: Medicina preventiva, genómica y hospitales digitales y sostenibles: Sanitas cimenta la salud del futuro",
-      "enlace": "https://www.consalud.es/profesionales/medicina-preventiva-genomica-hospitales-digitales-y-sostenibles-sanitas-cimenta-la-salud-del-futuro.html",
-      "timestamp": 1796386191,
-      "fecha": "04/12 13:09"
-    },
-    {
-      "medio": "Gaceta Médica",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Los perfiles vinculados a la sanidad en la gestora del PSOE",
-      "resumen": "El órgano, presidido por Francina Armengol, licenciada en Farmacia, cuenta entre sus 22 integrantes con representantes vinculados a la gestión sanitaria, la política farmacéutica y la actividad parlamentaria en sanidad",
-      "enlace": "https://gacetamedica.com/politica/perfiles-sanitarios-gestora-psoe/",
-      "timestamp": 1796385995,
-      "fecha": "04/12 13:06"
-    },
-    {
-      "medio": "ConSalud",
-      "ambito": "prensa",
-      "area": "Nefrología",
-      "titulo": "murcia | Un joven de 19 años recibe un riñón de su madre en la Arrixaca, que ya suma 100 trasplantes de donante vivo: \"Ahora tengo ganas de vivir\"",
-      "resumen": "murcia: Un joven de 19 años recibe un riñón de su madre en la Arrixaca, que ya suma 100 trasplantes de donante vivo: \"Ahora tengo ganas de vivir\"",
-      "enlace": "https://www.consalud.es/autonomias/murcia/un-joven-de-19-anos-recibe-un-rinon-de-su-madre-en-la-arrixaca-que-ya-suma-100-trasplantes-de-donante-vivo-ahora-tengo-ganas-de-vivir.html",
-      "timestamp": 1796383962,
-      "fecha": "04/12 12:32"
-    },
-    {
-      "medio": "ConSalud",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "canarias | Sanidad detecta dos brotes leves de meningitis vírica en Tenerife que afectan a nueve menores",
-      "resumen": "canarias: Sanidad detecta dos brotes leves de meningitis vírica en Tenerife que afectan a nueve menores",
-      "enlace": "https://www.consalud.es/autonomias/canarias/sanidad-detecta-dos-brotes-leves-de-meningitis-virica-en-tenerife-que-afectan-a-nueve-menores.html",
-      "timestamp": 1796383876,
-      "fecha": "04/12 12:31"
-    },
-    {
       "medio": "EMA",
       "ambito": "regulacion",
       "area": "Infecciosas y Vacunas",
@@ -414,36 +544,6 @@
       "fecha": "04/12 12:30"
     },
     {
-      "medio": "El Global",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Convenio de farmacia: qué cambia para los trabajadores con el nuevo acuerdo",
-      "resumen": "El preacuerdo contempla una subida salarial del 15% en cuatro años, seis horas menos de jornada anual en 2028 y una reducción del preaviso para los facultativos hasta los 60 días",
-      "enlace": "https://elglobalfarma.com/farmacia/convenio-farmacia-que-cambia-trabajadores-nuevo-acuerdo/",
-      "timestamp": 1796383453,
-      "fecha": "04/12 12:24"
-    },
-    {
-      "medio": "El Global",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Sanidad publica cuatro nuevos informes de financiación de medicamentos de la CIPM",
-      "resumen": "En la novena ronda del año 2026 Sanidad ha incluido Imaavy (Johnson & Johnson), Tepezza (Amgen), Enjaymo (Recordati) y Tivdak (Genmab)",
-      "enlace": "https://elglobalfarma.com/politica/sanidad-cuatro-informes-financiacion-medicamentos-cipm/",
-      "timestamp": 1796383331,
-      "fecha": "04/12 12:22"
-    },
-    {
-      "medio": "Gaceta Médica",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Formar Gobierno desde la paciencia",
-      "resumen": "La prudencia y la discreción marcan los primeros contactos entre PP y Vox para la formación de un Ejecutivo estable, con la sanidad muy presente",
-      "enlace": "https://gacetamedica.com/opinion/editoriales/formacion-nuevo-gobierno-pp-vox-paciencia/",
-      "timestamp": 1796382818,
-      "fecha": "04/12 12:13"
-    },
-    {
       "medio": "Agencia SINC",
       "ambito": "prensa",
       "area": "Otros / Gestión",
@@ -452,16 +552,6 @@
       "enlace": "https://www.agenciasinc.es/Noticias/los-ensayos-clinicos-excluyen-a-gran-parte-de-la-poblacion-afectada-por-las-enfermedades-que-estudian",
       "timestamp": 1796380804,
       "fecha": "04/12 11:40"
-    },
-    {
-      "medio": "Gaceta Médica",
-      "ambito": "prensa",
-      "area": "Infecciosas y Vacunas",
-      "titulo": "Más de 25 mutaciones y un escape inmunitario limitado: las particularidades de la variante PJ.2.1 de COVID-19",
-      "resumen": "El nuevo linaje del SARS-CoV-2, detectado en cinco comunidades autónomas, presenta una mayor eficiencia de entrada celular en condiciones de laboratorio y se encuentra entre las variantes emergentes que la OMS tendrá en cuenta en la…",
-      "enlace": "https://gacetamedica.com/investigacion/nueva-variante-covid-19-pj-2-1-espana/",
-      "timestamp": 1796377783,
-      "fecha": "04/12 10:49"
     },
     {
       "medio": "Agencia SINC",
@@ -484,36 +574,6 @@
       "fecha": "04/12 10:11"
     },
     {
-      "medio": "El Global",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "La industria farmacéutica reivindica su capacidad de respuesta ante futuras emergencias sanitarias",
-      "resumen": "La IFPMA subraya que las compañías están aportando voluntariamente sus activos científicos, conocimientos y capacidades de fabricación en un contexto con escasas perspectivas de retorno comercial",
-      "enlace": "https://elglobalfarma.com/industria/industria-farmaceutica-capacidad-respuesta-futuras-emergencias-sanitarias/",
-      "timestamp": 1796370799,
-      "fecha": "04/12 08:53"
-    },
-    {
-      "medio": "Gaceta Médica",
-      "ambito": "prensa",
-      "area": "Oncología y Hemato",
-      "titulo": "El riesgo de recaída de los tumores neuroendocrinos de páncreas persiste más allá de los cinco años, pero no afecta por igual",
-      "resumen": "Un estudio demuestra que algunas personas pueden presentar recurrencias más de una década después de la cirugía, mientras que en los pacientes con tumores de bajo riesgo la probabilidad de recaída después de cinco años es inferior al 1,5%.",
-      "enlace": "https://gacetamedica.com/investigacion/recaida-tumores-neuroendocrinos-pancreas-persiste-mas-alla-cinco-anos-no-igual/",
-      "timestamp": 1796370127,
-      "fecha": "04/12 08:42"
-    },
-    {
-      "medio": "Gaceta Médica",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Los médicos culpan a la gestión del Ministerio del colapso en las listas de espera que tachan de «maquilladas»",
-      "resumen": "Los representantes de CESM y UMYF replican que la acumulación de demoras es el síntoma de la insuficiencia de recursos, el sobreesfuerzo profesional y la falta de planificación, alejando la responsabilidad de los paros médicos por la…",
-      "enlace": "https://gacetamedica.com/profesion/medicos-culpan-gestion-ministerio-listas-espera-maquilladas/",
-      "timestamp": 1796369995,
-      "fecha": "04/12 08:39"
-    },
-    {
       "medio": "Agencia SINC",
       "ambito": "prensa",
       "area": "Neurología",
@@ -524,16 +584,6 @@
       "fecha": "03/12 20:00"
     },
     {
-      "medio": "El Global",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Gate2Health aterriza en Euskadi: GSK y Basque Health Cluster unen fuerzas para impulsar la innovación sanitaria",
-      "resumen": "GSK, Business Partner de Basque Health Cluster, impulsa junto al clúster esta iniciativa en Euskadi, que celebra su cuarta edición bajo el lema From Open Innovation to Real Healthcare Impac",
-      "enlace": "https://elglobalfarma.com/industria/gate2health-euskadi-gsk-basque-health-cluster-innovacion-sanitaria/",
-      "timestamp": 1796318915,
-      "fecha": "03/12 18:28"
-    },
-    {
       "medio": "FDA (EE.UU.)",
       "ambito": "internacional",
       "area": "Oncología y Hemato",
@@ -542,66 +592,6 @@
       "enlace": "http://www.fda.gov/news-events/press-announcements/fda-approval-delivers-new-treatment-option-adults-rare-brain-cancer",
       "timestamp": 1796314263,
       "fecha": "03/12 17:11"
-    },
-    {
-      "medio": "El Global",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Faus Moliner ficha a Beatriz Cocina como socia para reforzar su presencia en Madrid",
-      "resumen": "Beatriz, reconocida por Chambers en Band 1 en Life Sciences, liderará el crecimiento de Faus Moliner en Madrid",
-      "enlace": "https://elglobalfarma.com/mas/faus-moliner-ficha-beatriz-cocina-socia-reforzar-presencia-madrid/",
-      "timestamp": 1796310900,
-      "fecha": "03/12 16:15"
-    },
-    {
-      "medio": "El Global",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "La nueva legislación farmacéutica europea entrará en vigor el próximo 23 de diciembre",
-      "resumen": "El calendario establece que la aplicación general de la reforma tendrá lugar en diciembre de 2028",
-      "enlace": "https://elglobalfarma.com/politica/nueva-legislacion-farmaceutica-ue-vigor-23-diciembre/",
-      "timestamp": 1796301605,
-      "fecha": "03/12 13:40"
-    },
-    {
-      "medio": "El Global",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Cooke: «La EMA está trabajando para transformar las ambiciones de la nueva legislación farmacéutica europea en beneficios tangibles»",
-      "resumen": "La directora ejecutiva de la EMA defiende que la reforma supone el inicio de \"un nuevo capítulo apasionante para la regulación de medicamentos en Europa\"",
-      "enlace": "https://elglobalfarma.com/industria/cooke-ema-ambiciones-legislacion-farmaceutica-europea/",
-      "timestamp": 1796296380,
-      "fecha": "03/12 12:13"
-    },
-    {
-      "medio": "Agencia SINC",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Revelan cómo los genes determinan el patrón colorido del pavo real",
-      "resumen": "Un estudio internacional ha descubierto cómo pequeñas variaciones en el ADN de genes relacionados con la melanogénesis, el proceso mediante el cual se produce la melanina, pueden modificar la estructura microscópica de las plumas y dar…",
-      "enlace": "https://www.agenciasinc.es/Noticias/revelan-como-los-genes-determinan-el-patron-colorido-del-pavo-real",
-      "timestamp": 1796294898,
-      "fecha": "03/12 11:48"
-    },
-    {
-      "medio": "Agencia SINC",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Una IA para vigilar a otra IA: así se detecta el racismo y el sexismo en los chatbots",
-      "resumen": "Investigadores de la empresa NeuralTrust y de la Universidad Pompeu Fabra están desarrollando una plataforma que mide diez tipos de sesgo en las respuestas de los grandes modelos de lenguaje y los corrige antes de que lleguen al usuario.",
-      "enlace": "https://www.agenciasinc.es/Noticias/una-ia-para-vigilar-a-otra-ia-asi-se-detecta-el-racismo-y-el-sexismo-en-los-chatbots",
-      "timestamp": 1796294404,
-      "fecha": "03/12 11:40"
-    },
-    {
-      "medio": "Agencia SINC",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "La ONU alerta del rápido aumento de los residuos de baterías en el mundo",
-      "resumen": "En 2024 se generaron 15,6 millones de toneladas de estos desechos, cuyo destino se desconoce en un 43 % de los casos. Un nuevo informe advierte de los riesgos ambientales y sanitarios asociados a su gestión inadecuada y destaca el…",
-      "enlace": "https://www.agenciasinc.es/Noticias/la-onu-alerta-del-rapido-aumento-de-los-residuos-de-baterias-en-el-mundo",
-      "timestamp": 1796284573,
-      "fecha": "03/12 08:56"
     },
     {
       "medio": "EMA",
