@@ -1,8 +1,78 @@
 {
-  "actualizado": "09/12/2026 19:32",
+  "actualizado": "10/12/2026 08:31",
   "fuentes_ok": 10,
-  "total": 74,
+  "total": 75,
   "noticias": [
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Cardiología",
+      "titulo": "Menarini mira a 2028 con un nuevo fármaco cardiovascular y más investigación desde Badalona",
+      "resumen": "Empresas cristinareal Jue, 10/12/2026 - 08:00 Obicetrapib La filial española de la multinacional italiana Menarini ha conmemorado a lo largo de 2026 el 65 aniversario de su creación. La compañía, que se sitúa entre las filiales…",
+      "enlace": "https://www.diariomedico.com/medicina/empresas/menarini-mira-2028-nuevo-farmaco-cardiovascular-mas-investigacion-badalona.html",
+      "timestamp": 1796886000,
+      "fecha": "10/12 08:00"
+    },
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Cardiología",
+      "titulo": "Menarini prepara su salto en cardiovascular con un fármaco que llegará en 2028",
+      "resumen": "Empresas cristinareal Jue, 10/12/2026 - 08:00 La filial española de la multinacional italiana Menarini ha conmemorado a lo largo de 2026 el 65 aniversario de su creación. La compañía, que se sitúa entre las filiales estratégicas del…",
+      "enlace": "https://www.diariomedico.com/medicina/empresas/menarini-prepara-salto-cardiovascular-farmaco-llegara-2028.html",
+      "timestamp": 1796886000,
+      "fecha": "10/12 08:00"
+    },
+    {
+      "medio": "Diariofarma",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Un total de 1.512 farmacéuticos optarán a las 377 plazas en la FSE 2026-2027",
+      "resumen": "El Ministerio de Sanidad publica las listas definitivas de la Formación Sanitaria Especializada 2026-2027 con un total de 42.573 personas admitidas que optarán a las 12.850 plazas ofertadas, en todas las titulaciones.",
+      "enlace": "https://diariofarma.com/2026/12/09/1-512-farmaceuticos-optaran-a-las-377-plazas-en-la-fse-2026-2027",
+      "timestamp": 1796846628,
+      "fecha": "09/12 21:03"
+    },
+    {
+      "medio": "Gaceta Médica",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "MIR 2027: 23.490 admitidos en la lista definitiva, así se reparten",
+      "resumen": "Un total de 23.490 médicos competirán por las 9.676 plazas de Medicina, una cifra que incrementa un 3,9 % la oferta respecto al año anterior y acumula un crecimiento del 53 % en la capacidad docente desde 2018",
+      "enlace": "https://gacetamedica.com/profesion/mir-2027-lista-defintiva-admitidos/",
+      "timestamp": 1796844439,
+      "fecha": "09/12 20:27"
+    },
+    {
+      "medio": "El Global",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "FIR 2027: consulta aquí la listas definitivas de admitidos y excluidos al examen",
+      "resumen": "Sanidad confirma 1.512 aspirantes admitidos al FIR 2027 para cubrir las 377 plazas ofertadas en una convocatoria que se celebrará el próximo 23 de enero",
+      "enlace": "https://elglobalfarma.com/farmacia/fir-2027-listas-definitivas-admitidos-examen/",
+      "timestamp": 1796843992,
+      "fecha": "09/12 20:19"
+    },
+    {
+      "medio": "Gaceta Médica",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "MIR 2027: consulta aquí la lista definitiva de admitidos",
+      "resumen": "Sanidad publica la relación oficial de 23.490 médicos admitidos y confirma las 26 sedes examinadoras para el examen selectivo del 23 de enero, que ofertará 9.676 plazas de Medicina",
+      "enlace": "https://gacetamedica.com/profesion/mir-2027-consulta-lista-definitiva-admitidos/",
+      "timestamp": 1796843146,
+      "fecha": "09/12 20:05"
+    },
+    {
+      "medio": "Agencia SINC",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Ni los expertos distinguen el fútbol femenino del masculino cuando se oculta el género de los jugadores",
+      "resumen": "Un estudio con 223 participantes demuestra que, al observar partidos transformados en puntos en movimiento sobre el campo, la tasa de acierto apenas supera el azar (55,1 %), lo que cuestiona los prejuicios sobre la supuesta inferioridad…",
+      "enlace": "https://www.agenciasinc.es/Noticias/ni-los-expertos-distinguen-el-futbol-femenino-del-masculino-cuando-se-oculta-el-genero-de-los-jugadores",
+      "timestamp": 1796842806,
+      "fecha": "09/12 20:00"
+    },
     {
       "medio": "Gaceta Médica",
       "ambito": "prensa",
@@ -48,7 +118,7 @@
       "ambito": "prensa",
       "area": "Otros / Gestión",
       "titulo": "RedETS armoniza las revisiones y el impacto presupuestario en tecnologías sanitarias",
-      "resumen": "El nuevo documento metodológico de Redets sobre el dominio económico actualiza el coste de oportunidad del SNS a un intervalo de 27.000 a 34.000 euros por AVAC y establece directrices inéditas para revisiones sistemáticas y análisis de…",
+      "resumen": "La nueva guía de evaluación económica de la RedETS sitúa la referencia de coste-efectividad entre 27.000 y 34.000 euros por AVAC, prioriza la perspectiva del financiador frente a la social y armoniza su metodología con la establecida por…",
       "enlace": "https://diariofarma.com/2026/12/09/redets-armoniza-las-revisiones-y-el-impacto-presupuestario-en-tecnologias-sanitarias",
       "timestamp": 1796835618,
       "fecha": "09/12 18:00"
@@ -334,16 +404,6 @@
       "fecha": "09/12 13:48"
     },
     {
-      "medio": "Gaceta Médica",
-      "ambito": "prensa",
-      "area": "Infecciosas y Vacunas",
-      "titulo": "De Ómicron a PJ.2.1: los linajes que han despertado los picos de casos en los últimos años frente a la COVID-19",
-      "resumen": "Cómo la sucesión de linajes e infecciones ha transformado la respuesta inmunitaria comunitaria mientras la variante PJ.2.1 destaca por sus más de 25 mutaciones y alta afinidad celular, sin evidenciar un mayor escape vacunal",
-      "enlace": "https://gacetamedica.com/investigacion/covid-19-variante-pj-21-omicron-linajes-picos-casos/",
-      "timestamp": 1796818992,
-      "fecha": "09/12 13:23"
-    },
-    {
       "medio": "Diario Médico",
       "ambito": "prensa",
       "area": "Otros / Gestión",
@@ -392,26 +452,6 @@
       "enlace": "https://elglobalfarma.com/politica/abierto-plazo-participacion-acciones-conjuntas-eu4health-plan-trabajo-2026/",
       "timestamp": 1796816871,
       "fecha": "09/12 12:47"
-    },
-    {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "\"Los MASC nos están retrasando los asuntos de seis a nueve meses, para nada\"",
-      "resumen": "Política y Normativa soledadvalle Mié, 09/12/2026 - 12:34 Acuerdo Es su experiencia profesional, como abogados especializados en reclamaciones por malas praxis médicas. Ica Aznar Congost y Juan Carlos Montealegre Bello tramitan cerca de…",
-      "enlace": "https://www.diariomedico.com/medicina/politica/masc-estan-retrasando-asuntos-seis-nueve-meses.html",
-      "timestamp": 1796816040,
-      "fecha": "09/12 12:34"
-    },
-    {
-      "medio": "Gaceta Médica",
-      "ambito": "prensa",
-      "area": "Oncología y Hemato",
-      "titulo": "Investigan el papel del envejecimiento prematuro en el cáncer colorrectal antes de los 50 años",
-      "resumen": "La Comunidad de Madrid, a través de una investigación en la que participa IMDEA Nutrición, abre nuevas vías para identificar grupos de riesgo, estudiar biomarcadores y desarrollar estrategias específicas de cribado",
-      "enlace": "https://gacetamedica.com/politica/cancer-colorrectal-jovenes-envejecimiento-prematuro/",
-      "timestamp": 1796814952,
-      "fecha": "09/12 12:15"
     },
     {
       "medio": "El Global",
@@ -474,16 +514,6 @@
       "fecha": "09/12 11:33"
     },
     {
-      "medio": "El Global",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Farmaindustria y el Pacto Mundial de la ONU España se unen para impulsar y fortalecer la sostenibilidad en el sector farmacéutico",
-      "resumen": "El convenio promoverá entre las compañías el conocimiento y la aplicación de criterios ESG, facilitará la adaptación a los nuevos marcos regulatorios y fomentará la participación en iniciativas de referencia",
-      "enlace": "https://elglobalfarma.com/industria/farmaindustria-pacto-mundial-onu-espana-unen-sostenibilidad-sector-farmaceutico/",
-      "timestamp": 1796812323,
-      "fecha": "09/12 11:32"
-    },
-    {
       "medio": "Diariofarma",
       "ambito": "prensa",
       "area": "Otros / Gestión",
@@ -502,16 +532,6 @@
       "enlace": "https://diariofarma.com/2026/12/09/farmaindustria-y-el-pacto-mundial-de-la-onu-firman-un-acuerdo-sobre-sostenibilidad-esg",
       "timestamp": 1796811300,
       "fecha": "09/12 11:15"
-    },
-    {
-      "medio": "Diariofarma",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Aeseg insta al Gobierno a evaluar el impacto de la directiva de aguas en los genéricos",
-      "resumen": "La asociación solicita a Sanidad y Transición Ecológica analizar la contribución real de los fármacos a las aguas residuales antes de aplicar el sistema de financiación de la normativa europea, que amenaza la viabilidad de medicamentos de…",
-      "enlace": "https://diariofarma.com/2026/12/09/aeseg-insta-al-nuevo-gobierno-a-evaluar-el-impacto-de-la-directiva-de-aguas-en-los-genericos",
-      "timestamp": 1796810867,
-      "fecha": "09/12 11:07"
     },
     {
       "medio": "EMA",
@@ -582,16 +602,6 @@
       "enlace": "https://www.agenciasinc.es/Noticias/los-ensayos-clinicos-excluyen-a-gran-parte-de-la-poblacion-afectada-por-las-enfermedades-que-estudian",
       "timestamp": 1796380804,
       "fecha": "04/12 11:40"
-    },
-    {
-      "medio": "Agencia SINC",
-      "ambito": "prensa",
-      "area": "Neurología",
-      "titulo": "El envejecimiento altera los circuitos neuronales que permiten recuperar los recuerdos",
-      "resumen": "Un estudio en ratones revela que, con la edad, las células cerebrales implicadas en la memoria se reactivan con menor frecuencia y presentan una respuesta molecular menos coordinada. Los resultados aportan nuevas claves para comprender el…",
-      "enlace": "https://www.agenciasinc.es/Noticias/el-envejecimiento-altera-los-circuitos-neuronales-que-permiten-recuperar-los-recuerdos",
-      "timestamp": 1796377643,
-      "fecha": "04/12 10:47"
     },
     {
       "medio": "FDA (EE.UU.)",
