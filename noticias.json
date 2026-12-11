@@ -1,8 +1,48 @@
 {
-  "actualizado": "10/12/2026 19:31",
+  "actualizado": "11/12/2026 08:32",
   "fuentes_ok": 10,
   "total": 74,
   "noticias": [
+    {
+      "medio": "Agencia SINC",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "La edad de la primera menstruación se adelanta dos años",
+      "resumen": "Con datos de más de 417 000 mujeres y niñas nacidas entre 1931 y 2008 en la Comunitat Valenciana, un estudio español confirma que la edad media de la primera regla ha pasado de los 13,1 a los 11,1 años. En las generaciones más jóvenes, un…",
+      "enlace": "https://www.agenciasinc.es/Noticias/la-edad-de-la-primera-menstruacion-se-adelanta-dos-anos",
+      "timestamp": 1796972407,
+      "fecha": "11/12 08:00"
+    },
+    {
+      "medio": "Diariofarma",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Portugal sube por cuarta vez en cinco años el precio de los medicamentos más baratos",
+      "resumen": "El Gobierno portugués autoriza un incremento del 2,3% para los medicamentos de hasta cinco euros en 2027. Las actualizaciones acumulan una subida potencial del 14% desde 2023, mientras que en España Aeseg reclama medidas similares.",
+      "enlace": "https://diariofarma.com/2026/12/10/portugal-sube-por-cuarta-vez-en-cinco-anos-el-precio-de-los-medicamentos-mas-baratos",
+      "timestamp": 1796937996,
+      "fecha": "10/12 22:26"
+    },
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "El menú favorito de los mosquitos: beber cerveza, dormir acompañado y no usar crema solar",
+      "resumen": "Investigación cristinareal Jue, 10/12/2026 - 20:04 Estudio en 'PLOS Neglected Tropical Diseases' Durante décadas, la sabiduría popular ha atribuido una mayor vulnerabilidad frente a picaduras de mosquitos a la supuesta sangre dulce o al…",
+      "enlace": "https://www.diariomedico.com/medicina/investigacion/menu-favorito-mosquitos-beber-cerveza-dormir-acompanado-crema-solar.html",
+      "timestamp": 1796929444,
+      "fecha": "10/12 20:04"
+    },
+    {
+      "medio": "Diariofarma",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Reino Unido se adelanta a la EMA al definir el uso de controles externos en ensayos",
+      "resumen": "La agencia británica de medicamentos (MHRA) publica su guía definitiva para utilizar datos de vida real como grupo de control en ensayos clínicos que sustenten decisiones regulatorias, un ámbito en el que también trabajan la EMA y la FDA.",
+      "enlace": "https://diariofarma.com/2026/12/10/reino-unido-se-adelanta-a-la-ema-al-definir-el-uso-de-controles-externos-en-ensayos",
+      "timestamp": 1796929260,
+      "fecha": "10/12 20:01"
+    },
     {
       "medio": "Gaceta Médica",
       "ambito": "prensa",
@@ -324,16 +364,6 @@
       "fecha": "10/12 14:35"
     },
     {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Oncología y Hemato",
-      "titulo": "Un fase III abre la puerta a evitar la cirugía en cáncer de mama HER2 positivo precoz",
-      "resumen": "Oncología naiarabrocal Jue, 10/12/2026 - 14:34 Simposio de San Antonio En el cáncer de mama HER2 positivo en estadio precoz, la cirugía forma parte del tratamiento estándar incluso cuando no se detectan signos de enfermedad residual tras…",
-      "enlace": "https://www.diariomedico.com/medicina/oncologia/fase-iii-abre-puerta-evitar-cirugia-cancer-mama-her2-positivo-precoz.html",
-      "timestamp": 1796909687,
-      "fecha": "10/12 14:34"
-    },
-    {
       "medio": "Diariofarma",
       "ambito": "prensa",
       "area": "Enf. Raras",
@@ -437,31 +467,11 @@
       "medio": "Diariofarma",
       "ambito": "prensa",
       "area": "Infecciosas y Vacunas",
-      "titulo": "Castilla-La Mancha propociona los equipos PROA y abre a la ciudadanía el futuro PRAN-CLM",
+      "titulo": "Castilla-La Mancha impulsa los equipos PROA y abre a la ciudadanía el futuro PRAN-CLM",
       "resumen": "El Gobierno regional inaugura en Toledo el quinto curso sobre optimización de antibióticos, que suma ya 150 sanitarios formados, y anuncia una consulta ciudadana para orientar la tercera edición del PRAN-CLM dentro del Plan de Salud",
       "enlace": "https://diariofarma.com/2026/12/10/castilla-la-mancha-impulsa-los-equipos-proa-y-abre-a-la-ciudadania-el-futuro-pran-clm",
       "timestamp": 1796897832,
       "fecha": "10/12 11:17"
-    },
-    {
-      "medio": "Diariofarma",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Linagliptina, macitentan y tafamidis lideran los próximos genéricos financiados en España",
-      "resumen": "El informe 'Horizon Scanning' de Aeseg de diciembre de 2026 recoge 15 principios activos sin genéricos comercializados en España. De ellos, linagliptina, macitentan y tafamidis ya disponen de financiación pública y aguardan únicamente el…",
-      "enlace": "https://diariofarma.com/2026/12/10/linagliptina-macitentan-y-tafamidis-lideran-los-proximos-genericos-financiados-en-espana",
-      "timestamp": 1796897164,
-      "fecha": "10/12 11:06"
-    },
-    {
-      "medio": "Diariofarma",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Chessmen define un marco común para prevenir desabastecimientos en la UE",
-      "resumen": "Presenta un protocolo común para monitorizar y gestionar desabastecimientos en Europa. La iniciativa incluye un modelo mínimo de datos interoperables y finalizará formalmente en enero de 2027.",
-      "enlace": "https://diariofarma.com/2026/12/10/el-proyecto-europeo-chessmen-define-un-marco-comun-para-prevenir-desabastecimientos",
-      "timestamp": 1796896578,
-      "fecha": "10/12 10:56"
     },
     {
       "medio": "El Global",
@@ -551,16 +561,6 @@
       "resumen": "Cuando pensamos en arrugas, imaginamos una piel envejecida. Sin embargo, muchos de nuestros tejidos se pliegan incluso antes de nuestro nacimiento, y dicho plegado resulta fundamental para el funcionamiento de nuestros órganos.",
       "enlace": "https://www.agenciasinc.es/Noticias/cientificos-espanoles-descubren-como-se-arrugan-los-tejidos-vivos-y-aprenden-a-controlar-el-proceso",
       "timestamp": 1796832006,
-      "fecha": "09/12 17:00"
-    },
-    {
-      "medio": "Agencia SINC",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Las raíces genéticas de las razas de perros actuales se remontan a la Edad Media",
-      "resumen": "La comparación de genomas antiguos y modernos revela que la población canina europea se mantuvo prácticamente homogénea durante milenios. El estudio, publicado en Nature, sitúa la aparición de los primeros linajes diferenciados siglos…",
-      "enlace": "https://www.agenciasinc.es/Noticias/las-raices-geneticas-de-las-razas-de-perros-actuales-se-remontan-a-la-edad-media",
-      "timestamp": 1796832005,
       "fecha": "09/12 17:00"
     },
     {
