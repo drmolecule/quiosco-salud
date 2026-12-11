@@ -1,8 +1,208 @@
 {
-  "actualizado": "11/12/2026 14:00",
+  "actualizado": "11/12/2026 19:31",
   "fuentes_ok": 10,
-  "total": 76,
+  "total": 75,
   "noticias": [
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Un ciberataque obliga a la ONT a activar un sistema alternativo para gestionar los trasplantes",
+      "resumen": "Trasplantes mariasanchezmonge Vie, 11/12/2026 - 16:48 Sistema 'hackeado' Los sistemas de la Organización Nacional de Trasplantes (ONT) han sufrido este viernes un ciberataque, cuyo alcance están investigando pero que no ha paralizado el…",
+      "enlace": "https://www.diariomedico.com/medicina/trasplantes/ciberataque-obliga-ont-activar-sistema-alternativo-gestionar-trasplantes.html",
+      "timestamp": 1797004116,
+      "fecha": "11/12 16:48"
+    },
+    {
+      "medio": "ConSalud",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "ministerio sanidad | La ONT sufre un ciberataque que ralentiza sus sistemas, pero no afecta a los procedimientos de trasplante",
+      "resumen": "ministerio sanidad: La ONT sufre un ciberataque que ralentiza sus sistemas, pero no afecta a los procedimientos de trasplante",
+      "enlace": "https://www.consalud.es/politica/ministerio-sanidad/la-ont-sufre-un-ciberataque-que-ralentiza-sus-sistemas-pero-no-afecta-a-los-procedimientos-de-trasplante.html",
+      "timestamp": 1797002268,
+      "fecha": "11/12 16:17"
+    },
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Sanidad rediseña la homologación de especialistas extracomunitarios: prueba obligatoria y contrato de residente",
+      "resumen": "Política y Normativa cristinaff@uni… Vie, 11/12/2026 - 16:15 Proyecto de real decreto En plena polémica por los extracomunitarios que estarían contratados por las CCAA sin la especialidad homologada y también por el elevado número de…",
+      "enlace": "https://www.diariomedico.com/medicina/politica/sanidad-redisena-homologacion-especialistas-extracomunitarios-prueba-obligatoria-contrato-residente.html",
+      "timestamp": 1797002139,
+      "fecha": "11/12 16:15"
+    },
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Siete de cada diez médicos de AP tienen dificultades para gestionar su salud emocional",
+      "resumen": "Medicina Familiar y Comunitaria Rosalía Sierra Vie, 11/12/2026 - 15:34 Encuesta de SEMG Los médicos de familia escuchan cada vez con más frecuencia a pacientes que llegan a consulta con una sensación de malestar difícil de definir: \"No me…",
+      "enlace": "https://www.diariomedico.com/medicina/medicina-familiar/siete-diez-medicos-ap-dificultades-gestionar-salud-emocional.html",
+      "timestamp": 1796999699,
+      "fecha": "11/12 15:34"
+    },
+    {
+      "medio": "EMA",
+      "ambito": "regulacion",
+      "area": "Otros / Gestión",
+      "titulo": "EMA Management Board: highlights of December 2026 meeting",
+      "resumen": "The Management Board welcomed the publication of the new pharmaceutical legislation texts in the Official Journal of the European Union on 3 December, marking the most…",
+      "enlace": "https://www.ema.europa.eu/en/news/ema-management-board-highlights-december-2026-meeting",
+      "timestamp": 1796998800,
+      "fecha": "11/12 15:20"
+    },
+    {
+      "medio": "ConSalud",
+      "ambito": "prensa",
+      "area": "Infecciosas y Vacunas",
+      "titulo": "c. valenciana | La Comunidad Valenciana compra 42.000 dosis de vacunas frente al meningococo B para inmunizar a niños de 12 años",
+      "resumen": "c. valenciana: La Comunidad Valenciana compra 42.000 dosis de vacunas frente al meningococo B para inmunizar a niños de 12 años",
+      "enlace": "https://www.consalud.es/autonomias/c-valenciana/la-comunidad-valenciana-compra-42000-dosis-de-vacunas-frente-al-meningococo-b-para-inmunizar-a-ninos-de-12-anos.html",
+      "timestamp": 1796997750,
+      "fecha": "11/12 15:02"
+    },
+    {
+      "medio": "ConSalud",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "c. valenciana | La Generalitat Valenciana destina más de 19 millones a ampliar la flota de vehículos sanitarios",
+      "resumen": "c. valenciana: La Generalitat Valenciana destina más de 19 millones a ampliar la flota de vehículos sanitarios",
+      "enlace": "https://www.consalud.es/autonomias/c-valenciana/la-generalitat-valenciana-destina-mas-de-19-millones-a-ampliar-la-flota-de-vehiculos-sanitarios.html",
+      "timestamp": 1796997709,
+      "fecha": "11/12 15:01"
+    },
+    {
+      "medio": "ConSalud",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Comunidad Madrid | Madrid destaca las mejoras retributivas para los profesionales sanitarios que llegan a comienzo de año",
+      "resumen": "Comunidad Madrid: Madrid destaca las mejoras retributivas para los profesionales sanitarios que llegan a comienzo de año",
+      "enlace": "https://www.consalud.es/autonomias/c-madrid/madrid-destaca-las-mejoras-retributivas-para-los-profesionales-sanitarios-que-llegaran-a-comienzo-de-ano.html",
+      "timestamp": 1796997465,
+      "fecha": "11/12 14:57"
+    },
+    {
+      "medio": "Diariofarma",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "La gestión basada en valor plantea evaluar el ahorro evitado y el acceso con biosimilares",
+      "resumen": "Directivos sanitarios y representantes de Biosim analizan en Madrid el papel de los biosimilares como herramienta de eficiencia, destacando que su impacto reside en el gasto farmacéutico evitado y en la ampliación del acceso temprano de…",
+      "enlace": "https://diariofarma.com/2026/12/11/la-gestion-basada-en-valor-plantea-evaluar-el-ahorro-evitado-y-el-acceso-con-biosimilares",
+      "timestamp": 1796997393,
+      "fecha": "11/12 14:56"
+    },
+    {
+      "medio": "ConSalud",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "profesionales | Europa designa tres nuevos laboratorios de referencia para reforzar la respuesta a amenazas sanitarias",
+      "resumen": "profesionales: Europa designa tres nuevos laboratorios de referencia para reforzar la respuesta a amenazas sanitarias",
+      "enlace": "https://www.consalud.es/profesionales/europa-designa-tres-nuevos-laboratorios-de-referencia-para-reforzar-la-respuesta-a-amenazas-sanitarias.html",
+      "timestamp": 1796997389,
+      "fecha": "11/12 14:56"
+    },
+    {
+      "medio": "ConSalud",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "enfermería | El Consejo General de Enfermería publica la primera guía práctica para mejorar el abordaje de la disfagia",
+      "resumen": "enfermería: El Consejo General de Enfermería publica la primera guía práctica para mejorar el abordaje de la disfagia",
+      "enlace": "https://www.consalud.es/profesionales/enfermeria/el-consejo-general-de-enfermeria-publica-la-primera-guia-practica-para-mejorar-el-abordaje-de-la-disfagia.html",
+      "timestamp": 1796997181,
+      "fecha": "11/12 14:53"
+    },
+    {
+      "medio": "Diariofarma",
+      "ambito": "prensa",
+      "area": "Oncología y Hemato",
+      "titulo": "Luz verde de la EMA a diez fármacos nuevos y al primer tratamiento europeo para FOP",
+      "resumen": "El comité científico de la Agencia Europea de Medicamentos avala nuevos tratamientos en áreas como enfermedades raras, oncología, cardiología y vacunación antigripal, además de extender el uso de nueve fármacos ya comercializados en Europa",
+      "enlace": "https://diariofarma.com/2026/12/11/luz-verde-de-la-ema-a-diez-farmacos-nuevos-y-al-primer-tratamiento-europeo-para-fop",
+      "timestamp": 1796996460,
+      "fecha": "11/12 14:41"
+    },
+    {
+      "medio": "Gaceta Médica",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "La SEMG fija el 2027 como el año de la «transformación real» de la Medicina de Familia frente a la sobrecarga y la inacción política",
+      "resumen": "La Sociedad Española de Médicos Generales y de Familia ha reclamado reformas estructurales urgentes, la autogestión de agendas, el desarrollo de herramientas digitales pioneras y un abordaje riguroso de la salud emocional de los…",
+      "enlace": "https://gacetamedica.com/profesion/semg-2027-ano-transformacion-real-medicina-familia-sobrecarga-inaccion-politica/",
+      "timestamp": 1796995781,
+      "fecha": "11/12 14:29"
+    },
+    {
+      "medio": "ConSalud",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "murcia | El Servicio Murciano de Salud aprueba una oferta de empleo público con 948 plazas",
+      "resumen": "murcia: El Servicio Murciano de Salud aprueba una oferta de empleo público con 948 plazas",
+      "enlace": "https://www.consalud.es/autonomias/murcia/el-servicio-murciano-de-salud-aprueba-una-oferta-de-empleo-publico-con-948-plazas.html",
+      "timestamp": 1796995678,
+      "fecha": "11/12 14:27"
+    },
+    {
+      "medio": "ConSalud",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "pacientes | La OMS apunta que los países de ingresos altos gastan 300 veces más por persona en salud que los países de ingresos bajos",
+      "resumen": "pacientes: La OMS apunta que los países de ingresos altos gastan 300 veces más por persona en salud que los países de ingresos bajos",
+      "enlace": "https://www.consalud.es/pacientes/la-oms-punta-que-los-paises-de-ingresos-altos-gastan-300-veces-mas-por-persona-en-salud-que-los-paises-de-ingresos-bajos.html",
+      "timestamp": 1796995640,
+      "fecha": "11/12 14:27"
+    },
+    {
+      "medio": "ConSalud",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "canarias | Monzón confía en cerrar un acuerdo para poner fin a la huelga médica antes de Navidad",
+      "resumen": "canarias: Monzón confía en cerrar un acuerdo para poner fin a la huelga médica antes de Navidad",
+      "enlace": "https://www.consalud.es/autonomias/canarias/monzon-confia-en-cerrar-un-acuerdo-para-poner-fin-a-la-huelga-medica-antes-de-navidad.html",
+      "timestamp": 1796995484,
+      "fecha": "11/12 14:24"
+    },
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Oncología y Hemato",
+      "titulo": "Vacuna contra mutaciones en BRCA: hacer de la resistencia una oportunidad terapéutica",
+      "resumen": "Oncología raquelserrano Vie, 11/12/2026 - 14:15 Simposio SABCS 2026 Una vacuna dirigida a las mutaciones de reversión BRCA1-2 -mutaciones somáticas secundarias que restauran la función del gen BRCA1 o BRCA2 mutado y hacen que los…",
+      "enlace": "https://www.diariomedico.com/medicina/oncologia/vacuna-mutaciones-brca-resistencia-oportunidad-terapeutica.html",
+      "timestamp": 1796994900,
+      "fecha": "11/12 14:15"
+    },
+    {
+      "medio": "ConSalud",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Comunidad Madrid | Matute defiende un modelo sanitario \"multiprofesional\" donde cada categoría aporte sus competencias",
+      "resumen": "Comunidad Madrid: Matute defiende un modelo sanitario \"multiprofesional\" donde cada categoría aporte sus competencias",
+      "enlace": "https://www.consalud.es/autonomias/c-madrid/matute-defiende-un-modelo-sanitario-multiprofesional-en-el-que-cada-categoria-aporte-sus-competencias.html",
+      "timestamp": 1796994714,
+      "fecha": "11/12 14:11"
+    },
+    {
+      "medio": "Gaceta Médica",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Del aluvión de homologaciones al nuevo examen de Sanidad: las claves del Real Decreto para especialistas extracomunitarios",
+      "resumen": "Tras la polémica de las homologaciones, Sanidad saca a audiencia pública el proyecto regulador que sustituye a la norma de 2010 e impone tres fases eliminatorias, un examen teórico-práctico obligatorio y contratos asimilados a residentes…",
+      "enlace": "https://gacetamedica.com/profesion/especialistas-extracomunitarios-real-decreto-homologaciones-nuevo-examen-sanidad-claves/",
+      "timestamp": 1796994417,
+      "fecha": "11/12 14:06"
+    },
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Bellvitge lleva la cirugía robótica al límite de la supermicrocirugía nerviosa",
+      "resumen": "Cirugía Ortopédica y Traumatología carmenfernandez Vie, 11/12/2026 - 13:50 Innovación quirúrgica El Servicio de Cirugía Ortopédica y Traumatología del Hospital Universitario de Bellvitge , en Hospitalet de Llobregat, Barcelona, realizó el…",
+      "enlace": "https://www.diariomedico.com/medicina/traumatologia/bellvitge-lleva-cirugia-robotica-limite-supermicrocirugia-nerviosa.html",
+      "timestamp": 1796993454,
+      "fecha": "11/12 13:50"
+    },
     {
       "medio": "El Global",
       "ambito": "prensa",
@@ -12,16 +212,6 @@
       "enlace": "https://elglobalfarma.com/industria/chmp-recomendacion-aprobacion-medicamentos-diciembre/",
       "timestamp": 1796992298,
       "fecha": "11/12 13:31"
-    },
-    {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "La Paz logra un trasplante bipulmonar con el receptor más joven del mundo",
-      "resumen": "Trasplantes saradomingo Vie, 11/12/2026 - 13:30 Hito El Hospital Universitario La Paz ha vuelto a hacer historia al realizar con éxito un trasplante bipulmonar con el donante en asistolia y receptor más jóvenes del mundo, este último una…",
-      "enlace": "https://www.diariomedico.com/medicina/trasplantes/paz-logra-trasplante-bipulmonar-receptor-mas-joven-mundo.html",
-      "timestamp": 1796992257,
-      "fecha": "11/12 13:30"
     },
     {
       "medio": "El Global",
@@ -44,26 +234,6 @@
       "fecha": "11/12 13:14"
     },
     {
-      "medio": "ConSalud",
-      "ambito": "prensa",
-      "area": "Respiratorio",
-      "titulo": "Infecciosas | Médicos reivindican la vigilancia epidemiológica ante el caso de infección respiratoria grave investigado en Siberia",
-      "resumen": "Infecciosas: Médicos reivindican la vigilancia epidemiológica ante el caso de infección respiratoria grave investigado en Siberia",
-      "enlace": "https://www.consalud.es/pacientes/infecciosas/medicos-reivindican-la-vigilancia-epidemiologica-ante-el-caso-de-infeccion-respiratoria-grave-investigado-en-siberia.html",
-      "timestamp": 1796990220,
-      "fecha": "11/12 12:57"
-    },
-    {
-      "medio": "ConSalud",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "ministerio sanidad | Sanidad establece un marco común para desarrollar la Enfermería de Práctica Avanzada en el SNS",
-      "resumen": "ministerio sanidad: Sanidad establece un marco común para desarrollar la Enfermería de Práctica Avanzada en el SNS",
-      "enlace": "https://www.consalud.es/politica/ministerio-sanidad/sanidad-establece-un-marco-comun-para-desarrollar-la-enfermeria-de-practica-avanzada-en-el-sns.html",
-      "timestamp": 1796990135,
-      "fecha": "11/12 12:55"
-    },
-    {
       "medio": "El Global",
       "ambito": "prensa",
       "area": "Otros / Gestión",
@@ -72,26 +242,6 @@
       "enlace": "https://elglobalfarma.com/opinion/editorial/momento-palabras-hechos-europa/",
       "timestamp": 1796989967,
       "fecha": "11/12 12:52"
-    },
-    {
-      "medio": "ConSalud",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "murcia | La tosferina se desploma un 97 % en la Región de Murcia en 2025 y recupera los niveles previos a la ola epidémica",
-      "resumen": "murcia: La tosferina se desploma un 97 % en la Región de Murcia en 2025 y recupera los niveles previos a la ola epidémica",
-      "enlace": "https://www.consalud.es/autonomias/murcia/la-tosferina-se-desploma-un-97-en-la-region-de-murcia-en-2025-y-recupera-los-niveles-previos-a-la-ola-epidemica.html",
-      "timestamp": 1796989910,
-      "fecha": "11/12 12:51"
-    },
-    {
-      "medio": "ConSalud",
-      "ambito": "prensa",
-      "area": "Oncología y Hemato",
-      "titulo": "lupa sanitaria | \"Esta Navidad, regala investigación\", la campaña de Incliva para reforzar los estudios en cáncer",
-      "resumen": "lupa sanitaria: \"Esta Navidad, regala investigación\", la campaña de Incliva para reforzar los estudios en cáncer",
-      "enlace": "https://www.consalud.es/lupa-sanitaria/esta-navidad-regala-investigacion-incliva-lanza-su-campana-solidaria-para-impulsar-estudios-contra-el-cancer.html",
-      "timestamp": 1796989705,
-      "fecha": "11/12 12:48"
     },
     {
       "medio": "EMA",
@@ -124,16 +274,6 @@
       "fecha": "11/12 12:25"
     },
     {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Isfas lanza sobre la bocina una nueva licitación para la cobertura sanitaria de medio millón de militares",
-      "resumen": "Política y Normativa cristinaff@uni… Vie, 11/12/2026 - 12:20 Mutualismo El Instituto Social de las Fuerzas Armadas (Isfas), la mutualidad de los militares y Guardia Civil, ha lanzado sobre la bocina una nueva licitación para suscribir un…",
-      "enlace": "https://www.diariomedico.com/medicina/politica/isfas-lanza-bocina-nueva-licitacion-cobertura-sanitaria-medio-millon-militares.html",
-      "timestamp": 1796988013,
-      "fecha": "11/12 12:20"
-    },
-    {
       "medio": "Agencia SINC",
       "ambito": "prensa",
       "area": "Respiratorio",
@@ -142,36 +282,6 @@
       "enlace": "https://www.agenciasinc.es/Noticias/la-paz-realiza-con-exito-el-trasplante-con-los-pulmones-mas-pequenos-del-mundo",
       "timestamp": 1796988003,
       "fecha": "11/12 12:20"
-    },
-    {
-      "medio": "ConSalud",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "baleares | Continúan las obras del futuro Hospital de Atención Intermedia de Felanitx tras la autorización de Patrimonio",
-      "resumen": "baleares: Continúan las obras del futuro Hospital de Atención Intermedia de Felanitx tras la autorización de Patrimonio",
-      "enlace": "https://www.consalud.es/autonomias/baleares/encuentran-44-fosas-de-inhumacion-de-los-siglos-v-y-viii-dc-en-el-solar-del-futuro-hospital-de-atencion-intermedia-de-felanitx.html",
-      "timestamp": 1796987716,
-      "fecha": "11/12 12:15"
-    },
-    {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Vanda rechaza la oferta de compra por 455 millones de Bausch Health",
-      "resumen": "Empresas cristinareal Vie, 11/12/2026 - 12:10 Especializada en neuropsiquiatría La canadiense Bausch Health ha lanzado una oferta pública de adquisición (OPA) no vinculante para hacerse con el cien por cien de la biotecnológica…",
-      "enlace": "https://www.diariomedico.com/medicina/empresas/vanda-rechaza-oferta-compra-455-millones-bausch-health.html",
-      "timestamp": 1796987408,
-      "fecha": "11/12 12:10"
-    },
-    {
-      "medio": "ConSalud",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "extremadura | Cáceres recupera su primer centro de salud con instalaciones modernas, sala de urgencias y nuevos espacios de fisioterapia",
-      "resumen": "extremadura: Cáceres recupera su primer centro de salud con instalaciones modernas, sala de urgencias y nuevos espacios de fisioterapia",
-      "enlace": "https://www.consalud.es/autonomias/extremadura/caceres-recupera-su-primer-centro-de-salud-con-instalaciones-modernas-sala-de-urgencias-y-nuevos-espacios-de-fisioterapia.html",
-      "timestamp": 1796987067,
-      "fecha": "11/12 12:04"
     },
     {
       "medio": "EMA",
@@ -184,16 +294,6 @@
       "fecha": "11/12 12:01"
     },
     {
-      "medio": "ConSalud",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Comunidad Madrid | Matute espera tener aprobada definitivamente la Ley de Farmacia \"para Reyes\"",
-      "resumen": "Comunidad Madrid: Matute espera tener aprobada definitivamente la Ley de Farmacia \"para Reyes\"",
-      "enlace": "https://www.consalud.es/autonomias/c-madrid/matute-espera-tener-aprobada-definitivamente-la-ley-de-farmacia-para-reyes.html",
-      "timestamp": 1796986847,
-      "fecha": "11/12 12:00"
-    },
-    {
       "medio": "Agencia SINC",
       "ambito": "prensa",
       "area": "Otros / Gestión",
@@ -202,26 +302,6 @@
       "enlace": "https://www.agenciasinc.es/Noticias/el-cometa-interestelar-3i-atlas-presenta-similitudes-con-materiales-primitivos-del-sistema-solar",
       "timestamp": 1796986802,
       "fecha": "11/12 12:00"
-    },
-    {
-      "medio": "ConSalud",
-      "ambito": "prensa",
-      "area": "Oncología y Hemato",
-      "titulo": "Comunidad Madrid | El Gregorio Marañón impulsa la expansión de la teragnosis en Europa como herramienta contra el cáncer",
-      "resumen": "Comunidad Madrid: El Gregorio Marañón impulsa la expansión de la teragnosis en Europa como herramienta contra el cáncer",
-      "enlace": "https://www.consalud.es/autonomias/c-madrid/el-gregorio-maranon-impulsa-la-expansion-de-la-teragnosis-en-europa-como-herramienta-contra-el-cancer.html",
-      "timestamp": 1796986047,
-      "fecha": "11/12 11:47"
-    },
-    {
-      "medio": "ConSalud",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "c. valenciana | El nuevo Plan Estratégico valenciano del Sector de la Biotecnología impulsará la competitividad y proyección internacional",
-      "resumen": "c. valenciana: El nuevo Plan Estratégico valenciano del Sector de la Biotecnología impulsará la competitividad y proyección internacional",
-      "enlace": "https://www.consalud.es/autonomias/c-valenciana/el-nuevo-plan-estrategico-valenciano-del-sector-de-la-biotecnologia-impulsara-la-competitividad-y-proyeccion-internacional.html",
-      "timestamp": 1796985708,
-      "fecha": "11/12 11:41"
     },
     {
       "medio": "Gaceta Médica",
@@ -234,16 +314,6 @@
       "fecha": "11/12 11:37"
     },
     {
-      "medio": "ConSalud",
-      "ambito": "prensa",
-      "area": "Inmunología y Reuma",
-      "titulo": "pacientes | La IA desvela estructuras invisibles en la piel donde se refugian células responsables de los brotes de psoriasis y eccema",
-      "resumen": "pacientes: La IA desvela estructuras invisibles en la piel donde se refugian células responsables de los brotes de psoriasis y eccema",
-      "enlace": "https://www.consalud.es/pacientes/la-ia-desvela-estructuras-invisibles-en-la-piel-donde-se-refugian-celulas-responsables-de-los-brotes-de-psoriasis-y-eccema.html",
-      "timestamp": 1796985408,
-      "fecha": "11/12 11:36"
-    },
-    {
       "medio": "Diariofarma",
       "ambito": "prensa",
       "area": "Otros / Gestión",
@@ -252,16 +322,6 @@
       "enlace": "https://diariofarma.com/2026/12/11/un-modelo-digital-centralizado-para-evitar-recaidas-con-antipsicoticos-de-larga-duracion",
       "timestamp": 1796985293,
       "fecha": "11/12 11:34"
-    },
-    {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "BMS paga 1.800 millones por Halia para ampliar su cartera frente a síndromes mielodisplásicos",
-      "resumen": "Empresas cristinareal Vie, 11/12/2026 - 11:24 Con Ofirnoflast La multinacional estadounidense Bristol Myers Squibb (BMS) ha alcanzado un acuerdo definitivo para adquirir la también norteamericana Halia Therapeutics por 1.800 millones de…",
-      "enlace": "https://www.diariomedico.com/medicina/empresas/bms-paga-1800-millones-halia-ampliar-cartera-frente-sindromes-mielodisplasicos.html",
-      "timestamp": 1796984651,
-      "fecha": "11/12 11:24"
     },
     {
       "medio": "El Global",
@@ -374,16 +434,6 @@
       "fecha": "11/12 09:08"
     },
     {
-      "medio": "Gaceta Médica",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Primer consenso internacional para sentar las bases del abordaje del carcinoma ampular",
-      "resumen": "El documento, publicado en Nature Reviews Gastroenterology & Hepatology reúne la experiencia de investigadores académicos de 12 países integrados en ENS-CCA",
-      "enlace": "https://gacetamedica.com/investigacion/primer-consenso-internacional-sentar-bases-abordaje-carcinoma-ampular/",
-      "timestamp": 1796975758,
-      "fecha": "11/12 08:55"
-    },
-    {
       "medio": "Agencia SINC",
       "ambito": "prensa",
       "area": "Otros / Gestión",
@@ -404,16 +454,6 @@
       "fecha": "10/12 22:26"
     },
     {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "El menú favorito de los mosquitos: beber cerveza, dormir acompañado y no usar crema solar",
-      "resumen": "Investigación cristinareal Jue, 10/12/2026 - 20:04 Estudio en 'PLOS Neglected Tropical Diseases' Durante décadas, la sabiduría popular ha atribuido una mayor vulnerabilidad frente a picaduras de mosquitos a la supuesta sangre dulce o al…",
-      "enlace": "https://www.diariomedico.com/medicina/investigacion/menu-favorito-mosquitos-beber-cerveza-dormir-acompanado-crema-solar.html",
-      "timestamp": 1796929444,
-      "fecha": "10/12 20:04"
-    },
-    {
       "medio": "Diariofarma",
       "ambito": "prensa",
       "area": "Otros / Gestión",
@@ -422,16 +462,6 @@
       "enlace": "https://diariofarma.com/2026/12/10/reino-unido-se-adelanta-a-la-ema-al-definir-el-uso-de-controles-externos-en-ensayos",
       "timestamp": 1796929260,
       "fecha": "10/12 20:01"
-    },
-    {
-      "medio": "Gaceta Médica",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "José Manuel Porcel, nuevo presidente de la Sociedad Española de Medicina Interna",
-      "resumen": "Porcel es catedrático de Medicina Interna y jefe de Servicio de Medicina Interna en Lleida y una autoridad mundial en derrames pleurales, con más de 400 artículos científicos publicados",
-      "enlace": "https://gacetamedica.com/profesion/jose-manuel-porcel-nuevo-presidente-sociedad-espanola-medicina-interna/",
-      "timestamp": 1796924382,
-      "fecha": "10/12 18:39"
     },
     {
       "medio": "El Global",
@@ -484,16 +514,6 @@
       "fecha": "10/12 17:21"
     },
     {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Un SNS 'hospitalocentrista': en una década, los médicos de hospital crecen un 28% y los de primaria, un 8%",
-      "resumen": "Política y Normativa cristinaff@uni… Jue, 10/12/2026 - 17:15 Informe Puerta de entrada al sistema sanitario, prioridad y refuerzo de plantillas, eje del Sistema Nacional de Salud... Son frases tan manidas como alejadas de la realidad .…",
-      "enlace": "https://www.diariomedico.com/medicina/politica/sns-hospitalocentrista-decada-medicos-hospital-crecen-28-primaria-8.html",
-      "timestamp": 1796919331,
-      "fecha": "10/12 17:15"
-    },
-    {
       "medio": "Agencia SINC",
       "ambito": "prensa",
       "area": "Oncología y Hemato",
@@ -544,16 +564,6 @@
       "fecha": "10/12 14:27"
     },
     {
-      "medio": "Diariofarma",
-      "ambito": "prensa",
-      "area": "Neurología",
-      "titulo": "El proyecto Mapex adapta el modelo CMO al seguimiento del paciente con migraña",
-      "resumen": "El documento de la SEFH establece tres prioridades de seguimiento según complejidad clínica, entrevista motivacional y consultas presenciales y telemáticas.",
-      "enlace": "https://diariofarma.com/2026/12/10/el-proyecto-mapex-adapta-el-modelo-cmo-al-seguimiento-del-paciente-con-migrana",
-      "timestamp": 1796904676,
-      "fecha": "10/12 13:11"
-    },
-    {
       "medio": "Agencia SINC",
       "ambito": "prensa",
       "area": "Otros / Gestión",
@@ -562,16 +572,6 @@
       "enlace": "https://www.agenciasinc.es/Noticias/la-i-d-crece-en-espana-por-encima-de-la-media-de-la-ue-pero-se-mantiene-en-el-puesto-15",
       "timestamp": 1796900402,
       "fecha": "10/12 12:00"
-    },
-    {
-      "medio": "Diariofarma",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Tres acciones para desbloquear los medicamentos de valor añadido en la UE",
-      "resumen": "Medicines for Europe reclama armonizar la nueva legislación farmacéutica de la UE, implantar incentivos para medicamentos reposicionados y fomentar la colaboración temprana para desbloquear los medicamentos de valor añadido y mejorar el…",
-      "enlace": "https://diariofarma.com/2026/12/10/tres-acciones-para-desbloquear-los-medicamentos-de-valor-anadido-en-la-ue",
-      "timestamp": 1796899715,
-      "fecha": "10/12 11:48"
     },
     {
       "medio": "Agencia SINC",
@@ -712,16 +712,6 @@
       "enlace": "https://www.ema.europa.eu/en/news/eu-recommendations-2026-2027-seasonal-flu-vaccine-composition",
       "timestamp": 1794920400,
       "fecha": "17/11 14:00"
-    },
-    {
-      "medio": "EMA",
-      "ambito": "regulacion",
-      "area": "Otros / Gestión",
-      "titulo": "Meeting highlights from the Committee for Medicinal Products for Human Use (CHMP) 9-12 November 2026",
-      "resumen": "Seven new medicines recommended for approvalEMA’s human medicines committee (CHMP) recommended seven medicines for approval at its November 2026 meeting.The committee…, CHMP statistics Key figures from the November 2026 CHMP meeting are…",
-      "enlace": "https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-9-12-november-2026",
-      "timestamp": 1794567600,
-      "fecha": "13/11 12:00"
     },
     {
       "medio": "FDA (EE.UU.)",
