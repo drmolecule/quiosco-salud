@@ -1,8 +1,98 @@
 {
-  "actualizado": "12/12/2026 08:30",
+  "actualizado": "12/12/2026 14:01",
   "fuentes_ok": 10,
   "total": 77,
   "noticias": [
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "HM Hospitales alerta del robo de datos de sus pacientes",
+      "resumen": "Empresas cristinaff@uni… Sáb, 12/12/2026 - 13:14 Ciberataque El grupo HM Hospitales ha alertado este sábado de la publicación no autorizada en internet , por parte de terceros, de información personal relativa a pacientes, a quienes piden…",
+      "enlace": "https://www.diariomedico.com/medicina/empresas/hm-hospitales-alerta-robo-datos-pacientes.html",
+      "timestamp": 1797077665,
+      "fecha": "12/12 13:14"
+    },
+    {
+      "medio": "Diariofarma",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Canadá acusa el efecto de la política MFN con 23 lanzamientos cancelados",
+      "resumen": "Un nuevo informe examina los efectos de la política estadounidense de Nación Más Favorecida (MFN) en el sector canadiense y documenta la cancelación de 23 lanzamientos de nuevos medicamentos, además de retrasos en otros 28.",
+      "enlace": "https://diariofarma.com/2026/12/12/canada-acusa-el-efecto-de-la-politica-mfn-con-23-lanzamientos-cancelados",
+      "timestamp": 1797075956,
+      "fecha": "12/12 12:45"
+    },
+    {
+      "medio": "Diariofarma",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "SIGenES avanza en la integración del dato genómico y evaluación de la cartera del SNS",
+      "resumen": "El Ministerio de Sanidad trabaja en un módulo de evaluación en tiempo real de la implantación del catálogo de pruebas genéticas, tras la puesta en producción de la Biblioteca Nacional de Variantes, y prevé completar el catálogo en el…",
+      "enlace": "https://diariofarma.com/2026/12/12/sigenes-avanza-en-la-integracion-del-dato-genomico-y-la-evaluacion-de-la-cartera-del-sns",
+      "timestamp": 1797074992,
+      "fecha": "12/12 12:29"
+    },
+    {
+      "medio": "Diariofarma",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "La medicina de precisión exige financiación estable, profesionales y trabajo en red",
+      "resumen": "País Vasco, Madrid, Cantabria y Galicia comparten sus modelos de organización de la medicina de precisión y plantean las dificultades para consolidar las estructuras asistenciales, incorporar profesionales y garantizar la equidad en el…",
+      "enlace": "https://diariofarma.com/2026/12/12/la-medicina-de-precision-exige-financiacion-estable-profesionales-y-trabajo-en-red",
+      "timestamp": 1797074985,
+      "fecha": "12/12 12:29"
+    },
+    {
+      "medio": "Diariofarma",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Del diagnóstico molecular a los resultados en salud: el reto del gobierno del dato",
+      "resumen": "Las comunidades autónomas avanzan en el desarrollo de plataformas de información genómica, aunque persisten dificultades para automatizar la recogida de datos, vincularlos con las variables clínicas y evaluar su impacto en la práctica…",
+      "enlace": "https://diariofarma.com/2026/12/12/del-diagnostico-molecular-a-los-resultados-en-salud-el-reto-del-gobierno-del-dato",
+      "timestamp": 1797074972,
+      "fecha": "12/12 12:29"
+    },
+    {
+      "medio": "Diariofarma",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Eucope pide que la Ley de Medicamentos Críticos evite el uso de compras para bajar precios",
+      "resumen": "La patronal europea de pymes farmacéuticas innovadoras apoya los Proyectos Estratégicos de la nueva Ley de Medicamentos Críticos, pero reclama a la Comisión Europea directrices claras y seguridad jurídica para no debilitar la inversión.",
+      "enlace": "https://diariofarma.com/2026/12/12/eucope-pide-que-la-ley-de-medicamentos-criticos-evite-el-uso-de-compras-para-bajar-precios",
+      "timestamp": 1797074849,
+      "fecha": "12/12 12:27"
+    },
+    {
+      "medio": "Diariofarma",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Galicia abre una consulta al mercado para personalizar la farmacoterapia en salud mental",
+      "resumen": "El Servicio Gallgo de Salud busca soluciones basadas en biomarcadores, farmacocinética y farmacogenética para personalizar los tratamientos psicofarmacológicos. El proceso, abierto hasta el 11 de enero de 2027, precede a la futura…",
+      "enlace": "https://diariofarma.com/2026/12/12/galicia-abre-una-consulta-al-mercado-para-personalizar-la-farmacoterapia-en-salud-mental",
+      "timestamp": 1797074300,
+      "fecha": "12/12 12:18"
+    },
+    {
+      "medio": "Diariofarma",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Bidafarma reivindica el papel de la distribución cooperativa desde el nuevo almacén de Camas",
+      "resumen": "El presidente de la Junta de Andalucía, Juanma Moreno, presidió la inauguración del nuevo centro de distribución con el que la cooperativa refuerza el acceso equitativo al medicamento en todo el territorio.",
+      "enlace": "https://diariofarma.com/2026/12/12/bidafarma-reivindica-el-papel-de-la-distribucion-cooperativa-desde-el-nuevo-almacen-de-camas",
+      "timestamp": 1797072403,
+      "fecha": "12/12 11:46"
+    },
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "De erecciones 'eternas' a impotencia: el cóctel de fármacos que lleva a urgencias",
+      "resumen": "Urología carmentorrente Sáb, 12/12/2026 - 08:00 Medidas para revertir Joven de 25 años con una erección prolongada de casi 24 horas. Ha sido uno de los tres pacientes atendidos de urgencias, en el último mes, por Daniel Tueti Silva,…",
+      "enlace": "https://www.diariomedico.com/medicina/urologia/erecciones-eternas-impotencia-coctel-farmacos-lleva-urgencias.html",
+      "timestamp": 1797058800,
+      "fecha": "12/12 08:00"
+    },
     {
       "medio": "Diario Médico",
       "ambito": "prensa",
@@ -20,26 +110,6 @@
       "titulo": "Una legislatura para cambiar el rumbo de la enfermedad renal en España",
       "resumen": "Opinión mariasanchezmonge Sáb, 12/12/2026 - 08:00 Sociedad Española de Nefrología España afronta una nueva etapa política en la que habrá que definir las prioridades sanitarias de los próximos años. Desde la Sociedad Española de…",
       "enlace": "https://www.diariomedico.com/medicina/opinion/legislatura-cambiar-rumbo-enfermedad-renal-espana.html",
-      "timestamp": 1797058800,
-      "fecha": "12/12 08:00"
-    },
-    {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "La placenta artificial española gana los Global eAwards 2026 y espera llegar a los humanos en 2028",
-      "resumen": "Investigación saradomingo Sáb, 12/12/2026 - 08:00 Premio Como buena científica -en su caso, ingeniera de telecomunicaciones y doctora en Biomedicina-, antes de subirse a un avión rumbo a Lisboa para disputar la final de los Global eAwards…",
-      "enlace": "https://www.diariomedico.com/medicina/investigacion/placenta-artificial-espanola-gana-global-eawards-2026-espera-llegar-humanos-2028.html",
-      "timestamp": 1797058800,
-      "fecha": "12/12 08:00"
-    },
-    {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "De erecciones 'eternas' a impotencia: el cóctel de fármacos que lleva a urgencias",
-      "resumen": "Urología carmentorrente Sáb, 12/12/2026 - 08:00 Medidas para revertir Joven de 25 años con una erección prolongada de casi 24 horas. Ha sido uno de los tres pacientes atendidos de urgencias, en el último mes, por Daniel Tueti Silva,…",
-      "enlace": "https://www.diariomedico.com/medicina/urologia/erecciones-eternas-impotencia-coctel-farmacos-lleva-urgencias.html",
       "timestamp": 1797058800,
       "fecha": "12/12 08:00"
     },
@@ -484,26 +554,6 @@
       "fecha": "11/12 08:00"
     },
     {
-      "medio": "Diariofarma",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Portugal sube por cuarta vez en cinco años el precio de los medicamentos más baratos",
-      "resumen": "El Gobierno portugués autoriza un incremento del 2,3% para los medicamentos de hasta cinco euros en 2027. Las actualizaciones acumulan una subida potencial del 14% desde 2023, mientras que en España Aeseg reclama medidas similares.",
-      "enlace": "https://diariofarma.com/2026/12/10/portugal-sube-por-cuarta-vez-en-cinco-anos-el-precio-de-los-medicamentos-mas-baratos",
-      "timestamp": 1796937996,
-      "fecha": "10/12 22:26"
-    },
-    {
-      "medio": "Diariofarma",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Reino Unido se adelanta a la EMA al definir el uso de controles externos en ensayos",
-      "resumen": "La agencia británica de medicamentos (MHRA) publica su guía definitiva para utilizar datos de vida real como grupo de control en ensayos clínicos que sustenten decisiones regulatorias, un ámbito en el que también trabajan la EMA y la FDA.",
-      "enlace": "https://diariofarma.com/2026/12/10/reino-unido-se-adelanta-a-la-ema-al-definir-el-uso-de-controles-externos-en-ensayos",
-      "timestamp": 1796929260,
-      "fecha": "10/12 20:01"
-    },
-    {
       "medio": "El Global",
       "ambito": "prensa",
       "area": "Otros / Gestión",
@@ -522,36 +572,6 @@
       "enlace": "https://elglobalfarma.com/politica/medidas-farmaceuticas-acuerdo-mitad-legislatura-parlamento-europeo/",
       "timestamp": 1796922388,
       "fecha": "10/12 18:06"
-    },
-    {
-      "medio": "Diariofarma",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Valencia diseña su plan estratégico biotecnológico con foco en medicina avanzada",
-      "resumen": "La Generalitat inició la redacción de su plan estratégico biotecnológico para el periodo 2027-2030 con el foco puesto en terapias avanzadas, medicina personalizada y diagnóstico molecular.",
-      "enlace": "https://diariofarma.com/2026/12/10/valencia-disena-su-plan-estrategico-biotecnologico-con-foco-en-medicina-avanzada",
-      "timestamp": 1796920844,
-      "fecha": "10/12 17:40"
-    },
-    {
-      "medio": "Diariofarma",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "La Oficina Europea de Patentes destaca el perfil español en IA para el desarrollo de medicamentos",
-      "resumen": "El informe de la EPO analiza más de 48.000 familias de patentes internacionales en IA médica y muestra que España presenta especialización relativa en cribado de laboratorio, ensayos clínicos y terapia farmacológica",
-      "enlace": "https://diariofarma.com/2026/12/10/la-oficina-europea-de-patentes-destaca-el-perfil-espanol-en-ia-para-el-desarrollo-de-medicamentos",
-      "timestamp": 1796920049,
-      "fecha": "10/12 17:27"
-    },
-    {
-      "medio": "Diariofarma",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "La ‘toolbox’ española gana respaldo en un Epsco dividido por la ampliación de los CCP",
-      "resumen": "Portugal y Eslovenia respaldan la propuesta española de acceso a medicamentos, Malta comparte sus objetivos y Bélgica, Francia y Luxemburgo piden profundizar en ella. La Comisión defiende la ampliación de los CCP ante las discrepancias…",
-      "enlace": "https://diariofarma.com/2026/12/10/la-toolbox-espanola-gana-respaldo-en-un-epsco-dividido-por-la-ampliacion-de-los-ccp",
-      "timestamp": 1796919683,
-      "fecha": "10/12 17:21"
     },
     {
       "medio": "Agencia SINC",
@@ -574,16 +594,6 @@
       "fecha": "10/12 17:00"
     },
     {
-      "medio": "Diariofarma",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Sant Joan de Déu impulsa una plataforma europea para datos pediátricos",
-      "resumen": "Cuatro hospitales infantiles europeos, entre ellos el Sant Joan de Déu Barcelona, ponen en marcha el Paediatric Health Data Space (PHDS). El acuerdo garantiza el análisis seguro de información clínica sin trasladar los datos fuera de cada…",
-      "enlace": "https://diariofarma.com/2026/12/10/sant-joan-de-deu-impulsa-una-plataforma-europea-permanente-para-datos-pediatricos",
-      "timestamp": 1796917807,
-      "fecha": "10/12 16:50"
-    },
-    {
       "medio": "El Global",
       "ambito": "prensa",
       "area": "Respiratorio",
@@ -592,16 +602,6 @@
       "enlace": "https://elglobalfarma.com/farmacia/autocuidado/grintuss-adult-aboca-jarabe-protege-mucosa-aliviar-tos-seca-productiva/",
       "timestamp": 1796917416,
       "fecha": "10/12 16:43"
-    },
-    {
-      "medio": "Diariofarma",
-      "ambito": "prensa",
-      "area": "Enf. Raras",
-      "titulo": "El SNS destinó 14.390 millones a recetas y elevó el gasto en huérfanos un 26% en 2025",
-      "resumen": "El Ministerio de Sanidad publicó el ‘Informe Anual del Sistema Nacional de Salud 2025’, que cifra en 14.390 millones el gasto público en recetas de oficinas de farmacia y destaca el avance de los medicamentos genéricos, biosimilares y…",
-      "enlace": "https://diariofarma.com/2026/12/10/el-sns-destino-14-390-millones-a-recetas-en-farmacias-y-elevo-el-gasto-en-huerfanos-en-2025",
-      "timestamp": 1796909255,
-      "fecha": "10/12 14:27"
     },
     {
       "medio": "Agencia SINC",
