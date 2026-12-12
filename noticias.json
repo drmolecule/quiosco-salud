@@ -1,8 +1,78 @@
 {
-  "actualizado": "11/12/2026 19:31",
+  "actualizado": "12/12/2026 08:30",
   "fuentes_ok": 10,
-  "total": 75,
+  "total": 77,
   "noticias": [
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Medicina entre rejas: una mirada a la sanidad penitenciaria",
+      "resumen": "Profesión Rosalía Sierra Sáb, 12/12/2026 - 08:00 Médicos fuera del hospital Carmen Hoyos buscaba una forma distinta de ejercer la medicina . Le atraían los entornos sanitarios alejados de los circuitos habituales y, aunque en algún…",
+      "enlace": "https://www.diariomedico.com/medicina/profesion/medicina-rejas-mirada-sanidad-penitenciaria.html",
+      "timestamp": 1797058800,
+      "fecha": "12/12 08:00"
+    },
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Nefrología",
+      "titulo": "Una legislatura para cambiar el rumbo de la enfermedad renal en España",
+      "resumen": "Opinión mariasanchezmonge Sáb, 12/12/2026 - 08:00 Sociedad Española de Nefrología España afronta una nueva etapa política en la que habrá que definir las prioridades sanitarias de los próximos años. Desde la Sociedad Española de…",
+      "enlace": "https://www.diariomedico.com/medicina/opinion/legislatura-cambiar-rumbo-enfermedad-renal-espana.html",
+      "timestamp": 1797058800,
+      "fecha": "12/12 08:00"
+    },
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "La placenta artificial española gana los Global eAwards 2026 y espera llegar a los humanos en 2028",
+      "resumen": "Investigación saradomingo Sáb, 12/12/2026 - 08:00 Premio Como buena científica -en su caso, ingeniera de telecomunicaciones y doctora en Biomedicina-, antes de subirse a un avión rumbo a Lisboa para disputar la final de los Global eAwards…",
+      "enlace": "https://www.diariomedico.com/medicina/investigacion/placenta-artificial-espanola-gana-global-eawards-2026-espera-llegar-humanos-2028.html",
+      "timestamp": 1797058800,
+      "fecha": "12/12 08:00"
+    },
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "De erecciones 'eternas' a impotencia: el cóctel de fármacos que lleva a urgencias",
+      "resumen": "Urología carmentorrente Sáb, 12/12/2026 - 08:00 Medidas para revertir Joven de 25 años con una erección prolongada de casi 24 horas. Ha sido uno de los tres pacientes atendidos de urgencias, en el último mes, por Daniel Tueti Silva,…",
+      "enlace": "https://www.diariomedico.com/medicina/urologia/erecciones-eternas-impotencia-coctel-farmacos-lleva-urgencias.html",
+      "timestamp": 1797058800,
+      "fecha": "12/12 08:00"
+    },
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "El uso de la IA ahorra tiempo, pero ¿qué hacer con él?",
+      "resumen": "Profesión saradomingo Sáb, 12/12/2026 - 08:00 Humanización e inteligencia artificial La utilización de la inteligencia artificial (IA) es una realidad. Y la consulta no es un entorno ajeno a ella. Bien utilizada ahorra tiempo en ciertas…",
+      "enlace": "https://www.diariomedico.com/medicina/profesion/ia-ahorra-tiempo.html",
+      "timestamp": 1797058800,
+      "fecha": "12/12 08:00"
+    },
+    {
+      "medio": "FDA (EE.UU.)",
+      "ambito": "internacional",
+      "area": "Otros / Gestión",
+      "titulo": "FDA Approves First Treatment for Primary Pyruvate Dehydrogenase Complex Deficiency",
+      "resumen": "The FDA approved Kindosys (sodium dichloroacetate) to treat primary pyruvate dehydrogenase complex deficiency (PDCD), as the first therapy approved for this rare, life-threatening disease.",
+      "enlace": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-primary-pyruvate-dehydrogenase-complex-deficiency",
+      "timestamp": 1797028180,
+      "fecha": "11/12 23:29"
+    },
+    {
+      "medio": "Agencia SINC",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Estudian gusanos para saber cómo evoluciona el comportamiento colectivo de los animales",
+      "resumen": "Los Caernorhabditis elegans son especímenes que se utilizan en los laboratorios para diversos estudios. Ahora, una nueva investigación revela que la manera en la que se juntan, agregan y organizan podría responder a los efectos de la…",
+      "enlace": "https://www.agenciasinc.es/Noticias/estudian-gusanos-para-saber-como-evoluciona-el-comportamiento-colectivo-de-los-animales",
+      "timestamp": 1797015605,
+      "fecha": "11/12 20:00"
+    },
     {
       "medio": "Diario Médico",
       "ambito": "prensa",
@@ -32,16 +102,6 @@
       "enlace": "https://www.diariomedico.com/medicina/politica/sanidad-redisena-homologacion-especialistas-extracomunitarios-prueba-obligatoria-contrato-residente.html",
       "timestamp": 1797002139,
       "fecha": "11/12 16:15"
-    },
-    {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Siete de cada diez médicos de AP tienen dificultades para gestionar su salud emocional",
-      "resumen": "Medicina Familiar y Comunitaria Rosalía Sierra Vie, 11/12/2026 - 15:34 Encuesta de SEMG Los médicos de familia escuchan cada vez con más frecuencia a pacientes que llegan a consulta con una sensación de malestar difícil de definir: \"No me…",
-      "enlace": "https://www.diariomedico.com/medicina/medicina-familiar/siete-diez-medicos-ap-dificultades-gestionar-salud-emocional.html",
-      "timestamp": 1796999699,
-      "fecha": "11/12 15:34"
     },
     {
       "medio": "EMA",
@@ -164,16 +224,6 @@
       "fecha": "11/12 14:24"
     },
     {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Oncología y Hemato",
-      "titulo": "Vacuna contra mutaciones en BRCA: hacer de la resistencia una oportunidad terapéutica",
-      "resumen": "Oncología raquelserrano Vie, 11/12/2026 - 14:15 Simposio SABCS 2026 Una vacuna dirigida a las mutaciones de reversión BRCA1-2 -mutaciones somáticas secundarias que restauran la función del gen BRCA1 o BRCA2 mutado y hacen que los…",
-      "enlace": "https://www.diariomedico.com/medicina/oncologia/vacuna-mutaciones-brca-resistencia-oportunidad-terapeutica.html",
-      "timestamp": 1796994900,
-      "fecha": "11/12 14:15"
-    },
-    {
       "medio": "ConSalud",
       "ambito": "prensa",
       "area": "Otros / Gestión",
@@ -192,16 +242,6 @@
       "enlace": "https://gacetamedica.com/profesion/especialistas-extracomunitarios-real-decreto-homologaciones-nuevo-examen-sanidad-claves/",
       "timestamp": 1796994417,
       "fecha": "11/12 14:06"
-    },
-    {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Bellvitge lleva la cirugía robótica al límite de la supermicrocirugía nerviosa",
-      "resumen": "Cirugía Ortopédica y Traumatología carmenfernandez Vie, 11/12/2026 - 13:50 Innovación quirúrgica El Servicio de Cirugía Ortopédica y Traumatología del Hospital Universitario de Bellvitge , en Hospitalet de Llobregat, Barcelona, realizó el…",
-      "enlace": "https://www.diariomedico.com/medicina/traumatologia/bellvitge-lleva-cirugia-robotica-limite-supermicrocirugia-nerviosa.html",
-      "timestamp": 1796993454,
-      "fecha": "11/12 13:50"
     },
     {
       "medio": "El Global",
@@ -574,16 +614,6 @@
       "fecha": "10/12 12:00"
     },
     {
-      "medio": "Agencia SINC",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "¿Por qué la mayoría de los emoticonos del Whatsapp no tiene nariz?",
-      "resumen": "Los emoticonos que utilizamos en la actualidad evolucionaron de símbolos sencillos que se empleaban para simplificar la comunicación digital. Hoy en día tienen una amplia gama de usos y son de especial relevancia para los estudiosos del…",
-      "enlace": "https://www.agenciasinc.es/Noticias/por-que-la-mayoria-de-los-emoticonos-del-whatsapp-no-tiene-nariz",
-      "timestamp": 1796898446,
-      "fecha": "10/12 11:27"
-    },
-    {
       "medio": "EMA",
       "ambito": "regulacion",
       "area": "Infecciosas y Vacunas",
@@ -742,16 +772,6 @@
       "enlace": "http://www.fda.gov/news-events/press-announcements/fda-provides-clarity-support-cell-and-gene-therapy-development-and-quality",
       "timestamp": 1793627766,
       "fecha": "02/11 14:56"
-    },
-    {
-      "medio": "FDA (EE.UU.)",
-      "ambito": "internacional",
-      "area": "Otros / Gestión",
-      "titulo": "FDA Approves First Plasmid DNA-based Immunotherapy for Adults with Recurrent Respiratory Papillomatosis",
-      "resumen": "The U.S. Food and Drug Administration today granted accelerated approval for Voceryq (doruxapapogene ralaplasmid and lalikinogene sifuplasmid-gxfd) for treatment of adults with recurrent respiratory papillomatosis (RRP).",
-      "enlace": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-plasmid-dna-based-immunotherapy-adults-recurrent-respiratory-papillomatosis",
-      "timestamp": 1793392328,
-      "fecha": "30/10 21:32"
     }
   ]
 }
