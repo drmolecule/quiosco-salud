@@ -1,8 +1,48 @@
 {
-  "actualizado": "13/12/2026 14:00",
+  "actualizado": "13/12/2026 19:31",
   "fuentes_ok": 10,
   "total": 74,
   "noticias": [
+    {
+      "medio": "Diariofarma",
+      "ambito": "prensa",
+      "area": "Endocrino y Metab.",
+      "titulo": "La FDA lanza 29 guías para nuevos genéricos y actualiza criterios sobre péptidos GLP-1",
+      "resumen": "El organismo regulador estadounidense actualizó su marco técnico para medicamentos genéricos y varias orientaciones generales sobre bioequivalencia farmacocinética y tópica.",
+      "enlace": "https://diariofarma.com/2026/12/13/la-fda-lanza-29-guias-para-nuevos-genericos-y-actualiza-criterios-sobre-peptidos-glp-1",
+      "timestamp": 1797183704,
+      "fecha": "13/12 18:41"
+    },
+    {
+      "medio": "Diariofarma",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Salud reconoce el papel asistencial de la farmacia riojana y sus resultados en el ámbito rural",
+      "resumen": "El Gobierno de La Rioja respalda la aportación asistencial de los farmacéuticos, subrayando el impacto de las intervenciones en primaria y la continuidad del programa rural en el año 2027.",
+      "enlace": "https://diariofarma.com/2026/12/13/salud-reconoce-el-papel-asistencial-de-la-farmacia-riojana-y-sus-resultados-en-el-ambito-rural",
+      "timestamp": 1797182623,
+      "fecha": "13/12 18:23"
+    },
+    {
+      "medio": "Diariofarma",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "La Efpia exige coherencia en la Ley de Críticos para “no fragmentar el mercado único”",
+      "resumen": "Tras la aprobación de la Ley de Medicamentos Críticos, EFPIA pide a los Estados miembros un despliegue basado en la evidencia para impedir la fragmentación del mercado único, proteger la competitividad y asegurar el suministro a los…",
+      "enlace": "https://diariofarma.com/2026/12/13/la-efpia-exige-coherencia-en-la-ley-de-medicamentos-criticos-para-no-fragmentar-el-mercado-unico",
+      "timestamp": 1797181839,
+      "fecha": "13/12 18:10"
+    },
+    {
+      "medio": "Diariofarma",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Matute defiende el rol de la farmacia comunitaria y una reforma profunda de la Ley del Medicamento",
+      "resumen": "La titular de Sanidad de Madrid defendió redefinir los roles profesionales para integrar la farmacia en el Sistema Nacional de Salud y urgió a readaptar la Ley del Medicamento, además de anunciar para Reyes el reglamento de la norma…",
+      "enlace": "https://diariofarma.com/2026/12/13/matute-defiende-el-rol-de-la-farmacia-comunitaria-y-readaptar-la-ley-del-medicamento",
+      "timestamp": 1797180966,
+      "fecha": "13/12 17:56"
+    },
     {
       "medio": "Diario Médico",
       "ambito": "prensa",
@@ -104,16 +144,6 @@
       "fecha": "12/12 12:18"
     },
     {
-      "medio": "Diariofarma",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Bidafarma reivindica el papel de la distribución cooperativa desde el nuevo almacén de Camas",
-      "resumen": "El presidente de la Junta de Andalucía, Juanma Moreno, presidió la inauguración del nuevo centro de distribución con el que la cooperativa refuerza el acceso equitativo al medicamento en todo el territorio.",
-      "enlace": "https://diariofarma.com/2026/12/12/bidafarma-reivindica-el-papel-de-la-distribucion-cooperativa-desde-el-nuevo-almacen-de-camas",
-      "timestamp": 1797072403,
-      "fecha": "12/12 11:46"
-    },
-    {
       "medio": "FDA (EE.UU.)",
       "ambito": "internacional",
       "area": "Otros / Gestión",
@@ -184,16 +214,6 @@
       "fecha": "11/12 14:57"
     },
     {
-      "medio": "Diariofarma",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "La gestión basada en valor plantea evaluar el ahorro evitado y el acceso con biosimilares",
-      "resumen": "Directivos sanitarios y representantes de Biosim analizan en Madrid el papel de los biosimilares como herramienta de eficiencia, destacando que su impacto reside en el gasto farmacéutico evitado y en la ampliación del acceso temprano de…",
-      "enlace": "https://diariofarma.com/2026/12/11/la-gestion-basada-en-valor-plantea-evaluar-el-ahorro-evitado-y-el-acceso-con-biosimilares",
-      "timestamp": 1796997393,
-      "fecha": "11/12 14:56"
-    },
-    {
       "medio": "ConSalud",
       "ambito": "prensa",
       "area": "Otros / Gestión",
@@ -212,16 +232,6 @@
       "enlace": "https://www.consalud.es/profesionales/enfermeria/el-consejo-general-de-enfermeria-publica-la-primera-guia-practica-para-mejorar-el-abordaje-de-la-disfagia.html",
       "timestamp": 1796997181,
       "fecha": "11/12 14:53"
-    },
-    {
-      "medio": "Diariofarma",
-      "ambito": "prensa",
-      "area": "Oncología y Hemato",
-      "titulo": "Luz verde de la EMA a diez fármacos nuevos y al primer tratamiento europeo para FOP",
-      "resumen": "El comité científico de la Agencia Europea de Medicamentos avala nuevos tratamientos en áreas como enfermedades raras, oncología, cardiología y vacunación antigripal, además de extender el uso de nueve fármacos ya comercializados en Europa",
-      "enlace": "https://diariofarma.com/2026/12/11/luz-verde-de-la-ema-a-diez-farmacos-nuevos-y-al-primer-tratamiento-europeo-para-fop",
-      "timestamp": 1796996460,
-      "fecha": "11/12 14:41"
     },
     {
       "medio": "Gaceta Médica",
@@ -392,16 +402,6 @@
       "enlace": "https://gacetamedica.com/investigacion/ue-registra-aumento-principales-zoonosis-ultimos-anos-muertes-brotes-alimentarios/",
       "timestamp": 1796985433,
       "fecha": "11/12 11:37"
-    },
-    {
-      "medio": "Diariofarma",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Un modelo digital centralizado para evitar recaídas con antipsicóticos de larga duración",
-      "resumen": "El proyecto 'APLD-Digital', presentado en el último Congreso Nacional de la SEFH y liderado por Farmacia Hospitalaria en el Área Sanitaria de A Coruña e Cee, evaluará en 146 pacientes un circuito integrado con alertas ante retrasos y…",
-      "enlace": "https://diariofarma.com/2026/12/11/un-modelo-digital-centralizado-para-evitar-recaidas-con-antipsicoticos-de-larga-duracion",
-      "timestamp": 1796985293,
-      "fecha": "11/12 11:34"
     },
     {
       "medio": "El Global",
