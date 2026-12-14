@@ -1,8 +1,218 @@
 {
-  "actualizado": "14/12/2026 14:00",
+  "actualizado": "14/12/2026 19:30",
   "fuentes_ok": 10,
-  "total": 75,
+  "total": 76,
   "noticias": [
+    {
+      "medio": "ConSalud",
+      "ambito": "prensa",
+      "area": "Respiratorio",
+      "titulo": "profesionales | El ECDC alerta de un posible aumento de las hospitalizaciones por virus respiratorios y pide adoptar medidas preventivas",
+      "resumen": "profesionales: El ECDC alerta de un posible aumento de las hospitalizaciones por virus respiratorios y pide adoptar medidas preventivas",
+      "enlace": "https://www.consalud.es/profesionales/el-ecdc-alerta-de-un-posible-aumento-de-las-hospitalizaciones-por-virus-respiratorios-y-pide-tomar-medidas-preventivas.html",
+      "timestamp": 1797267636,
+      "fecha": "14/12 18:00"
+    },
+    {
+      "medio": "Gaceta Médica",
+      "ambito": "prensa",
+      "area": "Respiratorio",
+      "titulo": "El ECDC insta a tomar medidas preventivas ante la propagación de la gripe y otros virus respiratorios en Europa",
+      "resumen": "Los casos de gripe están aumentando progresivamente en la región UE/EEE, aunque aún es demasiado pronto para predecir la gravedad de esta temporada",
+      "enlace": "https://gacetamedica.com/investigacion/ecdc-insta-tomar-medidas-preventivas-propagacion-gripe-virus-respiratorios-europa/",
+      "timestamp": 1797266648,
+      "fecha": "14/12 17:44"
+    },
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Oncología y Hemato",
+      "titulo": "Lo breve es bueno: tratamientos cortos eliminan linfoma y MM recurrentes",
+      "resumen": "Hematología y Hemoterapia raquelserrano Lun, 14/12/2026 - 17:30 ASH 2026 Un tratamiento breve y dirigido elimina el cáncer visible en el 74% de los pacientes evaluables con linfoma de la zona marginal. De la misma forma, la inmunoterapia…",
+      "enlace": "https://www.diariomedico.com/medicina/hematologia/breve-bueno-tratamientos-cortos-eliminan-linfoma-mm-recurrentes.html",
+      "timestamp": 1797265800,
+      "fecha": "14/12 17:30"
+    },
+    {
+      "medio": "El Global",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "FIR 2027: los aspirantes con adaptación de tiempo concedida se examinarán en la sede de Sanidad",
+      "resumen": "El Ministerio trasladará a sus dependencias del Paseo del Prado, en Madrid, a quienes tengan autorizada esta medida, cuyas solicitudes todavía están en fase de valoración",
+      "enlace": "https://elglobalfarma.com/farmacia/fir-2027-adaptacion-tiempo-examen-sanidad/",
+      "timestamp": 1797265704,
+      "fecha": "14/12 17:28"
+    },
+    {
+      "medio": "ConSalud",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "profesionales | La ONT mantiene su actividad tras el ciberataque con 78 trasplantes en tres días",
+      "resumen": "profesionales: La ONT mantiene su actividad tras el ciberataque con 78 trasplantes en tres días",
+      "enlace": "https://www.consalud.es/profesionales/la-ont-mantiene-su-actividad-tras-el-ciberataque-con-78-trasplantes-en-tres-dias.html",
+      "timestamp": 1797265315,
+      "fecha": "14/12 17:21"
+    },
+    {
+      "medio": "Gaceta Médica",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "MIR 2027: radiografía del escenario al que se enfrentarán los futuros residentes",
+      "resumen": "Ante la próxima cita del 23 de enero, el desglose oficial del Ministerio de Sanidad y los datos de adjudicación confirman un aumento de la competitividad, la solidez de las facultades públicas españolas y cambios significativos en la…",
+      "enlace": "https://gacetamedica.com/profesion/mir-2027-radiografia-escenario-enfrentaran-futuros-residentes/",
+      "timestamp": 1797264859,
+      "fecha": "14/12 17:14"
+    },
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "\"El ciberataque a la ONT no ha influido en los operativos de donación y trasplante\"",
+      "resumen": "Trasplantes carmentorrente Lun, 14/12/2026 - 17:14 Ciberseguridad Beatriz Domínguez-Gil , directora general de la Organización Nacional de Trasplantes ( ONT ), se ha pronunciado de nuevo sobre el ciberataque sufrido por la entidad el…",
+      "enlace": "https://www.diariomedico.com/medicina/trasplantes/ciberataque-ont-influido-operativos-donacion-trasplante.html",
+      "timestamp": 1797264844,
+      "fecha": "14/12 17:14"
+    },
+    {
+      "medio": "ConSalud",
+      "ambito": "prensa",
+      "area": "Respiratorio",
+      "titulo": "profesionales | La innovación en salud respiratoria abre una nueva etapa para mejorar la atención y la calidad de vida",
+      "resumen": "profesionales: La innovación en salud respiratoria abre una nueva etapa para mejorar la atención y la calidad de vida",
+      "enlace": "https://www.consalud.es/profesionales/la-innovacion-en-salud-respiratoria-abre-una-nueva-etapa-para-mejorar-la-atencion-y-la-calidad-de-vida.html",
+      "timestamp": 1797264765,
+      "fecha": "14/12 17:12"
+    },
+    {
+      "medio": "ConSalud",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "extremadura | Extremadura invierte casi 300.000 euros en reformar el Centro de Investigación Clínica del Área de Salud de Badajoz",
+      "resumen": "extremadura: Extremadura invierte casi 300.000 euros en reformar el Centro de Investigación Clínica del Área de Salud de Badajoz",
+      "enlace": "https://www.consalud.es/autonomias/extremadura/extremadura-invierte-casi-300000-euros-en-reformar-el-centro-de-investigacion-clinica-del-area-de-salud-de-badajoz.html",
+      "timestamp": 1797264692,
+      "fecha": "14/12 17:11"
+    },
+    {
+      "medio": "ConSalud",
+      "ambito": "prensa",
+      "area": "Infecciosas y Vacunas",
+      "titulo": "industria | La UE pone en marcha el prospecto electrónico de medicamentos con las vacunas autorizadas por vía centralizada",
+      "resumen": "industria: La UE pone en marcha el prospecto electrónico de medicamentos con las vacunas autorizadas por vía centralizada",
+      "enlace": "https://www.consalud.es/industria/la-ue-pone-en-marcha-el-prospecto-electronico-de-medicamentos-con-las-vacunas-autorizadas-por-via-centralizada.html",
+      "timestamp": 1797263076,
+      "fecha": "14/12 16:44"
+    },
+    {
+      "medio": "Gaceta Médica",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "El ciberataque a la ONT no afecta a la actividad de donación y trasplante: 78 intervenciones durante el fin de semana",
+      "resumen": "La directora general de la Organización Nacional de Trasplantes, Beatriz Domínguez-Gil, confirma que se han gestionado 34 procesos de donación entre el viernes y el domingo, aunque todavía se desconoce el alcance del incidente de seguridad",
+      "enlace": "https://gacetamedica.com/politica/ciberataque-ont-actividad-donacion-trasplantes/",
+      "timestamp": 1797262582,
+      "fecha": "14/12 16:36"
+    },
+    {
+      "medio": "ConSalud",
+      "ambito": "prensa",
+      "area": "Infecciosas y Vacunas",
+      "titulo": "industria | Tres Unidades del ISCIII, designadas Laboratorio Europeo de Referencia en Salud Pública para enfermedades bacterianas",
+      "resumen": "industria: Tres Unidades del ISCIII, designadas Laboratorio Europeo de Referencia en Salud Pública para enfermedades bacterianas",
+      "enlace": "https://www.consalud.es/industria/tres-unidades-del-isciii-designadas-laboratorio-europeo-de-referencia-en-salud-publica-para-enfermedades-por-bacterias.html",
+      "timestamp": 1797262470,
+      "fecha": "14/12 16:34"
+    },
+    {
+      "medio": "ConSalud",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "canarias | Canarias desactiva la emergencia sanitaria en El Hierro",
+      "resumen": "canarias: Canarias desactiva la emergencia sanitaria en El Hierro",
+      "enlace": "https://www.consalud.es/autonomias/canarias/canarias-desactiva-la-emergencia-sanitaria-en-el-hierro.html",
+      "timestamp": 1797262287,
+      "fecha": "14/12 16:31"
+    },
+    {
+      "medio": "ConSalud",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "murcia | Murcia anuncia una convocatoria de ayudas a la investigación biosanitaria con más de 1,3 millones de euros",
+      "resumen": "murcia: Murcia anuncia una convocatoria de ayudas a la investigación biosanitaria con más de 1,3 millones de euros",
+      "enlace": "https://www.consalud.es/autonomias/murcia/murcia-anuncia-una-convocatoria-de-ayudas-a-la-investigacion-biosanitaria-con-mas-de-13-millones-de-euros.html",
+      "timestamp": 1797262109,
+      "fecha": "14/12 16:28"
+    },
+    {
+      "medio": "Gaceta Médica",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Estas son las CCAA que toman la delantera para frenar el aumento de agresiones a sanitarios",
+      "resumen": "Andalucía, Galicia, la Comunidad Valenciana y Murcia aprueban leyes con sanciones de hasta 60.000 euros, vías administrativas directas y medidas de protección frente al ciberacoso y las agresiones físicas",
+      "enlace": "https://gacetamedica.com/profesion/agresiones-sanitarios-ccaa-toman-delantera-aumento-casos/",
+      "timestamp": 1797261910,
+      "fecha": "14/12 16:25"
+    },
+    {
+      "medio": "El Global",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "El COF de Ceuta, Colegiado de Honor de Toledo por su labor durante la crisis migratoria",
+      "resumen": "El reconocimiento se entregó durante la celebración del Día de la Patrona del COF de Toledo que también distinguió a nueve farmacéuticos por su trayectoria y a otros diez por sus 25 años de colegiación",
+      "enlace": "https://elglobalfarma.com/farmacia/cof-ceuta-colegiad-honor-toledo/",
+      "timestamp": 1797261396,
+      "fecha": "14/12 16:16"
+    },
+    {
+      "medio": "El Global",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Montserrat celebra la Ley de Medicamentos Críticos: «Europa no puede depender de lo que ocurra fuera»",
+      "resumen": "La eurodiputada reivindica, en declaraciones a El Global Farma, el papel de la nueva normativa y del paquete farmacéutico para reforzar la autonomía sanitaria europea e impulsar una industria farmacéutica made in Europe",
+      "enlace": "https://elglobalfarma.com/politica/montserrat-ley-medicamentos-criticos/",
+      "timestamp": 1797261278,
+      "fecha": "14/12 16:14"
+    },
+    {
+      "medio": "Gaceta Médica",
+      "ambito": "prensa",
+      "area": "Oncología y Hemato",
+      "titulo": "Talquetamab en combinación con teclistamab muestra un beneficio al año del 89% en SLP y del 91% en SG frente al tratamiento de referencia en mieloma múltiple",
+      "resumen": "Johnson & Johnson ha presentado estos datos en una comunicación oral y en el programa de prensa del Congreso anual de la Sociedad Americana de Hematología, ASH 2026",
+      "enlace": "https://gacetamedica.com/investigacion/talquetamab-teclistamab-beneficio-slp-sg-tratamiento-referencia-mieloma-multiple/",
+      "timestamp": 1797261176,
+      "fecha": "14/12 16:12"
+    },
+    {
+      "medio": "ConSalud",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "industria | Sanidad reduce en 79 días los tiempos de financiación de fármacos innovadores",
+      "resumen": "industria: Sanidad reduce en 79 días los tiempos de financiación de fármacos innovadores",
+      "enlace": "https://www.consalud.es/industria/sanidad-reduce-en-79-dias-los-tiempos-de-financiacion-de-farmacos-innovadores.html",
+      "timestamp": 1797260247,
+      "fecha": "14/12 15:57"
+    },
+    {
+      "medio": "ConSalud",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "galicia | Galicia aprueba una oferta de empleo con 1.647 nuevas plazas para el Sergas",
+      "resumen": "galicia: Galicia aprueba una oferta de empleo con 1.647 nuevas plazas para el Sergas",
+      "enlace": "https://www.consalud.es/autonomias/galicia/galicia-aprueba-una-oferta-de-empleo-con-1647-nuevas-plazas-para-el-sergas.html",
+      "timestamp": 1797260231,
+      "fecha": "14/12 15:57"
+    },
+    {
+      "medio": "Gaceta Médica",
+      "ambito": "prensa",
+      "area": "Inmunología y Reuma",
+      "titulo": "La COVID-19 casi duplica el riesgo de desarrollar enfermedades reumáticas autoinmunes durante el año posterior a la infección",
+      "resumen": "Un estudio realizado con más de 1,5 millones de personas identifica un aumento de los casos de artritis reumatoide, síndrome de Sjögren y vasculitis, aunque el riesgo absoluto sigue siendo bajo",
+      "enlace": "https://gacetamedica.com/investigacion/covid-19-duplica-riesgo-desarrollar-enfermedades-reumaticas-autoinmunes-ano-posterior-infeccion/",
+      "timestamp": 1797259042,
+      "fecha": "14/12 15:37"
+    },
     {
       "medio": "El Global",
       "ambito": "prensa",
@@ -104,16 +314,6 @@
       "fecha": "14/12 12:40"
     },
     {
-      "medio": "ConSalud",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "enfermería | Casi 200 proyectos se presentan a los VI Premios de Investigación del Consejo General de Enfermería",
-      "resumen": "enfermería: Casi 200 proyectos se presentan a los VI Premios de Investigación del Consejo General de Enfermería",
-      "enlace": "https://www.consalud.es/profesionales/enfermeria/casi-200-proyectos-se-presentan-a-los-vi-premios-de-investigacion-del-consejo-general-de-enfermeria.html",
-      "timestamp": 1797248140,
-      "fecha": "14/12 12:35"
-    },
-    {
       "medio": "Gaceta Médica",
       "ambito": "prensa",
       "area": "Oncología y Hemato",
@@ -132,16 +332,6 @@
       "enlace": "https://www.agenciasinc.es/Noticias/controlar-un-material-con-luz-nanoestrellas-de-oro-para-la-electronica-del-futuro",
       "timestamp": 1797247684,
       "fecha": "14/12 12:28"
-    },
-    {
-      "medio": "ConSalud",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "pacientes | La importancia de estudiar los nódulos tiroideos: tan solo el 5% suele ser maligno y no siempre suponen una operación",
-      "resumen": "pacientes: La importancia de estudiar los nódulos tiroideos: tan solo el 5% suele ser maligno y no siempre suponen una operación",
-      "enlace": "https://www.consalud.es/pacientes/la-importancia-de-estudiar-los-nodulos-tiroideos-tan-solo-el-5-suele-ser-maligno-y-no-siempre-supone-una-operacion.html",
-      "timestamp": 1797247509,
-      "fecha": "14/12 12:25"
     },
     {
       "medio": "Gaceta Médica",
@@ -174,16 +364,6 @@
       "fecha": "14/12 12:14"
     },
     {
-      "medio": "ConSalud",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "política | María Neira confía en la reincorporación de Estados Unidos y Argentina a la OMS",
-      "resumen": "política: María Neira confía en la reincorporación de Estados Unidos y Argentina a la OMS",
-      "enlace": "https://www.consalud.es/politica/maria-neira-confia-en-la-reincorporacion-de-estados-unidos-y-argentina-a-la-oms.html",
-      "timestamp": 1797246697,
-      "fecha": "14/12 12:11"
-    },
-    {
       "medio": "El Global",
       "ambito": "prensa",
       "area": "Otros / Gestión",
@@ -192,26 +372,6 @@
       "enlace": "https://elglobalfarma.com/farmacia/convenio-farmacia-fecha-firma/",
       "timestamp": 1797246619,
       "fecha": "14/12 12:10"
-    },
-    {
-      "medio": "ConSalud",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "la rioja | La Rioja reconoce la labor de su Colegio de Farmacéuticos por acercar la atención y el uso seguro de medicamentos",
-      "resumen": "la rioja: La Rioja reconoce la labor de su Colegio de Farmacéuticos por acercar la atención y el uso seguro de medicamentos",
-      "enlace": "https://www.consalud.es/autonomias/la-rioja/la-rioja-reconoce-la-labor-de-su-colegio-de-farmaceuticos-por-acercar-la-atencion-y-el-uso-seguro-de-medicamentos.html",
-      "timestamp": 1797246603,
-      "fecha": "14/12 12:10"
-    },
-    {
-      "medio": "Gaceta Médica",
-      "ambito": "prensa",
-      "area": "Neurología",
-      "titulo": "Identifican alteraciones metabólicas y una reducción de bacterias intestinales beneficiosas en pacientes con enfermedad de Wilson",
-      "resumen": "Esta enfermedad rara se caracteriza por la acumulación de cobre, principalmente en el hígado y el cerebro, y causa daños hepáticos, neurológicos y psiquiátricos",
-      "enlace": "https://gacetamedica.com/investigacion/alteraciones-metabolicas-reduccion-bacterias-pacientes-enfermedad-wilson-rara-incliva/",
-      "timestamp": 1797246531,
-      "fecha": "14/12 12:08"
     },
     {
       "medio": "Diariofarma",
@@ -224,16 +384,6 @@
       "fecha": "14/12 12:01"
     },
     {
-      "medio": "Gaceta Médica",
-      "ambito": "prensa",
-      "area": "Cardiología",
-      "titulo": "El Hospital La Fe sustituye por primera vez una válvula mitral sin cirugía a corazón abierto",
-      "resumen": "El equipo de Hemodinámica sustituye con éxito la válvula mitral a través de un acceso por la ingle en un paciente de alto riesgo, que recibió el alta a las 48 horas",
-      "enlace": "https://gacetamedica.com/profesion/la-fe-sustituye-primera-vez-valvula-mitral-sin-cirugia/",
-      "timestamp": 1797246038,
-      "fecha": "14/12 12:00"
-    },
-    {
       "medio": "EMA",
       "ambito": "regulacion",
       "area": "Infecciosas y Vacunas",
@@ -242,16 +392,6 @@
       "enlace": "https://www.ema.europa.eu/en/news/electronic-product-information-epi-goes-live-submissions-start-vaccines",
       "timestamp": 1797246000,
       "fecha": "14/12 12:00"
-    },
-    {
-      "medio": "Gaceta Médica",
-      "ambito": "prensa",
-      "area": "Infecciosas y Vacunas",
-      "titulo": "Un estudio analiza la efectividad de la vacuna de la gripe en Inglaterra durante el inicio de la temporada 2026/2027: estas son las claves",
-      "resumen": "José Antonio Navarro, consultor honorario del Área de Vacunas del Ministerio de Sanidad, analiza estos datos y señala que \"todavía es bastante prematuro decir exactamente cuál va a ser el resultado final\"",
-      "enlace": "https://gacetamedica.com/investigacion/estudio-efectividad-vacuna-gripe-temporada-2026-2027-claves/",
-      "timestamp": 1797245372,
-      "fecha": "14/12 11:49"
     },
     {
       "medio": "El Global",
@@ -264,36 +404,6 @@
       "fecha": "14/12 11:49"
     },
     {
-      "medio": "ConSalud",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "pacientes | El impacto de El Niño lleva a Perú a declarar emergencia sanitaria a nivel nacional por 90 días",
-      "resumen": "pacientes: El impacto de El Niño lleva a Perú a declarar emergencia sanitaria a nivel nacional por 90 días",
-      "enlace": "https://www.consalud.es/pacientes/el-impacto-de-el-nino-lleva-a-peru-a-declarar-emergencia-sanitaria-a-nivel-nacional-por-90-dias.html",
-      "timestamp": 1797245339,
-      "fecha": "14/12 11:48"
-    },
-    {
-      "medio": "ConSalud",
-      "ambito": "prensa",
-      "area": "Infecciosas y Vacunas",
-      "titulo": "aragón | Aragón abre la vacunación contra la gripe a toda la población: dónde y cuándo vacunarse sin cita",
-      "resumen": "aragón: Aragón abre la vacunación contra la gripe a toda la población: dónde y cuándo vacunarse sin cita",
-      "enlace": "https://www.consalud.es/autonomias/aragon/aragon-abre-la-vacunacion-contra-la-gripe-a-toda-la-poblacion-donde-y-cuando-vacunarse-sin-cita.html",
-      "timestamp": 1797245257,
-      "fecha": "14/12 11:47"
-    },
-    {
-      "medio": "Gaceta Médica",
-      "ambito": "prensa",
-      "area": "Respiratorio",
-      "titulo": "CSIF denuncia un «colapso» en las urgencias por la falta de personal y el aumento de casos de gripe",
-      "resumen": "La incidencia de infecciones respiratorias supera el umbral epidémico mientras los sindicatos denuncian la pérdida de más de 45.400 empleos sanitarios desde el verano y exigen planes de refuerzo inmediatos a las comunidades autónomas",
-      "enlace": "https://gacetamedica.com/profesion/csif-colapso-urgencias-falta-personal-aumento-gripe/",
-      "timestamp": 1797245185,
-      "fecha": "14/12 11:46"
-    },
-    {
       "medio": "Diario Médico",
       "ambito": "prensa",
       "area": "Otros / Gestión",
@@ -302,26 +412,6 @@
       "enlace": "https://www.diariomedico.com/farmacia/politica/sanidad-recorta-79-dias-acceso-medicamentos-innovadores.html",
       "timestamp": 1797244879,
       "fecha": "14/12 11:41"
-    },
-    {
-      "medio": "ConSalud",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "profesionales | SEDISA reclama abandonar la \"gestión de apagar fuegos\" y actualizar el marco legal sanitario en su Hoja de Ruta 2027",
-      "resumen": "profesionales: SEDISA reclama abandonar la \"gestión de apagar fuegos\" y actualizar el marco legal sanitario en su Hoja de Ruta 2027",
-      "enlace": "https://www.consalud.es/profesionales/sedisa-reclama-abandonar-la-gestion-de-apagar-fuegos-y-actualizar-el-marco-legal-sanitario-en-su-hoja-de-ruta-2027.html",
-      "timestamp": 1797244774,
-      "fecha": "14/12 11:39"
-    },
-    {
-      "medio": "ConSalud",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "avances | Las transfusiones mensuales reducen casi a la mitad los ingresos en adultos con anemia falciforme de alto riesgo",
-      "resumen": "avances: Las transfusiones mensuales reducen casi a la mitad los ingresos en adultos con anemia falciforme de alto riesgo",
-      "enlace": "https://www.consalud.es/pacientes/pacientes-avances/las-transfusiones-mensuales-reducen-casi-a-la-mitad-los-ingresos-en-adultos-con-anemia-falciforme-de-alto-riesgo.html",
-      "timestamp": 1797244623,
-      "fecha": "14/12 11:37"
     },
     {
       "medio": "Diariofarma",
@@ -334,16 +424,6 @@
       "fecha": "14/12 11:33"
     },
     {
-      "medio": "ConSalud",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "baleares | Baleares examina a 2.500 aspirantes para optar a sus 641 plazas del TCAE",
-      "resumen": "baleares: Baleares examina a 2.500 aspirantes para optar a sus 641 plazas del TCAE",
-      "enlace": "https://www.consalud.es/autonomias/baleares/baleares-examina-a-2500-aspirantes-para-optar-a-sus-641-plazas-del-tcae.html",
-      "timestamp": 1797244232,
-      "fecha": "14/12 11:30"
-    },
-    {
       "medio": "El Global",
       "ambito": "prensa",
       "area": "Otros / Gestión",
@@ -351,16 +431,6 @@
       "resumen": "El presidente de la Junta de Andalucía, Juanma Moreno, presidió el acto institucional de inauguración de las instalaciones",
       "enlace": "https://elglobalfarma.com/farmacia/bidafarma-centro-distribucion-servicio-farmacia-sevilla/",
       "timestamp": 1797244135,
-      "fecha": "14/12 11:28"
-    },
-    {
-      "medio": "ConSalud",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "cataluña | Avance de los hospitales catalanes hacia la sanidad híbrida: transformar el modelo asistencial y optimizar los recursos sanitarios",
-      "resumen": "cataluña: Avance de los hospitales catalanes hacia la sanidad híbrida: transformar el modelo asistencial y optimizar los recursos sanitarios",
-      "enlace": "https://www.consalud.es/autonomias/cataluna/avance-de-los-hospitales-catalanes-hacia-la-sanidad-hibrida-transformar-el-modelo-asistencial-y-optimizar-los-recursos-sanitarios.html",
-      "timestamp": 1797244131,
       "fecha": "14/12 11:28"
     },
     {
@@ -372,56 +442,6 @@
       "enlace": "https://diariofarma.com/2026/12/14/la-ema-elige-el-miercoles-a-su-proximo-director-con-lamas-como-posible-candidata",
       "timestamp": 1797243675,
       "fecha": "14/12 11:21"
-    },
-    {
-      "medio": "El Global",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "La EFPIA pide una aplicación coordinada y pragmática de la Ley de Medicamentos Críticos",
-      "resumen": "La patronal europea reconoce el trabajo de la Comisión Europea, el Parlamento Europeo y el Consejo en la elaboración de un texto final que considera \"equilibrado\"",
-      "enlace": "https://elglobalfarma.com/industria/efpia-aplicacion-coordinada-pragmatica-ley-medicamentos-criticos/",
-      "timestamp": 1797243271,
-      "fecha": "14/12 11:14"
-    },
-    {
-      "medio": "Gaceta Médica",
-      "ambito": "prensa",
-      "area": "Oncología y Hemato",
-      "titulo": "Galicia se sitúa como referente europeo en detección del cáncer de próstata alcanzando un 80% de tumores clínicamente significativos",
-      "resumen": "La estrategia diagnóstica implementada consigue concentrar las pruebas en los casos de mayor riesgo y evitar intervenciones innecesarias",
-      "enlace": "https://gacetamedica.com/investigacion/galicia-referente-europeo-deteccion-cancer-prostata-tumores/",
-      "timestamp": 1797242878,
-      "fecha": "14/12 11:07"
-    },
-    {
-      "medio": "Gaceta Médica",
-      "ambito": "prensa",
-      "area": "Neurología",
-      "titulo": "Muere Pasqual Maragall: un legado de investigación, prevención y sensibilización frente al alzhéimer",
-      "resumen": "El expresidente de la Generalitat, que hizo público su diagnóstico en 2007, impulsó una fundación que ha destinado más de 93 millones de euros a investigación desde 2013",
-      "enlace": "https://gacetamedica.com/politica/muere-pasqual-maragall-legado-alzheimer/",
-      "timestamp": 1797242440,
-      "fecha": "14/12 11:00"
-    },
-    {
-      "medio": "El Global",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "El MICOF pone en valor la excelencia profesional, la investigación y la labor social en la celebración de su Patrona",
-      "resumen": "El Muy Ilustre Colegio Oficial de Farmacéuticos de Valencia (MICOF) ha rendido homenaje a 162 farmacéuticos que este año cumplen 25 y 50 años de colegiación",
-      "enlace": "https://elglobalfarma.com/farmacia/micof-excelencia-profesional-investigacion-labor-social-patrona/",
-      "timestamp": 1797242375,
-      "fecha": "14/12 10:59"
-    },
-    {
-      "medio": "El Global",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "El COF de Ciudad Real analiza las nuevas tendencias que marcarán el futuro de la dermofarmacia",
-      "resumen": "Impartido a unas 55 personas, la formación ha abordado las demandas de los consumidores, las oportunidades del mercado de la belleza y el valor del consejo farmacéutico",
-      "enlace": "https://elglobalfarma.com/farmacia/cof-ciudad-real-tendencias-marcaran-dermofarmacia/",
-      "timestamp": 1797241622,
-      "fecha": "14/12 10:47"
     },
     {
       "medio": "Diariofarma",
@@ -502,16 +522,6 @@
       "enlace": "https://diariofarma.com/2026/12/13/salud-reconoce-el-papel-asistencial-de-la-farmacia-riojana-y-sus-resultados-en-el-ambito-rural",
       "timestamp": 1797182623,
       "fecha": "13/12 18:23"
-    },
-    {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Oncología y Hemato",
-      "titulo": "\"En cáncer de páncreas cada pequeño avance suma, pero necesitamos inversión para continuar\"",
-      "resumen": "Oncología raquelserrano Dom, 13/12/2026 - 08:00 El desafío de Rocío García Carbonero \"Ya era hora\". Quizás sean las tres palabras con más emoción contenida que dice Rocío García Carbonero . Con ellas, la oncóloga se refiere al momento…",
-      "enlace": "https://www.diariomedico.com/medicina/oncologia/cancer-pancreas-pequeno-avance-suma-necesitamos-inversion-continuar.html",
-      "timestamp": 1797145200,
-      "fecha": "13/12 08:00"
     },
     {
       "medio": "FDA (EE.UU.)",
