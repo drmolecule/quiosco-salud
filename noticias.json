@@ -1,8 +1,38 @@
 {
-  "actualizado": "13/12/2026 19:31",
+  "actualizado": "14/12/2026 08:31",
   "fuentes_ok": 10,
   "total": 74,
   "noticias": [
+    {
+      "medio": "Agencia SINC",
+      "ambito": "prensa",
+      "area": "Respiratorio",
+      "titulo": "Una toxina prestada de las bacterias permite a los peces pulmonados cambiar su piel para salir del agua",
+      "resumen": "Estos peces africanos pasan el verano en tierra seca, gracias a una molécula inmunitaria reciclada de origen bacteriano que en un pasado evolutivo remoto pudo facilitar a nuestros ancestros acuáticos la conquista del medio terrestre.",
+      "enlace": "https://www.agenciasinc.es/Noticias/una-toxina-prestada-de-las-bacterias-permite-a-los-peces-pulmonados-cambiar-su-piel-para-salir-del-agua",
+      "timestamp": 1797231606,
+      "fecha": "14/12 08:00"
+    },
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Cardiología",
+      "titulo": "Baxdrostat y otros fármacos que llegan al rescate de la hipertensión de difícil control",
+      "resumen": "Cardiología naiarabrocal Lun, 14/12/2026 - 08:00 I+D Llega una nueva familia de fármacos para ampliar las opciones de tratamiento de la hipertensión arterial de difícil control. Baxdrostat ( Baxfendy ), un inhibidor selectivo de la…",
+      "enlace": "https://www.diariomedico.com/medicina/cardiologia/baxdrostat-farmacos-llegan-rescate-hipertension-dificil-control.html",
+      "timestamp": 1797231600,
+      "fecha": "14/12 08:00"
+    },
+    {
+      "medio": "Diariofarma",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Matute reclama una reforma del acceso a la innovación y del modelo de compra pública",
+      "resumen": "La consejera de Sanidad de Madrid aboga por facilitar el acceso a los medicamentos antes de la fijación de su precio, extender la compra por valor y recuperar la capacidad de coordinación del Ministerio de Sanidad con las comunidades…",
+      "enlace": "https://diariofarma.com/2026/12/13/matute-reclama-una-reforma-del-acceso-a-la-innovacion-y-del-modelo-de-compra-publica",
+      "timestamp": 1797195760,
+      "fecha": "13/12 22:02"
+    },
     {
       "medio": "Diariofarma",
       "ambito": "prensa",
@@ -67,16 +97,6 @@
       "medio": "Diario Médico",
       "ambito": "prensa",
       "area": "Otros / Gestión",
-      "titulo": "La castración, un modelo para investigar la longevidad",
-      "resumen": "Investigación mariasanchezmonge Dom, 13/12/2026 - 08:00 Viejos y nuevos estudios La investigación de tratamientos que fomenten la longevidad se plasma en ocasiones en propuestas interesantes, pero excesivamente radicales si se siguen al…",
-      "enlace": "https://www.diariomedico.com/medicina/investigacion/castracion-modelo-investigar-longevidad.html",
-      "timestamp": 1797145200,
-      "fecha": "13/12 08:00"
-    },
-    {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
       "titulo": "El reto de convertir los recursos sanitarios en una mejor atención al paciente",
       "resumen": "Opinión cristinareal Dom, 13/12/2026 - 08:00 Fundación IDIS España encara 2027 con cerca de 900.000 pacientes pendientes de una intervención quirúrgica en el Sistema Nacional de Salud (SNS) . Los últimos datos del Ministerio de Sanidad…",
       "enlace": "https://www.diariomedico.com/medicina/opinion/reto-convertir-recursos-sanitarios-mejor-atencion-paciente.html",
@@ -132,16 +152,6 @@
       "enlace": "https://diariofarma.com/2026/12/12/eucope-pide-que-la-ley-de-medicamentos-criticos-evite-el-uso-de-compras-para-bajar-precios",
       "timestamp": 1797074849,
       "fecha": "12/12 12:27"
-    },
-    {
-      "medio": "Diariofarma",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Galicia abre una consulta al mercado para personalizar la farmacoterapia en salud mental",
-      "resumen": "El Servicio Gallego de Salud busca soluciones basadas en biomarcadores, farmacocinética y farmacogenética para personalizar los tratamientos psicofarmacológicos. El proceso, abierto hasta el 11 de enero de 2027, precede a la futura…",
-      "enlace": "https://diariofarma.com/2026/12/12/galicia-abre-una-consulta-al-mercado-para-personalizar-la-farmacoterapia-en-salud-mental",
-      "timestamp": 1797074300,
-      "fecha": "12/12 12:18"
     },
     {
       "medio": "FDA (EE.UU.)",
@@ -572,16 +582,6 @@
       "enlace": "https://elglobalfarma.com/farmacia/autocuidado/grintuss-adult-aboca-jarabe-protege-mucosa-aliviar-tos-seca-productiva/",
       "timestamp": 1796917416,
       "fecha": "10/12 16:43"
-    },
-    {
-      "medio": "Agencia SINC",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "La I+D crece en España por encima de la media de la UE, pero se mantiene en el puesto 15",
-      "resumen": "Por sexto año consecutivo, nuestro país sitúa su crecimiento en investigación y desarrollo por encima de la media de la Unión Europea. España creció un 5,8 % el pasado año, aunque se mantiene muy por debajo de otros países del continente.",
-      "enlace": "https://www.agenciasinc.es/Noticias/la-i-d-crece-en-espana-por-encima-de-la-media-de-la-ue-pero-se-mantiene-en-el-puesto-15",
-      "timestamp": 1796900402,
-      "fecha": "10/12 12:00"
     },
     {
       "medio": "EMA",
