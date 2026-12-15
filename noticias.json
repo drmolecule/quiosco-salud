@@ -1,8 +1,138 @@
 {
-  "actualizado": "14/12/2026 19:30",
+  "actualizado": "15/12/2026 08:31",
   "fuentes_ok": 10,
-  "total": 76,
+  "total": 74,
   "noticias": [
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Una médica intenta impedir el acceso de administrativos de mutuas a datos clínicos. Y pierde",
+      "resumen": "Política y Normativa soledadvalle Mar, 15/12/2026 - 08:00 Sentencia Acostumbrados a escuchar, por activa y por pasiva, hablar de la especial protección de la que gozan los datos de salud de los pacientes, esta sentencia de la Sala de lo…",
+      "enlace": "https://www.diariomedico.com/medicina/politica/medica-impedir-acceso-administrativos-mutuas-datos-clinicos-pierde.html",
+      "timestamp": 1797318000,
+      "fecha": "15/12 08:00"
+    },
+    {
+      "medio": "ConSalud",
+      "ambito": "prensa",
+      "area": "Oncología y Hemato",
+      "titulo": "industria | Reino Unido apuesta por las terapias personalizadas contra el cáncer: nuevas reglas para acelerar su llegada",
+      "resumen": "industria: Reino Unido apuesta por las terapias personalizadas contra el cáncer: nuevas reglas para acelerar su llegada",
+      "enlace": "https://www.consalud.es/industria/reino-unido-apuesta-por-las-terapias-personalizadas-contra-el-cancer-nuevas-reglas-para-acelerar-su-llegada.html",
+      "timestamp": 1797314402,
+      "fecha": "15/12 07:00"
+    },
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Oncología y Hemato",
+      "titulo": "La infertilidad masculina, posible marcador de riesgo a largo plazo",
+      "resumen": "Urología mariasanchezmonge Mar, 15/12/2026 - 01:05 Revisión de estudios Los hombres con infertilidad podrían tener un riesgo superior de desarrollar cáncer de testículo y de próstata , así como de padecer enfermedades cardiometabólicas,…",
+      "enlace": "https://www.diariomedico.com/medicina/urologia/infertilidad-masculina-posible-marcador-riesgo-plazo.html",
+      "timestamp": 1797293100,
+      "fecha": "15/12 01:05"
+    },
+    {
+      "medio": "Agencia SINC",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Las modas de salud más arriesgadas de 2026: péptidos, cremas de sebo o resonancias de cuerpo entero",
+      "resumen": "Un análisis publicado en el tradicional número navideño de la revista The BMJ pasa revista al creciente negocio del bienestar y advierte de que el 'marketing' sofisticado en redes sociales está superando a la evidencia científica en…",
+      "enlace": "https://www.agenciasinc.es/Noticias/las-modas-de-salud-mas-arriesgadas-de-2026-peptidos-cremas-de-sebo-o-resonancias-de-cuerpo-entero",
+      "timestamp": 1797291011,
+      "fecha": "15/12 00:30"
+    },
+    {
+      "medio": "ConSalud",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "pacientes | El embarazo, la menopausia y la disfunción eréctil entran en las nuevas pautas para detectar antes el riesgo cardíaco",
+      "resumen": "pacientes: El embarazo, la menopausia y la disfunción eréctil entran en las nuevas pautas para detectar antes el riesgo cardíaco",
+      "enlace": "https://www.consalud.es/pacientes/el-embarazo-la-menopausia-y-la-disfuncion-erectil-entran-en-las-nuevas-pautas-para-detectar-antes-el-riesgo-cardiaco.html",
+      "timestamp": 1797283801,
+      "fecha": "14/12 22:30"
+    },
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Oncología y Hemato",
+      "titulo": "Leucemia: ¿cómo y por qué el riesgo estándar puede convertirse en riesgo real de recaída?",
+      "resumen": "Hematología y Hemoterapia raquelserrano Lun, 14/12/2026 - 21:45 ASH 2026 Los resultados de un estudio liderado desde el Instituto Vall d´Hebron de Oncología (VHIO ) y que se presentan en el congreso de la Sociedad Americana de Hematología…",
+      "enlace": "https://www.diariomedico.com/medicina/hematologia/leucemia-riesgo-estandar-convertirse-riesgo-real-recaida.html",
+      "timestamp": 1797281100,
+      "fecha": "14/12 21:45"
+    },
+    {
+      "medio": "Diariofarma",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Neira reivindica su solvencia técnica para reforzar la autoridad científica de la OMS",
+      "resumen": "La candidata española a dirigir la Organización Mundial de la Salud reivindica su experiencia, integridad, competencia técnica y capacidad para movilizar a la comunidad científica como avales para recuperar el prestigio de la organización…",
+      "enlace": "https://diariofarma.com/2026/12/14/neira-reivindica-su-solvencia-tecnica-para-reforzar-la-autoridad-cientifica-de-la-oms",
+      "timestamp": 1797280890,
+      "fecha": "14/12 21:41"
+    },
+    {
+      "medio": "Diariofarma",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "La UE empieza a definir cómo exigir a la industria que comercialice sus medicamentos",
+      "resumen": "El Comité Farmacéutico europeo aborda la aplicación del artículo 59 de la nueva directiva del medicamento, incluida la posibilidad de anticiparla a diciembre de 2027 y establecer procedimientos normalizados para los requerimientos a la…",
+      "enlace": "https://diariofarma.com/2026/12/14/la-ue-empieza-a-definir-como-exigir-a-la-industria-que-comercialice-sus-medicamentos",
+      "timestamp": 1797278646,
+      "fecha": "14/12 21:04"
+    },
+    {
+      "medio": "Diariofarma",
+      "ambito": "prensa",
+      "area": "Infecciosas y Vacunas",
+      "titulo": "España perfila el modelo de suscripción para la financiación de antimicrobianos europeo",
+      "resumen": "El grupo de trabajo del Comité Farmacéutico europeo copresidido por España y la Comisión plantea tres fórmulas de remuneración de antimicrobianos, mientras Bruselas y la EMA avanzan en la definición de los requisitos para conceder bonos…",
+      "enlace": "https://diariofarma.com/2026/12/14/espana-perfila-el-modelo-de-suscripcion-para-la-financiacion-de-antimicrobianos-europeo",
+      "timestamp": 1797277658,
+      "fecha": "14/12 20:47"
+    },
+    {
+      "medio": "Diariofarma",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "El Cacof expone el rol de la farmacia andaluza en la red libre de humo y su servicio en el cese",
+      "resumen": "El Consejo Andaluz participa en el encuentro de formadores del plan contra el tabaquismo en Granada, donde repasó la labor de la farmacia en la red libre de humo, el servicio AxónTabako y el balance de 643 adhesiones registrado durante…",
+      "enlace": "https://diariofarma.com/2026/12/14/el-cacof-expone-el-rol-de-la-farmacia-andaluza-en-la-red-libre-de-humo-y-su-servicio-en-el-cese",
+      "timestamp": 1797275888,
+      "fecha": "14/12 20:18"
+    },
+    {
+      "medio": "Diariofarma",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Europa adopta el Reglamento de Medicamentos Críticos para frenar la escasez de fármacos",
+      "resumen": "La adopción del Reglamento de Medicamentos Críticos por el Consejo de la UE busca paliar la escasez de medicamentos esenciales mediante producción europea y compras conjuntas, en un contexto en el que distintos agentes del sector piden…",
+      "enlace": "https://diariofarma.com/2026/12/14/la-ue-adopta-el-reglamento-de-medicamentos-criticos-para-frenar-la-escasez-de-farmacos",
+      "timestamp": 1797275150,
+      "fecha": "14/12 20:05"
+    },
+    {
+      "medio": "Diariofarma",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Galicia aprueba el concierto con farmacias y abre paso al fin del cupón precinto",
+      "resumen": "El acuerdo entre el Servicio Gallego de Salud y las oficinas de farmacia fija una vigencia inicial de dos años prorrogables hasta cuatro años más, impulsa los servicios profesionales, flexibiliza el acceso a los sistemas personalizados de…",
+      "enlace": "https://diariofarma.com/2026/12/14/galicia-aprueba-el-concierto-del-sergas-con-farmacias-y-abre-paso-al-identificador-unico",
+      "timestamp": 1797275068,
+      "fecha": "14/12 20:04"
+    },
+    {
+      "medio": "Diariofarma",
+      "ambito": "prensa",
+      "area": "Enf. Raras",
+      "titulo": "La Eurocámara apoya el reglamento sobre EE.RR. y exige más esfuerzo a la Comisión",
+      "resumen": "El Pleno del Parlamento Europeo respalda la iniciativa de reglamento sobre enfermedades raras defendida por Nicolás González Casares, que se votará este martes y centra el foco en el cribado neonatal, los plazos diagnósticos y el acceso a…",
+      "enlace": "https://diariofarma.com/2026/12/14/la-eurocamara-apoya-el-reglamento-sobre-ee-rr-y-exige-mas-esfuerzo-a-la-comision",
+      "timestamp": 1797274906,
+      "fecha": "14/12 20:01"
+    },
     {
       "medio": "ConSalud",
       "ambito": "prensa",
@@ -61,16 +191,6 @@
       "resumen": "Ante la próxima cita del 23 de enero, el desglose oficial del Ministerio de Sanidad y los datos de adjudicación confirman un aumento de la competitividad, la solidez de las facultades públicas españolas y cambios significativos en la…",
       "enlace": "https://gacetamedica.com/profesion/mir-2027-radiografia-escenario-enfrentaran-futuros-residentes/",
       "timestamp": 1797264859,
-      "fecha": "14/12 17:14"
-    },
-    {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "\"El ciberataque a la ONT no ha influido en los operativos de donación y trasplante\"",
-      "resumen": "Trasplantes carmentorrente Lun, 14/12/2026 - 17:14 Ciberseguridad Beatriz Domínguez-Gil , directora general de la Organización Nacional de Trasplantes ( ONT ), se ha pronunciado de nuevo sobre el ciberataque sufrido por la entidad el…",
-      "enlace": "https://www.diariomedico.com/medicina/trasplantes/ciberataque-ont-influido-operativos-donacion-trasplante.html",
-      "timestamp": 1797264844,
       "fecha": "14/12 17:14"
     },
     {
@@ -184,26 +304,6 @@
       "fecha": "14/12 16:12"
     },
     {
-      "medio": "ConSalud",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "industria | Sanidad reduce en 79 días los tiempos de financiación de fármacos innovadores",
-      "resumen": "industria: Sanidad reduce en 79 días los tiempos de financiación de fármacos innovadores",
-      "enlace": "https://www.consalud.es/industria/sanidad-reduce-en-79-dias-los-tiempos-de-financiacion-de-farmacos-innovadores.html",
-      "timestamp": 1797260247,
-      "fecha": "14/12 15:57"
-    },
-    {
-      "medio": "ConSalud",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "galicia | Galicia aprueba una oferta de empleo con 1.647 nuevas plazas para el Sergas",
-      "resumen": "galicia: Galicia aprueba una oferta de empleo con 1.647 nuevas plazas para el Sergas",
-      "enlace": "https://www.consalud.es/autonomias/galicia/galicia-aprueba-una-oferta-de-empleo-con-1647-nuevas-plazas-para-el-sergas.html",
-      "timestamp": 1797260231,
-      "fecha": "14/12 15:57"
-    },
-    {
       "medio": "Gaceta Médica",
       "ambito": "prensa",
       "area": "Inmunología y Reuma",
@@ -252,16 +352,6 @@
       "enlace": "https://elglobalfarma.com/industria/claves-cinfa-cuidar-alimentacion-ninos-ninas-navidad/",
       "timestamp": 1797250186,
       "fecha": "14/12 13:09"
-    },
-    {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "7 de cada 10 pacientes con vértigo posicional reciben fármacos que las guías desaconsejan",
-      "resumen": "Otorrinolaringología carmenfernandez Lun, 14/12/2026 - 13:06 Evaluación En personas adultas con vértigo posicional paroxístico benigno (VPPB) se desaconseja el uso rutinario de fármacos antivertiginosos , según la recomendación…",
-      "enlace": "https://www.diariomedico.com/medicina/otorrinolaringologia/7-10-pacientes-vertigo-posicional-reciben-farmacos-guias-desaconsejan.html",
-      "timestamp": 1797249970,
-      "fecha": "14/12 13:06"
     },
     {
       "medio": "Gaceta Médica",
@@ -404,26 +494,6 @@
       "fecha": "14/12 11:49"
     },
     {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Sanidad recorta 79 días el acceso a medicamentos innovadores",
-      "resumen": "Política y Normativa Lucía de Mingo Lun, 14/12/2026 - 11:41 Análisis El Ministerio de Sanidad ha publicado el cuarto informe sobre la financiación de medicamentos innovadores en España. El documento analiza los medicamentos autorizados…",
-      "enlace": "https://www.diariomedico.com/farmacia/politica/sanidad-recorta-79-dias-acceso-medicamentos-innovadores.html",
-      "timestamp": 1797244879,
-      "fecha": "14/12 11:41"
-    },
-    {
-      "medio": "Diariofarma",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "El máster en Fabricación de Terapias Avanzadas de Andalucía forma a casi 300 alumnos",
-      "resumen": "Radytta, de la Fundación Progreso y Salud, y el Departamento de Histología de la Universidad de Granada abren la matrícula de la décima edición del máster en terapias avanzadas para el curso 2027-2028, tras formar a 277 alumnos en nueve…",
-      "enlace": "https://diariofarma.com/2026/12/14/el-master-en-fabricacion-de-medicamentos-de-terapias-avanzadas-de-andalucia-forma-a-casi-300-alumnos",
-      "timestamp": 1797244433,
-      "fecha": "14/12 11:33"
-    },
-    {
       "medio": "El Global",
       "ambito": "prensa",
       "area": "Otros / Gestión",
@@ -434,46 +504,6 @@
       "fecha": "14/12 11:28"
     },
     {
-      "medio": "Diariofarma",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "La EMA elige el miércoles a su próximo director con Lamas como posible candidata",
-      "resumen": "La elección del sucesor de Emer Cooke al frente de la EMA requerirá el respaldo de al menos 24 de los 35 miembros del Consejo en votación secreta,",
-      "enlace": "https://diariofarma.com/2026/12/14/la-ema-elige-el-miercoles-a-su-proximo-director-con-lamas-como-posible-candidata",
-      "timestamp": 1797243675,
-      "fecha": "14/12 11:21"
-    },
-    {
-      "medio": "Diariofarma",
-      "ambito": "prensa",
-      "area": "Neurología",
-      "titulo": "El legado de Maragall en alzhéimer: dos décadas de lucha y una fundación referente",
-      "resumen": "El expresidente de la Generalitat y exalcalde de Barcelona falleció en su domicilio tras convivir casi dos décadas con el alzhéimer. Su diagnóstico en 2007 impulsó la creación de la fundación de su mismo nombre, referente en detección…",
-      "enlace": "https://diariofarma.com/2026/12/14/el-legado-de-maragall-en-alzheimer-dos-decadas-de-lucha-y-una-fundacion-referente",
-      "timestamp": 1797241566,
-      "fecha": "14/12 10:46"
-    },
-    {
-      "medio": "Diariofarma",
-      "ambito": "prensa",
-      "area": "Oncología y Hemato",
-      "titulo": "Cómo rebajar ingresos evitables a través de la integración de farmacogenética en oncogeriatría",
-      "resumen": "El Hospital del Mar impulsa un estudio multidisciplinar en 130 mayores con cáncer colorrectal y polifarmacia que integra el perfil farmacogenético en la revisión de su medicación crónica para reducir acontecimientos adversos, visitas a…",
-      "enlace": "https://diariofarma.com/2026/12/14/como-rebajar-ingresos-evitables-a-traves-de-la-integracion-de-farmacogenetica-en-oncogeriatria",
-      "timestamp": 1797236546,
-      "fecha": "14/12 09:22"
-    },
-    {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Un 'amor laboral' a prueba de gobiernos: Pastor y García tienden la mano a María Neira",
-      "resumen": "Política y Normativa Lucía de Mingo Lun, 14/12/2026 - 09:12 En busca del nuevo director de la OMS \"Es un gusto presumir de ti esta mañana, es un gusto hablar de ti. Ya lo he hecho en foros internacionales, Bruselas, Ginebra... Donde haya…",
-      "enlace": "https://www.diariomedico.com/medicina/politica/amor-laboral-prueba-gobiernos-pastor-garcia-tienden-mano-maria-neira.html",
-      "timestamp": 1797235924,
-      "fecha": "14/12 09:12"
-    },
-    {
       "medio": "Agencia SINC",
       "ambito": "prensa",
       "area": "Respiratorio",
@@ -482,46 +512,6 @@
       "enlace": "https://www.agenciasinc.es/Noticias/una-toxina-prestada-de-las-bacterias-permite-a-los-peces-pulmonados-cambiar-su-piel-para-salir-del-agua",
       "timestamp": 1797231606,
       "fecha": "14/12 08:00"
-    },
-    {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Cardiología",
-      "titulo": "Baxdrostat y otros fármacos que llegan al rescate de la hipertensión de difícil control",
-      "resumen": "Cardiología naiarabrocal Lun, 14/12/2026 - 08:00 I+D Llega una nueva familia de fármacos para ampliar las opciones de tratamiento de la hipertensión arterial de difícil control. Baxdrostat ( Baxfendy ), un inhibidor selectivo de la…",
-      "enlace": "https://www.diariomedico.com/medicina/cardiologia/baxdrostat-farmacos-llegan-rescate-hipertension-dificil-control.html",
-      "timestamp": 1797231600,
-      "fecha": "14/12 08:00"
-    },
-    {
-      "medio": "Diariofarma",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Matute reclama una reforma del acceso a la innovación y del modelo de compra pública",
-      "resumen": "La consejera de Sanidad de Madrid aboga por facilitar el acceso a los medicamentos antes de la fijación de su precio, extender la compra por valor y recuperar la capacidad de coordinación del Ministerio de Sanidad con las comunidades…",
-      "enlace": "https://diariofarma.com/2026/12/13/matute-reclama-una-reforma-del-acceso-a-la-innovacion-y-del-modelo-de-compra-publica",
-      "timestamp": 1797195760,
-      "fecha": "13/12 22:02"
-    },
-    {
-      "medio": "Diariofarma",
-      "ambito": "prensa",
-      "area": "Endocrino y Metab.",
-      "titulo": "La FDA lanza 29 guías para nuevos genéricos y actualiza criterios sobre péptidos GLP-1",
-      "resumen": "El organismo regulador estadounidense actualizó su marco técnico para medicamentos genéricos y varias orientaciones generales sobre bioequivalencia farmacocinética y tópica.",
-      "enlace": "https://diariofarma.com/2026/12/13/la-fda-lanza-29-guias-para-nuevos-genericos-y-actualiza-criterios-sobre-peptidos-glp-1",
-      "timestamp": 1797183704,
-      "fecha": "13/12 18:41"
-    },
-    {
-      "medio": "Diariofarma",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Salud reconoce el papel asistencial de la farmacia riojana y sus resultados en el ámbito rural",
-      "resumen": "El Gobierno de La Rioja respalda la aportación asistencial de los farmacéuticos, subrayando el impacto de las intervenciones en primaria y la continuidad del programa rural en el año 2027.",
-      "enlace": "https://diariofarma.com/2026/12/13/salud-reconoce-el-papel-asistencial-de-la-farmacia-riojana-y-sus-resultados-en-el-ambito-rural",
-      "timestamp": 1797182623,
-      "fecha": "13/12 18:23"
     },
     {
       "medio": "FDA (EE.UU.)",
@@ -602,16 +592,6 @@
       "enlace": "https://www.agenciasinc.es/Noticias/espana-alcanza-los-84-anos-de-esperanza-de-vida-un-maximo-historico",
       "timestamp": 1796982603,
       "fecha": "11/12 10:50"
-    },
-    {
-      "medio": "Agencia SINC",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "El lince ibérico es menos solitario de lo que se pensaba",
-      "resumen": "Nueve años de seguimiento mediante fototrampeo y análisis genéticos en los Montes de Toledo revelan que los encuentros entre ejemplares no son fruto del azar, sino que responden a patrones de parentesco, proximidad territorial y vínculos…",
-      "enlace": "https://www.agenciasinc.es/Noticias/el-lince-iberico-es-menos-solitario-de-lo-que-se-pensaba",
-      "timestamp": 1796981106,
-      "fecha": "11/12 10:25"
     },
     {
       "medio": "EMA",
