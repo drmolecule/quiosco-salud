@@ -1,8 +1,78 @@
 {
-  "actualizado": "15/12/2026 19:31",
+  "actualizado": "16/12/2026 08:30",
   "fuentes_ok": 10,
-  "total": 74,
+  "total": 75,
   "noticias": [
+    {
+      "medio": "Agencia SINC",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "‘Diplocaulus’, el anfibio con cabeza de bumerán que le servía para huir de sus depredadores",
+      "resumen": "El anfibio Diplocaulus siempre ha sido descrito como uno de los principales depredadores acuáticos del Pérmico, hace unos 290 millones de años. Sin embargo, un nuevo estudio revela que, en realidad, era presa: lejos de depredar a otros…",
+      "enlace": "https://www.agenciasinc.es/Noticias/diplocaulus-el-anfibio-con-cabeza-de-bumeran-que-le-servia-para-huir-de-sus-depredadores",
+      "timestamp": 1797404404,
+      "fecha": "16/12 08:00"
+    },
+    {
+      "medio": "Agencia SINC",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "¿Sirven para algo los test de microbiota?",
+      "resumen": "Hoy en día, las pruebas comerciales tienen escaso valor diagnóstico y no están validadas por un organismo oficial. Además, dejan entrever un problema de fondo y es que todavía carecemos de suficiente información como para saber lo que es…",
+      "enlace": "https://www.agenciasinc.es/Noticias/sirven-para-algo-los-test-de-microbiota",
+      "timestamp": 1797404403,
+      "fecha": "16/12 08:00"
+    },
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Cardiología",
+      "titulo": "¿Es posible lograr la remisión de la aterosclerosis silente?",
+      "resumen": "Cardiología mariasanchezmonge Mié, 16/12/2026 - 08:00 Con participación del CNIC El estudio React-Protect , impulsado por el Rigshospitalet de Dinamarca, el Centro Nacional de Investigaciones Cardiovasculares Carlos III (CNIC) y la…",
+      "enlace": "https://www.diariomedico.com/medicina/cardiologia/posible-lograr-remision-aterosclerosis-silente.html",
+      "timestamp": 1797404400,
+      "fecha": "16/12 08:00"
+    },
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Estos son los médicos con mejor reputación del SNS",
+      "resumen": "Profesión Rosalía Sierra Mié, 16/12/2026 - 08:00 12ª edición del Monitor de Merco Salud La mujer del César no solo debía ser honesta, también tenía que parecerlo. En la reputación médica, José María San Segundo , CEO de Merco, invierte…",
+      "enlace": "https://www.diariomedico.com/medicina/profesion/son-medicos-mejor-reputacion-sns.html",
+      "timestamp": 1797404400,
+      "fecha": "16/12 08:00"
+    },
+    {
+      "medio": "ConSalud",
+      "ambito": "prensa",
+      "area": "Infecciosas y Vacunas",
+      "titulo": "pacientes | Cribado sistemático y coordinación asistencial: claves para eliminar la hepatitis C en personas con trastorno mental grave",
+      "resumen": "pacientes: Cribado sistemático y coordinación asistencial: claves para eliminar la hepatitis C en personas con trastorno mental grave",
+      "enlace": "https://www.consalud.es/pacientes/cribado-sistematico-y-coordinacion-asistencial-claves-para-eliminar-la-hepatitis-c-en-personas-con-trastorno-mental-grave.html",
+      "timestamp": 1797400803,
+      "fecha": "16/12 07:00"
+    },
+    {
+      "medio": "ConSalud",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Cuestión de Ciencia | ¿Por qué vemos caras en los enchufes, las nubes y otros objetos?",
+      "resumen": "Cuestión de Ciencia: ¿Por qué vemos caras en los enchufes, las nubes y otros objetos?",
+      "enlace": "https://www.consalud.es/Especiales/cuestion-de-ciencia/por-que-vemos-caras-en-los-enchufes-las-nubes-y-otros-objetos.html",
+      "timestamp": 1797397202,
+      "fecha": "16/12 06:00"
+    },
+    {
+      "medio": "Diariofarma",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Vyvgart, en la polineuropatía desmielinizante inflamatoria crónica, disponible en España",
+      "resumen": "Se trata de la primera terapia dirigida con un nuevo mecanismo de acción aprobada para la CIDP en los últimos 30 años y está disponible desde 1 de diciembre de 2026 en el SNS",
+      "enlace": "https://diariofarma.com/2026/12/16/vyvgart-en-la-polineuropatia-desmielinizante-inflamatoria-cronica-disponible-en-espana",
+      "timestamp": 1797375600,
+      "fecha": "16/12 00:00"
+    },
     {
       "medio": "EMA",
       "ambito": "regulacion",
@@ -12,6 +82,46 @@
       "enlace": "https://www.ema.europa.eu/en/news/multi-agency-report-emphasises-need-sustained-action-antimicrobial-use-tackle-resistance",
       "timestamp": 1797372000,
       "fecha": "15/12 23:00"
+    },
+    {
+      "medio": "ConSalud",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "medicina | Los médicos de Atención Primaria han sufrido una pérdida de poder adquisitivo de hasta 22.300 euros desde la crisis",
+      "resumen": "medicina: Los médicos de Atención Primaria han sufrido una pérdida de poder adquisitivo de hasta 22.300 euros desde la crisis",
+      "enlace": "https://www.consalud.es/profesionales/medicina/los-medicos-de-atencion-primaria-han-sufrido-una-perdida-de-poder-adquisitivo-de-hasta-22300-euros-desde-la-crisis.html",
+      "timestamp": 1797370203,
+      "fecha": "15/12 22:30"
+    },
+    {
+      "medio": "ConSalud",
+      "ambito": "prensa",
+      "area": "Oncología y Hemato",
+      "titulo": "avances | La nanotecnología impulsa una nueva era contra el cáncer infantil: tratamientos más precisos para los tumores cerebrales",
+      "resumen": "avances: La nanotecnología impulsa una nueva era contra el cáncer infantil: tratamientos más precisos para los tumores cerebrales",
+      "enlace": "https://www.consalud.es/pacientes/pacientes-avances/la-nanotecnologia-impulsa-una-nueva-era-contra-el-cancer-infantil-tratamientos-mas-precisos-para-los-tumores-cerebrales.html",
+      "timestamp": 1797370203,
+      "fecha": "15/12 22:30"
+    },
+    {
+      "medio": "Diariofarma",
+      "ambito": "prensa",
+      "area": "Respiratorio",
+      "titulo": "AEV reclama convertir la confianza vacunal de los españoles en un hábito de prevención",
+      "resumen": "El primer Barómetro de confianza vacunal de la AEV revela que el 80,2% de la población considera eficaces las vacunas, pero solo el 29,7% declara vacunarse cada año frente a enfermedades respiratorias cuando existe recomendación sanitaria.",
+      "enlace": "https://diariofarma.com/2026/12/15/aev-reclama-convertir-la-confianza-vacunal-de-los-espanoles-en-un-habito-de-prevencion",
+      "timestamp": 1797360965,
+      "fecha": "15/12 19:56"
+    },
+    {
+      "medio": "Diariofarma",
+      "ambito": "prensa",
+      "area": "Enf. Raras",
+      "titulo": "El Parlamento Europeo avanza en compra conjunta y  reembolso coordinado en EE.RR.",
+      "resumen": "La Eurocámara da luz verde a la iniciativa para reclamar una ley específica sobre enfermedades raras, con el foco en cribado, diagnóstico, compra conjunta voluntaria y acceso a tratamientos.",
+      "enlace": "https://diariofarma.com/2026/12/15/el-parlamento-europeo-avanza-en-compra-conjunta-y-reembolso-coordinado-en-ee-rr",
+      "timestamp": 1797360771,
+      "fecha": "15/12 19:52"
     },
     {
       "medio": "Gaceta Médica",
@@ -164,16 +274,6 @@
       "fecha": "15/12 16:35"
     },
     {
-      "medio": "ConSalud",
-      "ambito": "prensa",
-      "area": "Infecciosas y Vacunas",
-      "titulo": "Comunidad Madrid | El diagnóstico rápido y el control de las infecciones, claves para reducir el uso innecesario de antibióticos",
-      "resumen": "Comunidad Madrid: El diagnóstico rápido y el control de las infecciones, claves para reducir el uso innecesario de antibióticos",
-      "enlace": "https://www.consalud.es/autonomias/c-madrid/el-diagnostico-rapido-y-el-control-de-las-infecciones-claves-para-reducir-el-uso-innecesario-de-antibioticos.html",
-      "timestamp": 1797348456,
-      "fecha": "15/12 16:27"
-    },
-    {
       "medio": "El Global",
       "ambito": "prensa",
       "area": "Otros / Gestión",
@@ -202,36 +302,6 @@
       "enlace": "https://elglobalfarma.com/politica/decision-clave-ema-opciones-lamas-rival-aleman-visto-bueno-comision-sant/",
       "timestamp": 1797347433,
       "fecha": "15/12 16:10"
-    },
-    {
-      "medio": "ConSalud",
-      "ambito": "prensa",
-      "area": "Neurología",
-      "titulo": "pacientes | ConELA reclama al futuro Gobierno financiación y cuidados efectivos para cumplir la Ley ELA",
-      "resumen": "pacientes: ConELA reclama al futuro Gobierno financiación y cuidados efectivos para cumplir la Ley ELA",
-      "enlace": "https://www.consalud.es/pacientes/conela-reclama-al-futuro-ejecutivo-financiacion-y-cuidados-efectivos-para-cumplir-la-ley-ela.html",
-      "timestamp": 1797347416,
-      "fecha": "15/12 16:10"
-    },
-    {
-      "medio": "ConSalud",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "andalucía | Moreno anuncia 4.867 nuevas plazas en el SAS y eleva a más de 15.000 la oferta de empleo para 2027",
-      "resumen": "andalucía: Moreno anuncia 4.867 nuevas plazas en el SAS y eleva a más de 15.000 la oferta de empleo para 2027",
-      "enlace": "https://www.consalud.es/autonomias/andalucia/moreno-anuncia-4867-nuevas-plazas-en-el-sas-y-eleva-a-mas-de-15000-la-oferta-de-empleo-para-2027.html",
-      "timestamp": 1797347346,
-      "fecha": "15/12 16:09"
-    },
-    {
-      "medio": "ConSalud",
-      "ambito": "prensa",
-      "area": "Cardiología",
-      "titulo": "medicamentos | Lipfendra recibe la opinión positiva de la EMA para para reducir el colesterol",
-      "resumen": "medicamentos: Lipfendra recibe la opinión positiva de la EMA para para reducir el colesterol",
-      "enlace": "https://www.consalud.es/industria/medicamentos/lipfendra-recibe-la-opinion-positiva-de-la-ema-para-para-reducir-el-colesterol.html",
-      "timestamp": 1797347227,
-      "fecha": "15/12 16:07"
     },
     {
       "medio": "FDA (EE.UU.)",
@@ -474,26 +544,6 @@
       "fecha": "15/12 11:13"
     },
     {
-      "medio": "Diariofarma",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Los farmacéuticos alertan de que el omeprazol no actúa como protector en comidas navideñas",
-      "resumen": "El Colegio Oficial de Farmacéuticos de Gipuzkoa explica que el omeprazol no es un protector digestivo preventivo en celebraciones navideñas y repasa las consultas gástricas en farmacia, los tratamientos puntuales y el consumo de alcohol.",
-      "enlace": "https://diariofarma.com/2026/12/15/los-farmaceuticos-alertan-de-que-el-omeprazol-no-actua-como-protector-en-comidas-navidenas",
-      "timestamp": 1797328800,
-      "fecha": "15/12 11:00"
-    },
-    {
-      "medio": "Diariofarma",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Stock de seguridad y cadena de frío marcan el Plan de Contingencia del SNS ante apagones",
-      "resumen": "Sanidad publica el Plan Marco de Contingencia del SNS que aborda el diagnóstico previo, el alcance de sesenta y un procesos y ochenta y cuatro medidas, con actuaciones sobre cadena de frío y reservas críticas.",
-      "enlace": "https://diariofarma.com/2026/12/15/stock-de-seguridad-y-cadena-de-frio-marcan-el-plan-de-contingencia-del-sns-ante-apagones",
-      "timestamp": 1797327682,
-      "fecha": "15/12 10:41"
-    },
-    {
       "medio": "Agencia SINC",
       "ambito": "prensa",
       "area": "Infecciosas y Vacunas",
@@ -504,16 +554,6 @@
       "fecha": "15/12 10:27"
     },
     {
-      "medio": "Diariofarma",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "La industria biotecnológica aborda cinco retos para escalar su peso productivo en España",
-      "resumen": "Las cincuenta y cinco empresas biotech con capacidades industriales concentran el 56% de la producción española y sostienen cerca de 95.000 empleos, según el informe de AseBio",
-      "enlace": "https://diariofarma.com/2026/12/15/la-industria-biotecnologica-aborda-cinco-retos-para-escalar-su-peso-productivo-en-espana",
-      "timestamp": 1797323580,
-      "fecha": "15/12 09:33"
-    },
-    {
       "medio": "Diario Médico",
       "ambito": "prensa",
       "area": "Otros / Gestión",
@@ -522,16 +562,6 @@
       "enlace": "https://www.diariomedico.com/medicina/politica/medica-impedir-acceso-administrativos-mutuas-datos-clinicos-pierde.html",
       "timestamp": 1797318000,
       "fecha": "15/12 08:00"
-    },
-    {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Oncología y Hemato",
-      "titulo": "La infertilidad masculina, posible marcador de riesgo a largo plazo",
-      "resumen": "Urología mariasanchezmonge Mar, 15/12/2026 - 01:05 Revisión de estudios Los hombres con infertilidad podrían tener un riesgo superior de desarrollar cáncer de testículo y de próstata , así como de padecer enfermedades cardiometabólicas,…",
-      "enlace": "https://www.diariomedico.com/medicina/urologia/infertilidad-masculina-posible-marcador-riesgo-plazo.html",
-      "timestamp": 1797293100,
-      "fecha": "15/12 01:05"
     },
     {
       "medio": "EMA",
@@ -572,26 +602,6 @@
       "enlace": "https://www.agenciasinc.es/Noticias/la-ia-reduce-de-semanas-a-horas-el-analisis-de-fosiles-de-insectos-para-reconstruir-los-climas-del-pasado",
       "timestamp": 1797248405,
       "fecha": "14/12 12:40"
-    },
-    {
-      "medio": "Agencia SINC",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Controlar un material con luz: nanoestrellas de oro para la electrónica del futuro",
-      "resumen": "Un trabajo internacional con participación española ha demostrado cómo se puede modificar los estados de un material a escala nanométrica gracias a la luz. El hallazgo abre nuevas posibilidades para el desarrollo de memorias ópticas,…",
-      "enlace": "https://www.agenciasinc.es/Noticias/controlar-un-material-con-luz-nanoestrellas-de-oro-para-la-electronica-del-futuro",
-      "timestamp": 1797247684,
-      "fecha": "14/12 12:28"
-    },
-    {
-      "medio": "Agencia SINC",
-      "ambito": "prensa",
-      "area": "Cardiología",
-      "titulo": "Crean una película del latido del corazón en 3D para mejorar pruebas rutinarias",
-      "resumen": "Emplearon datos de 78 113 participantes del biobanco del Reino Unido con el fin de reconstruir una imagen animada del movimiento cardíaco. Después, lo analizaron con IA e identificaron 39 regiones genéticas asociadas a la forma de los…",
-      "enlace": "https://www.agenciasinc.es/Noticias/crean-una-pelicula-del-latido-del-corazon-en-3d-para-mejorar-pruebas-rutinarias",
-      "timestamp": 1797247205,
-      "fecha": "14/12 12:20"
     },
     {
       "medio": "EMA",
