@@ -1,8 +1,108 @@
 {
-  "actualizado": "16/12/2026 19:31",
+  "actualizado": "17/12/2026 08:31",
   "fuentes_ok": 10,
   "total": 75,
   "noticias": [
+    {
+      "medio": "Agencia SINC",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Los cantantes de heavy metal registran una mayor mortalidad que los bateristas, en contra del mito de Spinal Tap",
+      "resumen": "Al contrario de lo que mostraba la película ochentera This is Spinal Tap, los miembros que tocaban la batería en los grupos de heavy metal no mueren con más frecuencia. Un nuevo estudio muestra que la tasa más alta la tienen los vocalistas.",
+      "enlace": "https://www.agenciasinc.es/Noticias/los-cantantes-de-heavy-metal-registran-una-mayor-mortalidad-que-los-bateristas-en-contra-del-mito-de-spinal-tap",
+      "timestamp": 1797492003,
+      "fecha": "17/12 08:20"
+    },
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Cardiología",
+      "titulo": "¿Es posible lograr la remisión de la aterosclerosis silente?",
+      "resumen": "Cardiología mariasanchezmonge Jue, 17/12/2026 - 08:00 Con participación del CNIC El estudio React-Protect , impulsado por el Rigshospitalet de Dinamarca, el Centro Nacional de Investigaciones Cardiovasculares Carlos III (CNIC) y la…",
+      "enlace": "https://www.diariomedico.com/medicina/cardiologia/posible-lograr-remision-aterosclerosis-silente.html",
+      "timestamp": 1797490800,
+      "fecha": "17/12 08:00"
+    },
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Endocrino y Metab.",
+      "titulo": "\"La farmacia no es Lourdes\": el aviso ante el auge de los GLP-1",
+      "resumen": "Farmacia Comunitaria carmentorrente Jue, 17/12/2026 - 08:00 Atención personalizada \"Hay quien llega a la farmacia buscando el milagro, pero esto no es Lourdes ni una tienda de Todo a 100 . Primero, vamos a ver el plan nutricional, y…",
+      "enlace": "https://www.diariomedico.com/farmacia/comunitaria/farmacia-lourdes-aviso-auge-glp-1.html",
+      "timestamp": 1797490800,
+      "fecha": "17/12 08:00"
+    },
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Endocrino y Metab.",
+      "titulo": "Javier Cornejo (redGDPS): \"Llegamos tarde si esperamos al diagnóstico de diabetes\"",
+      "resumen": "Medicina Preventiva y Salud Pública cristinareal Jue, 17/12/2026 - 07:57 Pilares de la Salud La segunda mesa del III Foro Pilares de la Salud, encuentro organizado por las cabeceras Unidad Editorial Diario Médico, Correo Farmacéutico,…",
+      "enlace": "https://www.diariomedico.com/medicina/medicina-preventiva/javier-cornejo-redgdps-llegamos-tarde-esperamos-diagnostico-diabetes.html",
+      "timestamp": 1797490620,
+      "fecha": "17/12 07:57"
+    },
+    {
+      "medio": "El Global",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "La Farmacia reconoce la apuesta por las EERR en los PAM y muestra sus retos para la nueva legislatura: «Queremos ser parte de la solución»",
+      "resumen": "El CGCOF distingue a Libmeldy con el Premio Panorama 2026 por su innovación terapéutica y reconoce la trayectoria de cinco farmacéuticos con las Medallas de la Profesión Farmacéutica",
+      "enlace": "https://elglobalfarma.com/farmacia/farmacia-eerr-pam-retos-nueva-legislatura-queremos-parte-solucion/",
+      "timestamp": 1797463560,
+      "fecha": "17/12 00:26"
+    },
+    {
+      "medio": "Diariofarma",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Aguilar pide al próximo Gobierno reforzar el modelo de farmacia y su independencia",
+      "resumen": "Jesús Aguilar destaca el compromiso de Alberto Núñez Feijóo con el modelo español de farmacia y sitúa entre las prioridades de la próxima legislatura la separación entre prescripción y dispensación y la concertación de servicios…",
+      "enlace": "https://diariofarma.com/2026/12/16/aguilar-pide-al-proximo-gobierno-reforzar-el-modelo-de-farmacia-y-su-independencia",
+      "timestamp": 1797458698,
+      "fecha": "16/12 23:04"
+    },
+    {
+      "medio": "Diariofarma",
+      "ambito": "prensa",
+      "area": "Oncología y Hemato",
+      "titulo": "Primera aprobación en EEUU de un análisis de sangre para múltiples tipos de cáncer",
+      "resumen": "La FDA autoriza Galleri, análisis de sangre de prescripción que busca señales de múltiples cánceres en personas desde cincuenta años sin evaluación previa",
+      "enlace": "https://diariofarma.com/2026/12/16/primera-aprobacion-en-eeuu-de-un-analisis-de-sangre-para-multiples-tipos-de-cancer",
+      "timestamp": 1797453326,
+      "fecha": "16/12 21:35"
+    },
+    {
+      "medio": "Diariofarma",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Las farmacias de Aragón reclaman medidas para sostener las boticas rurales",
+      "resumen": "Los colegios farmacéuticos de Aragón plantearon al consejero de Sanidad, Ángel Sanz Barea, ayudas para la farmacia rural, el relevo generacional, atención en residencias, dispensación colaborativa, cupón precinto digital y mejoras en la…",
+      "enlace": "https://diariofarma.com/2026/12/16/la-farmacias-de-aragon-reclaman-medidas-para-sostener-las-boticas-rurales",
+      "timestamp": 1797452648,
+      "fecha": "16/12 21:24"
+    },
+    {
+      "medio": "Diariofarma",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "La Efpia pide quitar la restricción geográfica a laboratorios en ensayos de MDR e IVDR",
+      "resumen": "Ante el inicio de los trílogos para el Reglamento de Productos Sanitarios y del Reglamento de Productos Sanitarios para Diagnóstico In Vitro, la organización empresarial propone también ampliar el papel de los paneles de expertos y evitar…",
+      "enlace": "https://diariofarma.com/2026/12/16/la-efpia-pide-quitar-la-restriccion-geografica-a-laboratorios-en-ensayos-de-mdr-e-ivdr",
+      "timestamp": 1797451318,
+      "fecha": "16/12 21:01"
+    },
+    {
+      "medio": "Diariofarma",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Respaldos institucionales y del sector farmacéutico tras la nominación de Lamas",
+      "resumen": "Distintos portavoces políticos, institucionales y del sector farmacéutico valoraron la nominación de la actual directora de la Ampes, como próxima directora ejecutiva de la EMA, destacando su papel en ensayos clínicos, la gestión de la…",
+      "enlace": "https://diariofarma.com/2026/12/16/respaldos-institucionales-y-del-sector-farmaceutico-tras-la-nominacion-de-lamas",
+      "timestamp": 1797448601,
+      "fecha": "16/12 20:16"
+    },
     {
       "medio": "ConSalud",
       "ambito": "prensa",
@@ -347,8 +447,8 @@
       "medio": "Diariofarma",
       "ambito": "prensa",
       "area": "Otros / Gestión",
-      "titulo": "La Eurocámara respalda simplificar trámites de productos sanitarios y favorecer a pymes",
-      "resumen": "Con cuatrocientos noventa y dos votos a favor, cuarenta y dos en contra y ciento cuatro abstenciones, la Eurocámara fija su postura para acelerar aprobaciones, reducir duplicidades regulatorias y facilitar el acceso a dispositivos médicos…",
+      "titulo": "La Eurocámara avala la simplificación en los reglamentos de productos sanitarios e in vitro",
+      "resumen": "Con 492 votos a favor, 42 en contra y 104 abstenciones, la Eurocámara fija su postura en la reforma de la legislación relativa a productos sanitarios y productos sanitarios para diagnóstico in vitro",
       "enlace": "https://diariofarma.com/2026/12/16/el-parlamento-respalda-simplificar-tramites-de-productos-sanitarios-y-favorecer-a-pymes",
       "timestamp": 1797421048,
       "fecha": "16/12 12:37"
@@ -374,36 +474,6 @@
       "fecha": "16/12 12:19"
     },
     {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Inmunología y Reuma",
-      "titulo": "Microplásticos en sangre: ¿nuevo biomarcador de enfermedad de Crohn?",
-      "resumen": "Aparato Digestivo raquelserrano Mié, 16/12/2026 - 12:08 Niveles elevados La enfermedad de Crohn (EC) es una enfermedad inflamatoria intestinal (EII) de prevalencia mundial con marcada heterogeneidad en su curso clínico. Causa una gran…",
-      "enlace": "https://www.diariomedico.com/medicina/aparato-digestivo/microplasticos-sangre-nuevo-biomarcador-enfermedad-crohn.html",
-      "timestamp": 1797419280,
-      "fecha": "16/12 12:08"
-    },
-    {
-      "medio": "Diariofarma",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "La MHRA fija su plan de trabajo 2026/2027 con foco en la IA, las terapias raras y los datos",
-      "resumen": "La Agencia Reguladora de Medicamentos y Productos Sanitarios británica publicó su estrategia para el próximo año centrada en la adaptación de nuevas tecnologías, vigilancia de datos y terapias raras.",
-      "enlace": "https://diariofarma.com/2026/12/16/la-mhra-fija-su-estrategia-2026-2027-con-foco-en-la-ia-las-terapias-raras-y-los-datos",
-      "timestamp": 1797419211,
-      "fecha": "16/12 12:06"
-    },
-    {
-      "medio": "Diariofarma",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Dos años de JCA: Valoración crítica del sector, que pide correcciones antes de 2028",
-      "resumen": "Las asociaciones de la industria farmacéutica innovadora y de tecnologías médicas señalan que el procedimiento de evaluación clínica conjunta resulta más restrictivo que los procesos nacionales y eleva las cargas, por lo que piden…",
-      "enlace": "https://diariofarma.com/2026/12/16/dos-anos-de-jca-valoracion-critica-de-la-industria-que-pide-correcciones-antes-de-2028",
-      "timestamp": 1797418298,
-      "fecha": "16/12 11:51"
-    },
-    {
       "medio": "Agencia SINC",
       "ambito": "prensa",
       "area": "Otros / Gestión",
@@ -424,26 +494,6 @@
       "fecha": "16/12 11:36"
     },
     {
-      "medio": "El Global",
-      "ambito": "prensa",
-      "area": "Oncología y Hemato",
-      "titulo": "La FDA aprueba el primer análisis de sangre para detectar múltiples tipos de cáncer",
-      "resumen": "Se trata del primer test de detección multicáncer que recibe la aprobación de la agencia estadounidense y está indicado para adultos de 50 años o más que no estén siendo evaluados por una sospecha de cáncer",
-      "enlace": "https://elglobalfarma.com/industria/fda-aprueba-analisis-sangre-detectar-cancer/",
-      "timestamp": 1797416569,
-      "fecha": "16/12 11:22"
-    },
-    {
-      "medio": "Diariofarma",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Sanidad publica una guía sobre sufrimiento emocional y limitaciones de los fármacos",
-      "resumen": "La guía 'Conversaciones de no tratamiento. El cuidado de las personas sanas' orienta la atención ante el sufrimiento emocional, advierte sobre los riesgos de los tratamientos farmacológicos innecesarios y promueve la prevención cuaternaria",
-      "enlace": "https://diariofarma.com/2026/12/16/sanidad-publica-una-guia-sobre-sufrimiento-emocional-y-limites-de-los-farmacos",
-      "timestamp": 1797415330,
-      "fecha": "16/12 11:02"
-    },
-    {
       "medio": "Agencia SINC",
       "ambito": "prensa",
       "area": "Infecciosas y Vacunas",
@@ -452,26 +502,6 @@
       "enlace": "https://www.agenciasinc.es/Noticias/la-reorganizacion-de-un-andamio-de-proteinas-prepara-a-los-adenovirus-para-infectar-celulas",
       "timestamp": 1797415313,
       "fecha": "16/12 11:01"
-    },
-    {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Endocrino y Metab.",
-      "titulo": "AstraZeneca paga 11.200 millones por Rhythm y su setmelanotida para obesidad rara",
-      "resumen": "Empresas cristinareal Mié, 16/12/2026 - 10:53 'Imcivree' La multinacional británica AstraZeneca ha anunciado la firma de un acuerdo definitivo para la adquisición de la biotecnológica estadounidense Rhythm Pharmaceuticals , una operación…",
-      "enlace": "https://www.diariomedico.com/medicina/empresas/astrazeneca-paga-11200-millones-rhythm-setmelanotida-obesidad-rara.html",
-      "timestamp": 1797414783,
-      "fecha": "16/12 10:53"
-    },
-    {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "La UE avala el primer inhibidor de PCSK9 oral, con reducciones del LDL próximas al 60%",
-      "resumen": "Industria Farmacéutica naiarabrocal Mié, 16/12/2026 - 10:52 De MSD Enlicitida ( Lipfendra ), el primer inhibidor oral de PCSK9 , ha recibido el visto bueno del Comité de Medicamentos de Uso Humano (CHMP) de la Agencia Europea de…",
-      "enlace": "https://www.diariomedico.com/farmacia/industria/ue-avala-primer-inhibidor-pcsk9-oral-reducciones-ldl-proximas-60.html",
-      "timestamp": 1797414740,
-      "fecha": "16/12 10:52"
     },
     {
       "medio": "Agencia SINC",
@@ -494,16 +524,6 @@
       "fecha": "16/12 08:00"
     },
     {
-      "medio": "Diariofarma",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Vyvgart, en la polineuropatía desmielinizante inflamatoria crónica, disponible en España",
-      "resumen": "Se trata de la primera terapia dirigida con un nuevo mecanismo de acción aprobada para la CIDP en los últimos 30 años y está disponible desde 1 de diciembre de 2026 en el SNS",
-      "enlace": "https://diariofarma.com/2026/12/16/vyvgart-en-la-polineuropatia-desmielinizante-inflamatoria-cronica-disponible-en-espana",
-      "timestamp": 1797375600,
-      "fecha": "16/12 00:00"
-    },
-    {
       "medio": "EMA",
       "ambito": "regulacion",
       "area": "Infecciosas y Vacunas",
@@ -512,16 +532,6 @@
       "enlace": "https://www.ema.europa.eu/en/news/multi-agency-report-emphasises-need-sustained-action-antimicrobial-use-tackle-resistance",
       "timestamp": 1797372000,
       "fecha": "15/12 23:00"
-    },
-    {
-      "medio": "Diariofarma",
-      "ambito": "prensa",
-      "area": "Respiratorio",
-      "titulo": "AEV reclama convertir la confianza vacunal de los españoles en un hábito de prevención",
-      "resumen": "El primer Barómetro de confianza vacunal de la AEV revela que el 80,2% de la población considera eficaces las vacunas, pero solo el 29,7% declara vacunarse cada año frente a enfermedades respiratorias cuando existe recomendación sanitaria.",
-      "enlace": "https://diariofarma.com/2026/12/15/aev-reclama-convertir-la-confianza-vacunal-de-los-espanoles-en-un-habito-de-prevencion",
-      "timestamp": 1797360965,
-      "fecha": "15/12 19:56"
     },
     {
       "medio": "FDA (EE.UU.)",
@@ -592,16 +602,6 @@
       "enlace": "https://www.agenciasinc.es/Noticias/los-hombres-infertiles-podrian-presentar-un-mayor-riesgo-de-cancer-y-enfermedades-de-corazon",
       "timestamp": 1797333004,
       "fecha": "15/12 12:10"
-    },
-    {
-      "medio": "Agencia SINC",
-      "ambito": "prensa",
-      "area": "Infecciosas y Vacunas",
-      "titulo": "Terapias contra el ébola almacenadas desde hace 11 años neutralizan la nueva variante del virus Bundibugyo",
-      "resumen": "Un estudio del Hospital 12 de Octubre comprueba que los tratamientos de anticuerpos contra el virus del Ébola original siguen frenando al nuevo virus asociado al brote activo en República Democrática del Congo y Uganda, que acumula casi…",
-      "enlace": "https://www.agenciasinc.es/Noticias/terapias-contra-el-ebola-almacenadas-desde-hace-11-anos-neutralizan-la-nueva-variante-del-virus-bundibugyo",
-      "timestamp": 1797326825,
-      "fecha": "15/12 10:27"
     },
     {
       "medio": "EMA",
