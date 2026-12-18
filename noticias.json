@@ -1,8 +1,48 @@
 {
-  "actualizado": "17/12/2026 19:31",
+  "actualizado": "18/12/2026 08:30",
   "fuentes_ok": 10,
   "total": 74,
   "noticias": [
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Endocrino y Metab.",
+      "titulo": "La conquista de los 100 años: de las vacunas a la prevención de la obesidad",
+      "resumen": "Investigación mariasanchezmonge Vie, 18/12/2026 - 08:00 Pilares de la Salud Los centenarios y centenarias atesoran las mejores enseñanzas para una longevidad saludable. Conocedores de esta fuente de sabiduría, los responsables del…",
+      "enlace": "https://www.diariomedico.com/medicina/investigacion/conquista-100-anos-vacunas-prevencion-obesidad.html",
+      "timestamp": 1797577200,
+      "fecha": "18/12 08:00"
+    },
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Lamas: \"Tenemos que atajar el valle de la muerte de la innovación\"",
+      "resumen": "Política y Normativa Lucía de Mingo Vie, 18/12/2026 - 08:00 Entrevista La Agencia Europea de Medicamentos (EMA) inicia una nueva etapa con acento español. María Jesús Lamas , hasta ahora al frente de la Agencia Española de Medicamentos y…",
+      "enlace": "https://www.diariomedico.com/farmacia/politica/lamas-atajar-valle-muerte-innovacion.html",
+      "timestamp": 1797577200,
+      "fecha": "18/12 08:00"
+    },
+    {
+      "medio": "Agencia SINC",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "La metamorfosis de las matemáticas por la IA es el avance científico de 2026, según Science",
+      "resumen": "La revista estadounidense destaca la capacidad de los sistemas de inteligencia artificial para proponer soluciones a problemas históricos como la hipótesis de Riemann o las ecuaciones de Navier-Stokes, aunque advierte de la urgencia de…",
+      "enlace": "https://www.agenciasinc.es/Noticias/la-metamorfosis-de-las-matematicas-por-la-ia-es-el-avance-cientifico-de-2026-segun-science",
+      "timestamp": 1797534008,
+      "fecha": "17/12 20:00"
+    },
+    {
+      "medio": "Diariofarma",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "El NCPE irlandés fija cinco criterios para usar IA en expedientes de evaluación sanitaria",
+      "resumen": "El National Centre for Pharmacoeconomics irlandés publica su postura sobre el uso de inteligencia artificial en expedientes de evaluación de tecnologías sanitarias, con cinco requisitos obligatorios que exigen transparencia, validación…",
+      "enlace": "https://diariofarma.com/2026/12/17/el-ncpe-irlandes-fija-cinco-criterios-para-usar-ia-en-expedientes-de-evaluacion-sanitaria",
+      "timestamp": 1797532945,
+      "fecha": "17/12 19:42"
+    },
     {
       "medio": "Diario Médico",
       "ambito": "prensa",
@@ -114,16 +154,6 @@
       "fecha": "17/12 17:01"
     },
     {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Condena a un médico de Cantabria a dos años de prisión por consultar el historial clínico de dos facultativas",
-      "resumen": "Política y Normativa soledadvalle Jue, 17/12/2026 - 16:33 Audiencia Provincial de Cantabria La Audiencia Provincial de Cantabria ha condenado a dos años de prisión a un médico del Servicio Cántabro de Salud por consultar el historial…",
-      "enlace": "https://www.diariomedico.com/medicina/politica/condena-medico-cantabria-anos-prision-consultar-historial-clinico-facultativas.html",
-      "timestamp": 1797521593,
-      "fecha": "17/12 16:33"
-    },
-    {
       "medio": "Gaceta Médica",
       "ambito": "prensa",
       "area": "Oncología y Hemato",
@@ -162,16 +192,6 @@
       "enlace": "https://www.consalud.es/autonomias/murcia/murcia-aprueba-675-millones-para-un-nuevo-centro-de-salud-en-lorca-y-un-consultorio-en-puerto-lumbreras.html",
       "timestamp": 1797519471,
       "fecha": "17/12 15:57"
-    },
-    {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Pasqual Maragall, cuando la visión se convierte en legado",
-      "resumen": "Opinión carmenfernandez Jue, 17/12/2026 - 15:53 Obituario Hay personas que no solo cambian una ciudad, sino que transforman cómo la sociedad mira la vida. Pasqual Maragall lo hizo dos veces: primero, construyendo la Barcelona olímpica…",
-      "enlace": "https://www.diariomedico.com/medicina/opinion/pasqual-maragall-vision-convierte-legado.html",
-      "timestamp": 1797519198,
-      "fecha": "17/12 15:53"
     },
     {
       "medio": "ConSalud",
@@ -494,16 +514,6 @@
       "fecha": "17/12 08:20"
     },
     {
-      "medio": "Diariofarma",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Aguilar pide al próximo Gobierno reforzar el modelo de farmacia y su independencia",
-      "resumen": "Jesús Aguilar destaca el compromiso de Alberto Núñez Feijóo con el modelo español de farmacia y sitúa entre las prioridades de la próxima legislatura la separación entre prescripción y dispensación y la concertación de servicios…",
-      "enlace": "https://diariofarma.com/2026/12/16/aguilar-pide-al-proximo-gobierno-reforzar-el-modelo-de-farmacia-y-su-independencia",
-      "timestamp": 1797458698,
-      "fecha": "16/12 23:04"
-    },
-    {
       "medio": "Agencia SINC",
       "ambito": "prensa",
       "area": "Otros / Gestión",
@@ -542,16 +552,6 @@
       "enlace": "https://www.agenciasinc.es/Noticias/la-reorganizacion-de-un-andamio-de-proteinas-prepara-a-los-adenovirus-para-infectar-celulas",
       "timestamp": 1797415313,
       "fecha": "16/12 11:01"
-    },
-    {
-      "medio": "Agencia SINC",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Médicos advierten sobre el riesgo de lesiones por aperturas de champán en Navidad",
-      "resumen": "Puede parecer broma pero no lo es. Un nuevo estudio publicado en la revista BMJ expone un caso clínico sobre los riesgos de descorchar botellas sin precaución y aportan algunos consejos para abrirlas con seguridad.",
-      "enlace": "https://www.agenciasinc.es/Noticias/medicos-advierten-sobre-el-riesgo-de-lesiones-por-aperturas-de-champan-en-navidad",
-      "timestamp": 1797409792,
-      "fecha": "16/12 09:29"
     },
     {
       "medio": "EMA",
