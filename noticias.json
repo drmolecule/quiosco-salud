@@ -1,8 +1,108 @@
 {
-  "actualizado": "18/12/2026 14:00",
+  "actualizado": "18/12/2026 19:31",
   "fuentes_ok": 10,
-  "total": 73,
+  "total": 76,
   "noticias": [
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "El nuevo convenio de la sanidad concertada catalana da un paso decisivo",
+      "resumen": "Profesión carmenfernandez Vie, 18/12/2026 - 17:51 Comunidades autónomas La patronales han informado de que han alcanzado un preacuerdo con los sindicatos para el IV Convenio de la sanidad concertada del Sistema Sanitario Integral de…",
+      "enlace": "https://www.diariomedico.com/medicina/profesion/nuevo-convenio-sanidad-concertada-catalana-da-paso-decisivo.html",
+      "timestamp": 1797612661,
+      "fecha": "18/12 17:51"
+    },
+    {
+      "medio": "FDA (EE.UU.)",
+      "ambito": "internacional",
+      "area": "Otros / Gestión",
+      "titulo": "FDA Proposes First Major Clinical Trial Regulatory Overhaul in 40 Years, Advances Operation TrialBlazer",
+      "resumen": "Today, the U.S. Food and Drug Administration took two significant actions to further advance the Trump Administration’s Operation TrialBlazer, an initiative announced six months ago to help accelerate and modernize U.S. clinical trials,…",
+      "enlace": "http://www.fda.gov/news-events/press-announcements/fda-proposes-first-major-clinical-trial-regulatory-overhaul-40-years-advances-operation-trialblazer",
+      "timestamp": 1797612446,
+      "fecha": "18/12 17:47"
+    },
+    {
+      "medio": "Diariofarma",
+      "ambito": "prensa",
+      "area": "Infecciosas y Vacunas",
+      "titulo": "Aemps activa el despliegue para las presentaciones voluntarias de información electrónica (ePI)",
+      "resumen": "La EMA puso en marcha la iniciativa para toda la Unión Europea el pasado día14 para vacunas centralizadas,",
+      "enlace": "https://diariofarma.com/2026/12/18/la-aemps-activa-el-despliegue-de-las-presentaciones-voluntarias-de-la-informacion-electronica-de-producto-epi",
+      "timestamp": 1797612326,
+      "fecha": "18/12 17:45"
+    },
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "C.Valenciana: Sanidad iniciará el próximo año con presupuestos prorrogados",
+      "resumen": "Política y Normativa Rosalía Sierra Vie, 18/12/2026 - 17:32 Entraron en vigor en septiembre La sanidad valenciana comenzará el año 2027 con el dinero, planes y objetivos fijados a mediados de este de este año , tras la aprobación en el…",
+      "enlace": "https://www.diariomedico.com/medicina/politica/cvalenciana-sanidad-iniciara-proximo-ano-presupuestos-prorrogados.html",
+      "timestamp": 1797611565,
+      "fecha": "18/12 17:32"
+    },
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Endocrino y Metab.",
+      "titulo": "Recetas de 'Mounjaro' por 25 euros y un cuestionario: Sanidad investiga a una web",
+      "resumen": "Endocrinología carmentorrente Vie, 18/12/2026 - 15:33 La plataforma lo niega El Ministerio de Sanidad está estudiando si la plataforma Hi doctor está prescribiendo fármacos para adelgazar a pacientes para los que no están indicados .…",
+      "enlace": "https://www.diariomedico.com/medicina/endocrinologia/recetas-mounjaro-25-euros-cuestionario-sanidad-investiga-web.html",
+      "timestamp": 1797604420,
+      "fecha": "18/12 15:33"
+    },
+    {
+      "medio": "FDA (EE.UU.)",
+      "ambito": "internacional",
+      "area": "Otros / Gestión",
+      "titulo": "FDA Finalizes Guidances Aimed at Reducing Risk of Tuberculosis Transmission and Sepsis Risk Through Donated Human Cells and Tissues",
+      "resumen": "The U.S. Food and Drug Administration today announced it has has finalized two guidance documents to help tissue banks and other organizations better screen donors and protect patients from serious infections.",
+      "enlace": "http://www.fda.gov/news-events/press-announcements/fda-finalizes-guidances-aimed-reducing-risk-tuberculosis-transmission-and-sepsis-risk-through",
+      "timestamp": 1797603787,
+      "fecha": "18/12 15:23"
+    },
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Oncología y Hemato",
+      "titulo": "La vacuna de ARNm de MSD y Moderna avanza más allá del melanoma",
+      "resumen": "Industria Farmacéutica naiarabrocal Vie, 18/12/2026 - 15:09 Nueva inmunoterapia Las compañías MSD y Moderna han anunciado que el ensayo clínico de fase II INTerpath-005 , que evalúa su vacuna personalizada contra el cáncer basada en ARN…",
+      "enlace": "https://www.diariomedico.com/farmacia/industria/vacuna-arnm-msd-moderna-avanza-mas-alla-melanoma.html",
+      "timestamp": 1797602948,
+      "fecha": "18/12 15:09"
+    },
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Infecciosas y Vacunas",
+      "titulo": "El Supremo insiste: las aseguradoras de Muface deben pagar la atención por covid de sus mutualistas",
+      "resumen": "Política y Normativa soledadvalle Vie, 18/12/2026 - 14:59 Jurisprudencia \"La derivación obligatoria de un paciente a la sanidad pública por razones de interés general no debe confundirse con la asunción pública del coste de la asistencia…",
+      "enlace": "https://www.diariomedico.com/medicina/politica/supremo-insiste-aseguradoras-muface-deben-pagar-atencion-covid-mutualistas.html",
+      "timestamp": 1797602340,
+      "fecha": "18/12 14:59"
+    },
+    {
+      "medio": "Gaceta Médica",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Raquel Murillo (A.M.A) recibe el Premio a la Excelencia del Hospital Universitario Santa Cristina",
+      "resumen": "El hospital público de la Comunidad de Madrid ha reconocido la trayectoria de Raquel Murillo, directora general de A.M.A., por su contribución a la protección y defensa de los profesionales sanitarios",
+      "enlace": "https://gacetamedica.com/profesion/raquel-murillo-a-m-a-premio-hospital-universitario-santa-cristina/",
+      "timestamp": 1797599153,
+      "fecha": "18/12 14:05"
+    },
+    {
+      "medio": "El Global",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Linovera, de B. Braun, certificado para el cuidado de la piel de pacientes pediátricos",
+      "resumen": "La certificación, conforme al Reglamento MDR, incluye el uso de Linovera y Linovera emulsión en niños, lactantes y neonatos de muy bajo peso al nacer (≥0,5 kg), siempre bajo supervisión de un profesional sanitario",
+      "enlace": "https://elglobalfarma.com/industria/linovera-b-braun-cuidado-piel-pacientes-pediatricos/",
+      "timestamp": 1797598875,
+      "fecha": "18/12 14:01"
+    },
     {
       "medio": "Gaceta Médica",
       "ambito": "prensa",
@@ -194,16 +294,6 @@
       "fecha": "18/12 12:00"
     },
     {
-      "medio": "Gaceta Médica",
-      "ambito": "prensa",
-      "area": "Respiratorio",
-      "titulo": "Un sensor con dopamina logra «oler» infecciones pulmonares en el aliento en la fibrosis quística",
-      "resumen": "El Instituto de Ciencia de Materiales de Madrid, del ICMM-CSIC, participa en un estudio que ha desarrollado un nuevo sensor químico basado en la molécula del neurotransmisor dopamina que abre la puerta a la detección temprana",
-      "enlace": "https://gacetamedica.com/investigacion/sensor-dopamina-oler-infecciones-pulmonares-aliento-fibrosis-quistica/",
-      "timestamp": 1797591075,
-      "fecha": "18/12 11:51"
-    },
-    {
       "medio": "El Global",
       "ambito": "prensa",
       "area": "Otros / Gestión",
@@ -264,16 +354,6 @@
       "fecha": "18/12 10:55"
     },
     {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "El cardiólogo Andrés Íñiguez Romo asume la Presidencia de Facme",
-      "resumen": "Profesión cristinaff@uni… Vie, 18/12/2026 - 10:49 Sociedades científicas La Asamblea General de la Federación de Asociaciones Científico Médicas Españolas (Facme), ha formalizado el nombramiento de Andrés Íñiguez Romo como nuevo…",
-      "enlace": "https://www.diariomedico.com/medicina/profesion/cardiologo-andres-iniguez-romo-asume-presidencia-facme.html",
-      "timestamp": 1797587364,
-      "fecha": "18/12 10:49"
-    },
-    {
       "medio": "Diariofarma",
       "ambito": "prensa",
       "area": "Otros / Gestión",
@@ -312,26 +392,6 @@
       "enlace": "https://elglobalfarma.com/politica/respuesta-rapida-coordinada-ccaa-europa-apuesta-reserva-estrategica-hibrida/",
       "timestamp": 1797582160,
       "fecha": "18/12 09:22"
-    },
-    {
-      "medio": "El Global",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Convenio de farmacia: ¿cuándo se publicará el nuevo acuerdo?",
-      "resumen": "Patronal y sindicatos firmarán el acuerdo el próximo 22 de diciembre y el texto deberá completar después su tramitación ante el Ministerio de Trabajo y el REGCON",
-      "enlace": "https://elglobalfarma.com/farmacia/convenio-farmacia-cuando-publicara-acuerdo/",
-      "timestamp": 1797582136,
-      "fecha": "18/12 09:22"
-    },
-    {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Cardiología",
-      "titulo": "RAIMCAT: una mina para la prevención de la muerte súbita",
-      "resumen": "Cardiología carmenfernandez Vie, 18/12/2026 - 09:00 Investigación La supervivencia con buen estado neurológico tras un paro cardíaco extrahospitalario en Cataluña ha aumentado del 9,2% al 11,8% entre 2022 y 2024. Este es uno de los…",
-      "enlace": "https://www.diariomedico.com/medicina/cardiologia/raimcat-mina-prevencion-muerte-subita.html",
-      "timestamp": 1797580800,
-      "fecha": "18/12 09:00"
     },
     {
       "medio": "Agencia SINC",
@@ -402,16 +462,6 @@
       "enlace": "https://diariofarma.com/2026/12/17/la-asamblea-del-cgcof-aprueba-los-presupuestos-y-fija-su-hoja-de-ruta-para-2027",
       "timestamp": 1797512860,
       "fecha": "17/12 14:07"
-    },
-    {
-      "medio": "Diariofarma",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Tres fármacos y tres indicaciones reciben propuesta de financiación en la última CIPM",
-      "resumen": "Los nuevos fármacos son Eurneffy, Zynyz y Trixeo Aerosphere, junto con nuevas indicaciones de Scemblix y Apixabán, en el marco de la prestación farmacéutica del Sistema Nacional de Salud.",
-      "enlace": "https://diariofarma.com/2026/12/17/la-cipm-cierra-2026-con-45-farmacos-y-42-indicaciones-aprobadas-para-financiacion",
-      "timestamp": 1797512073,
-      "fecha": "17/12 13:54"
     },
     {
       "medio": "ConSalud",
@@ -712,26 +762,6 @@
       "enlace": "http://www.fda.gov/news-events/press-announcements/fda-launches-global-reliance-disclosure-program-expand-patient-access-medicines-worldwide",
       "timestamp": 1794947536,
       "fecha": "17/11 21:32"
-    },
-    {
-      "medio": "FDA (EE.UU.)",
-      "ambito": "internacional",
-      "area": "Otros / Gestión",
-      "titulo": "FDA Approves First Drug Shown to Help Patients with Infantile-Onset Niemann-Pick Disease Type C Live Longer",
-      "resumen": "FDA approved Lembaz (adrabetadex) injection, the first treatment shown to help people with a severe form of Niemann-Pick disease type C (NPC) live longer.",
-      "enlace": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-drug-shown-help-patients-infantile-onset-niemann-pick-disease-type-c-live-longer",
-      "timestamp": 1794942922,
-      "fecha": "17/11 20:15"
-    },
-    {
-      "medio": "FDA (EE.UU.)",
-      "ambito": "internacional",
-      "area": "Cardiología",
-      "titulo": "FDA Approves First Factor Xla Inhibitor to Help Prevent Stroke in Certain Adults at High Risk",
-      "resumen": "FDA today approved Sunharbo (asundexian) 50 mg tablets, the first factor XIa (FXIa) inhibitor for use in combination with antiplatelet therapy to reduce the risk of stroke in adults following a recent mild-to-moderate non-cardioembolic…",
-      "enlace": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-factor-xla-inhibitor-help-prevent-stroke-certain-adults-high-risk",
-      "timestamp": 1794262546,
-      "fecha": "09/11 23:15"
     }
   ]
 }
