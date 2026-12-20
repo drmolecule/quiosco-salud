@@ -1,8 +1,38 @@
 {
-  "actualizado": "19/12/2026 19:30",
+  "actualizado": "20/12/2026 08:32",
   "fuentes_ok": 10,
-  "total": 74,
+  "total": 75,
   "noticias": [
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Eccema crónico de manos: retos diagnósticos y nuevas perspectivas terapéuticas",
+      "resumen": "Dermatología Francisco-Sanchez Dom, 20/12/2026 - 08:00 avances terapéuticos Un a enfermedad dolorosa, que no tiene cura y que no se puede ocultar. Un trastorno que provoca un picor continuo y deja marcas que causan vergüenza, visibles…",
+      "enlace": "https://www.diariomedico.com/medicina/dermatologia/eccema-cronico-manos-retos-diagnosticos-nuevas-perspectivas-terapeuticas.html",
+      "timestamp": 1797750000,
+      "fecha": "20/12 08:00"
+    },
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "La industria farmacéutica convierte la Navidad en motor de impacto social y local",
+      "resumen": "Empresas cristinareal Dom, 20/12/2026 - 08:00 RSC En el actual escenario económico y normativo, las políticas de Responsabilidad Social Corporativa (RSC) y los criterios ambientales, sociales y de gobernanza (ESG) forman parte indivisible…",
+      "enlace": "https://www.diariomedico.com/medicina/empresas/industria-farmaceutica-convierte-navidad-motor-impacto-social-local.html",
+      "timestamp": 1797750000,
+      "fecha": "20/12 08:00"
+    },
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Así funciona la nueva gasa eléctrica que acelera la cicatrización",
+      "resumen": "Dermatología Francisco-Sanchez Dom, 20/12/2026 - 08:00 INNOVACIÓN TERAPÉUTICA Una nueva y revolucionaria gasa , similar al algodón, transforma los pequeños movimientos del cuerpo en estimulación eléctrica, capaz de acelerar la…",
+      "enlace": "https://www.diariomedico.com/medicina/dermatologia/asi-funciona-nueva-gasa-electrica-acelera-cicatrizacion.html",
+      "timestamp": 1797750000,
+      "fecha": "20/12 08:00"
+    },
     {
       "medio": "Diariofarma",
       "ambito": "prensa",
@@ -44,24 +74,14 @@
       "fecha": "19/12 08:00"
     },
     {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Oncología y Hemato",
-      "titulo": "La advertencia de los oncólogos sobre el nuevo test que detecta más de 50 tipos de cáncer",
-      "resumen": "Oncología Francisco-Sanchez Sáb, 19/12/2026 - 08:00 Una modalidad de biopsia líquida La gran esperanza es conseguir detectar la presencia de un tumor con una simple extracción de sangre . Cuando la enfermedad todavía se encuentra en sus…",
-      "enlace": "https://www.diariomedico.com/medicina/oncologia/advertencia-oncologos-nuevo-test-detecta-mas-50-tipos-cancer.html",
-      "timestamp": 1797663600,
-      "fecha": "19/12 08:00"
-    },
-    {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Cardiología",
-      "titulo": "Esta Navidad se regala ciencia",
-      "resumen": "Investigación saradomingo Sáb, 19/12/2026 - 08:00 Solidaridad Navidad es sinónimo de alegría , ilusión y solidaridad. Compartir, ayudar a los demás. Por eso en estas fechas se apela un poquito más al corazón y se aprovecha para recaudar…",
-      "enlace": "https://www.diariomedico.com/medicina/investigacion/navidad-regala-ciencia.html",
-      "timestamp": 1797663600,
-      "fecha": "19/12 08:00"
+      "medio": "FDA (EE.UU.)",
+      "ambito": "internacional",
+      "area": "Otros / Gestión",
+      "titulo": "FDA Grants First Authorizations for Xylazine Detection Tests for Human Use",
+      "resumen": "FDA granted the first FDA marketing authorizations for drugs of abuse tests intended for the preliminary detection of xylazine.",
+      "enlace": "http://www.fda.gov/news-events/press-announcements/fda-grants-first-authorizations-xylazine-detection-tests-human-use",
+      "timestamp": 1797633276,
+      "fecha": "18/12 23:34"
     },
     {
       "medio": "FDA (EE.UU.)",
@@ -732,16 +752,6 @@
       "enlace": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-drug-treat-neurological-symptoms-type-3-gaucher-disease",
       "timestamp": 1795029206,
       "fecha": "18/11 20:13"
-    },
-    {
-      "medio": "FDA (EE.UU.)",
-      "ambito": "internacional",
-      "area": "Otros / Gestión",
-      "titulo": "FDA Launches the Global Reliance Disclosure Program to Expand Patient Access to Medicines Worldwide",
-      "resumen": "FDA today announced the Global Reliance Disclosure Program (GRDP), a landmark initiative that will fundamentally transform how the FDA's regulatory drug and biologic approval decisions are leveraged by health authorities around the world.",
-      "enlace": "http://www.fda.gov/news-events/press-announcements/fda-launches-global-reliance-disclosure-program-expand-patient-access-medicines-worldwide",
-      "timestamp": 1794947536,
-      "fecha": "17/11 21:32"
     }
   ]
 }
