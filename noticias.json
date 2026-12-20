@@ -1,8 +1,28 @@
 {
-  "actualizado": "20/12/2026 08:32",
+  "actualizado": "20/12/2026 14:01",
   "fuentes_ok": 10,
   "total": 75,
   "noticias": [
+    {
+      "medio": "Diariofarma",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "La POP plantea doce medidas para una prevención crónica equitativa en el SNS",
+      "resumen": "El Observatorio de la Atención al Paciente 2026 de la POP recoge doce propuestas para mejorar la prevención en pacientes crónicos, reforzar la coordinación comunitaria y corregir deficiencias en el registro clínico y los determinantes…",
+      "enlace": "https://diariofarma.com/2026/12/20/la-pop-plantea-doce-medidas-para-una-prevencion-cronica-equitativa-en-el-sns",
+      "timestamp": 1797767807,
+      "fecha": "20/12 12:56"
+    },
+    {
+      "medio": "Diariofarma",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "La MHRA refuerza la retirada de Uniphyllin 200 mg tras detectar liberación más rápida de lo esperado",
+      "resumen": "El regulador británico amplió la retirada de dos lotes de Uniphyllin 200 mg de liberación prolongada, con 17 236 envases vendidos, ante un posible aumento en la velocidad de absorción de teofilina y el consiguiente riesgo de reacciones…",
+      "enlace": "https://diariofarma.com/2026/12/20/la-mhra-refuerza-la-retirada-de-uniphyllin-200-mg-tras-detectar-liberacion-mas-rapida-de-lo-esperado",
+      "timestamp": 1797767300,
+      "fecha": "20/12 12:48"
+    },
     {
       "medio": "Diario Médico",
       "ambito": "prensa",
@@ -98,7 +118,7 @@
       "ambito": "prensa",
       "area": "Infecciosas y Vacunas",
       "titulo": "Aemps activa el despliegue para las presentaciones voluntarias de información electrónica (ePI)",
-      "resumen": "La EMA puso en marcha la iniciativa para toda la Unión Europea el pasado día14 para vacunas centralizadas,",
+      "resumen": "La EMA puso en marcha la iniciativa para toda la Unión Europea el pasado día 14 para vacunas centralizadas,",
       "enlace": "https://diariofarma.com/2026/12/18/la-aemps-activa-el-despliegue-de-las-presentaciones-voluntarias-de-la-informacion-electronica-de-producto-epi",
       "timestamp": 1797612326,
       "fecha": "18/12 17:45"
@@ -422,26 +442,6 @@
       "enlace": "https://www.agenciasinc.es/Noticias/la-metamorfosis-de-las-matematicas-por-la-ia-es-el-avance-cientifico-de-2026-segun-science",
       "timestamp": 1797534008,
       "fecha": "17/12 20:00"
-    },
-    {
-      "medio": "Diariofarma",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "El NCPE irlandés fija cinco criterios para usar IA en expedientes de evaluación sanitaria",
-      "resumen": "El National Centre for Pharmacoeconomics irlandés publica su postura sobre el uso de inteligencia artificial en expedientes de evaluación de tecnologías sanitarias, con cinco requisitos obligatorios que exigen transparencia, validación…",
-      "enlace": "https://diariofarma.com/2026/12/17/el-ncpe-irlandes-fija-cinco-criterios-para-usar-ia-en-expedientes-de-evaluacion-sanitaria",
-      "timestamp": 1797532945,
-      "fecha": "17/12 19:42"
-    },
-    {
-      "medio": "Diariofarma",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "La evaluación clínica conjunta europea se adapta a la revisión por fases de la EMA",
-      "resumen": "El Grupo de Coordinación de ETS respalda los informes de tres nuevos medicamentos, entre ellos daraxonrasib, el primero cuya evaluación clínica conjunta se adapta a un procedimiento de revisión por fases de la EMA, y eleva a nueve los…",
-      "enlace": "https://diariofarma.com/2026/12/17/la-evaluacion-clinica-conjunta-europea-se-adapta-a-la-revision-por-fases-de-la-ema",
-      "timestamp": 1797525760,
-      "fecha": "17/12 17:42"
     },
     {
       "medio": "ConSalud",
