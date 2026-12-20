@@ -1,8 +1,38 @@
 {
-  "actualizado": "20/12/2026 14:01",
+  "actualizado": "20/12/2026 19:30",
   "fuentes_ok": 10,
   "total": 75,
   "noticias": [
+    {
+      "medio": "Diariofarma",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Gimeno Feliu pide blindar la compra pública de valor en el futuro reglamento europeo",
+      "resumen": "El director del Observatorio de Contratación Pública plantea reforzar los objetivos estratégicos del futuro reglamento europeo, explicitar la pluralidad de adjudicatarios para asegurar el suministro y regular específicamente el pago por…",
+      "enlace": "https://diariofarma.com/2026/12/20/gimeno-feliu-propone-blindar-la-compra-publica-de-valor-en-el-futuro-reglamento-europeo",
+      "timestamp": 1797786600,
+      "fecha": "20/12 18:10"
+    },
+    {
+      "medio": "Diariofarma",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "TrialBlazer: la FDA lanza su primera gran reforma regulatoria de ensayos en 40 años",
+      "resumen": "El regulador americano revisa su marco de ensayos clínicos en EE. UU. y selecciona nueve parejas para el piloto Expedited IND",
+      "enlace": "https://diariofarma.com/2026/12/20/trialblazer-la-fda-lanza-su-primera-gran-reforma-regulatoria-de-ensayos-en-40-anos",
+      "timestamp": 1797786433,
+      "fecha": "20/12 18:07"
+    },
+    {
+      "medio": "Diariofarma",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "La Efpia pide evitar solapamientos regulatorios en DiversifyEU y proteger la innovación",
+      "resumen": "La organización europea advierte que el 71% de la producción farmacéutica destinada a exportación no oculta las barreras internas en Europa y reclama que DiversifyEU priorice la ley sectorial, las decisiones empresariales y el comercio…",
+      "enlace": "https://diariofarma.com/2026/12/20/la-efpia-pide-evitar-solapamientos-regulatorios-en-diversifyeu-y-proteger-la-innovacion",
+      "timestamp": 1797785614,
+      "fecha": "20/12 17:53"
+    },
     {
       "medio": "Diariofarma",
       "ambito": "prensa",
@@ -294,16 +324,6 @@
       "fecha": "18/12 12:22"
     },
     {
-      "medio": "Diariofarma",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "El convenio de Pafcan en Canarias asume las metas del Plan de Salud de 2026-2031",
-      "resumen": "Para las oficinas de farmacia de Canarias, el convenio supone un marco operativo estable para participar en el Programa de Ayuda al Fumador de Canarias (Pafcan) con reglas claras de acceso, cobro y confidencialidad",
-      "enlace": "https://diariofarma.com/2026/12/18/el-convenio-de-pafcan-en-canarias-asume-las-metas-del-plan-de-salud-de-2026-2031",
-      "timestamp": 1797592653,
-      "fecha": "18/12 12:17"
-    },
-    {
       "medio": "El Global",
       "ambito": "prensa",
       "area": "Otros / Gestión",
@@ -374,16 +394,6 @@
       "fecha": "18/12 11:35"
     },
     {
-      "medio": "Diariofarma",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "El CSD modifica las prohibiciones antidopaje en diuréticos, inhaladores y corticoides",
-      "resumen": "La Resolución de 14 de diciembre de 2026 del Consejo Superior de Deportes aprobó la Lista de prohibiciones 2027, vigente desde el 1 de enero de 2027, con precisiones sobre fármacos de uso clínico, vías de administración y umbrales…",
-      "enlace": "https://diariofarma.com/2026/12/18/el-csd-modifica-las-prohibiciones-antidopaje-en-diureticos-inhaladores-y-corticoides",
-      "timestamp": 1797588000,
-      "fecha": "18/12 11:00"
-    },
-    {
       "medio": "Agencia SINC",
       "ambito": "prensa",
       "area": "Infecciosas y Vacunas",
@@ -392,16 +402,6 @@
       "enlace": "https://www.agenciasinc.es/Noticias/el-aumento-de-la-temperatura-del-aire-influye-en-la-aparicion-de-enfermedades-infecciosas",
       "timestamp": 1797587702,
       "fecha": "18/12 10:55"
-    },
-    {
-      "medio": "Diariofarma",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "FarmaSENS: registrar barreras sensoriales en farmacia hospitalaria y adaptar el tratamiento",
-      "resumen": "El proyecto FarmaSENS, del Servicio de Farmacia del Hospital Comarcal d'Inca y distinguido en el VII Foro de Innovación de la SEFH, propone registrar una vez las dificultades visuales o auditivas del paciente para adaptar la información…",
-      "enlace": "https://diariofarma.com/2026/12/18/farmasens-un-proyecto-para-registrar-barreras-sensoriales-en-farmacia-hospitalaria-y-adaptar-cada-tratamiento",
-      "timestamp": 1797585388,
-      "fecha": "18/12 10:16"
     },
     {
       "medio": "El Global",
