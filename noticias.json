@@ -1,8 +1,168 @@
 {
-  "actualizado": "21/12/2026 14:02",
+  "actualizado": "21/12/2026 19:32",
   "fuentes_ok": 10,
-  "total": 73,
+  "total": 70,
   "noticias": [
+    {
+      "medio": "El Global",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "La Fundación Lilly aborda la relación entre ciencia y arte en un nuevo número de Revista de Occidente",
+      "resumen": "El monográfico reivindica la complementariedad de la ciencia y el arte como formas de explorar, interpretar y comprender la realidad",
+      "enlace": "https://elglobalfarma.com/industria/fundacion-lilly-ciencia-arte-revista-occidente/",
+      "timestamp": 1797871707,
+      "fecha": "21/12 17:48"
+    },
+    {
+      "medio": "Gaceta Médica",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Sanidad presenta una web para ayudar a las familias a acompañar a niños, niñas y adolescentes en su desarrollo sexual",
+      "resumen": "La plataforma ofrece contenidos elaborados por personas expertas para responder preguntas, iniciar conversaciones y abordar la sexualidad de manera adaptada a cada etapa",
+      "enlace": "https://gacetamedica.com/politica/sanidad-web-familias-acompanar-ninos-ninas-adolescentes-desarrollo-sexual/",
+      "timestamp": 1797871167,
+      "fecha": "21/12 17:39"
+    },
+    {
+      "medio": "Diariofarma",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Emer Cooke se despide de la EMA tras seis años: “El éxito nos pertenece a todos”",
+      "resumen": "En su mensaje de fin de año del 21 de diciembre de 2026, Emer Cooke se despidió de la Agencia Europea de Medicamentos antes del fin de su mandato el 30 de abril de 2027. María Jesús Lamas tomará el relevo a partir de mayo tras un balance…",
+      "enlace": "https://diariofarma.com/2026/12/21/emer-cooke-se-despide-de-la-ema-el-exito-nos-pertenece-a-todos-tras-seis-anos",
+      "timestamp": 1797870727,
+      "fecha": "21/12 17:32"
+    },
+    {
+      "medio": "El Global",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "La AEMPS registra un 13% más de incidentes graves relacionados con productos sanitarios",
+      "resumen": "La agencia evaluó 30.785 incidentes graves y 993 acciones correctivas de seguridad durante el año, un 4,75% más que en 2024",
+      "enlace": "https://elglobalfarma.com/politica/aemps-incidentes-graves-productos-sanitarios/",
+      "timestamp": 1797869818,
+      "fecha": "21/12 17:16"
+    },
+    {
+      "medio": "Diariofarma",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "La FDA propone usar métodos bayesianos para agilizar ensayos clínicos pediátricos",
+      "resumen": "El documento busca facilitar la extrapolación de datos de adultos y abre un plazo de consulta de 60 días.",
+      "enlace": "https://diariofarma.com/2026/12/21/la-fda-propone-usar-metodos-bayesianos-para-agilizar-ensayos-clinicos-pediatricos",
+      "timestamp": 1797869153,
+      "fecha": "21/12 17:05"
+    },
+    {
+      "medio": "El Global",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Las farmacias canarias tendrán que cumplir nuevos requisitos para prestar el servicio de SPD",
+      "resumen": "El proyecto de decreto, sometido a información pública, establece las condiciones de formación, instalaciones y trazabilidad para prestar este servicio farmacéutico",
+      "enlace": "https://elglobalfarma.com/farmacia/farmacias-canarias-nuevos-requisitos-servicio-spd/",
+      "timestamp": 1797868759,
+      "fecha": "21/12 16:59"
+    },
+    {
+      "medio": "Diariofarma",
+      "ambito": "prensa",
+      "area": "Oncología y Hemato",
+      "titulo": "Financiación, biotecnología y datos de salud, retos sanitarios de Europa para 2027",
+      "resumen": "Con el cierre del presupuesto 2021-2027, los Veintisiete afrontan en 2027 la tarea de asegurar fondos para el Plan Europeo de Lucha contra el Cáncer, modernizar la regulación de productos sanitarios y reforzar la respuesta ante…",
+      "enlace": "https://diariofarma.com/2026/12/21/financiacion-biotecnologia-y-datos-de-salud-retos-sanitarios-de-europa-para-2027",
+      "timestamp": 1797868098,
+      "fecha": "21/12 16:48"
+    },
+    {
+      "medio": "Gaceta Médica",
+      "ambito": "prensa",
+      "area": "Infecciosas y Vacunas",
+      "titulo": "Época de gripe en España: ¿tenemos más o menos casos que el año pasado?",
+      "resumen": "Los datos del SiVIRA empiezan a mostrar un repunte que difiere de campañas como la del año pasado, cuando el pico de infecciones llegó muy adelantado, pero que escala más alto que otros ejercicios cercanos",
+      "enlace": "https://gacetamedica.com/investigacion/epoca-gripe-espana-casos-ano-pasado/",
+      "timestamp": 1797866869,
+      "fecha": "21/12 16:27"
+    },
+    {
+      "medio": "El Global",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Cooke hace balance de su mandato al frente de la EMA: «Ha sido un privilegio trabajar por los pacientes, la salud pública y la ciencia»",
+      "resumen": "La actual directora ejecutiva de la EMA repasa los principales avances del organismo durante 2026 y anticipa los cambios que marcarán su actividad en 2027",
+      "enlace": "https://elglobalfarma.com/industria/cooke-balance-mandato-ema/",
+      "timestamp": 1797865503,
+      "fecha": "21/12 16:05"
+    },
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Gotas de más, recetas erróneas y dosis duplicadas: el peligro oculto de la vitamina D",
+      "resumen": "Farmacia Comunitaria Lucía de Mingo Lun, 21/12/2026 - 16:00 Con los ojos abiertos Una pauta de calcifediol registrada en horas en lugar de en semanas. Una dispensación que no se corresponde con la frecuencia prescrita. Un paciente que…",
+      "enlace": "https://www.diariomedico.com/farmacia/comunitaria/gotas-mas-recetas-erroneas-dosis-duplicadas-peligro-oculto-vitamina-d.html",
+      "timestamp": 1797865200,
+      "fecha": "21/12 16:00"
+    },
+    {
+      "medio": "Gaceta Médica",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "PP y Vox cierran el acuerdo sobre la Presidencia de Congreso y Senado a la espera de concretar los compromisos en sanidad",
+      "resumen": "El PP ostentará las presidencias del Congreso y del Senado, mientras que Vox tendrá representación en ambas mesas",
+      "enlace": "https://gacetamedica.com/politica/pp-vox-acuerdo-sanidad-cortes-sanidad/",
+      "timestamp": 1797864274,
+      "fecha": "21/12 15:44"
+    },
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Inmunología y Reuma",
+      "titulo": "El SAS indemniza con 5.571 euros a un paciente por retrasar el diagnóstico de una artritis séptica tras una artroscopia",
+      "resumen": "Profesión soledadvalle Lun, 21/12/2026 - 15:29 Acuerdo El Servicio Andaluz de Salud (SAS) ha reconocido su responsabilidad patrimonial por el retraso en el diagnóstico de una artritis séptica tras una artroscopia de rodilla practicada a…",
+      "enlace": "https://www.diariomedico.com/medicina/profesion/sas-indemniza-5571-euros-paciente-retrasar-diagnostico-artritis-septica-artroscopia.html",
+      "timestamp": 1797863340,
+      "fecha": "21/12 15:29"
+    },
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Oncología y Hemato",
+      "titulo": "Resultados prometedores de una terapia CAR-T en mieloma múltiple en recaída y de nuevo diagnóstico",
+      "resumen": "Hematología y Hemoterapia cristinareal Lun, 21/12/2026 - 15:03 Anitocabtagén autoleucel Una terapia CAR-T en investigación muestra una elevada eficacia en pacientes con mieloma múltiple (MM) en recaída o refractario que habían recibido…",
+      "enlace": "https://www.diariomedico.com/medicina/hematologia/resultados-prometedores-terapia-car-t-mieloma-multiple-recaida-nuevo-diagnostico.html",
+      "timestamp": 1797861834,
+      "fecha": "21/12 15:03"
+    },
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Nuevo encontronazo médicos-enfermeras a cuenta de la enfermería de práctica avanzada",
+      "resumen": "Profesión Rosalía Sierra Lun, 21/12/2026 - 14:40 Competencias La publicación del Marco de referencia para el desarrollo e implantación de la Enfermera de Práctica Avanzada (EPA) en el Sistema Nacional de Salud (SNS) ha abierto un nuevo…",
+      "enlace": "https://www.diariomedico.com/medicina/profesion/nuevo-encontronazo-medicos-enfermeras-cuenta-enfermeria-practica-avanzada.html",
+      "timestamp": 1797860418,
+      "fecha": "21/12 14:40"
+    },
+    {
+      "medio": "EMA",
+      "ambito": "regulacion",
+      "area": "Otros / Gestión",
+      "titulo": "Emer Cooke, EMA’s Executive Director: 2026 end-of-year message",
+      "resumen": "It has been another remarkable…, This gives us a glimpse of the more agile regulatory system we are working to build: one that supports innovation and helps promising treatments reach patients sooner,…",
+      "enlace": "https://www.ema.europa.eu/en/news/emer-cooke-emas-executive-director-2026-end-year-message",
+      "timestamp": 1797858963,
+      "fecha": "21/12 14:16"
+    },
+    {
+      "medio": "Gaceta Médica",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "El ISCIII alerta de las carencias en el asesoramiento sobre el consumo de pescado durante el embarazo",
+      "resumen": "Las autoras del estudio advierten de que las recomendaciones no siempre se incorporan adecuadamente a las guías clínicas de nutrición y cuidados",
+      "enlace": "https://gacetamedica.com/investigacion/isciii-carencias-asesoramiento-consumo-pescado-embarazo/",
+      "timestamp": 1797857995,
+      "fecha": "21/12 13:59"
+    },
     {
       "medio": "Gaceta Médica",
       "ambito": "prensa",
@@ -28,7 +188,7 @@
       "ambito": "prensa",
       "area": "Endocrino y Metab.",
       "titulo": "Infarma Barcelona 2027 avanza su programa científico con foco en el cuidado del paciente",
-      "resumen": "El programa científico de la cita barcelones se centra en la longevidad, la obesidad, la ciberseguridad y el papel del farmacéutico ante la IA",
+      "resumen": "El programa científico de la cita barcelonesa se centra en la longevidad, la obesidad, la ciberseguridad y el papel del farmacéutico ante la IA",
       "enlace": "https://diariofarma.com/2026/12/21/infarma-barcelona-2027-avanza-su-programa-cientifico-con-foco-en-el-cuidado-del-paciente",
       "timestamp": 1797856929,
       "fecha": "21/12 13:42"
@@ -52,6 +212,16 @@
       "enlace": "https://elglobalfarma.com/politica/sanidad-nuevo-informe-financiacion-medicamentos-cipm/",
       "timestamp": 1797855852,
       "fecha": "21/12 13:24"
+    },
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Jesús Arzúa revalida la presidencia de MIR España",
+      "resumen": "MIR Rosalía Sierra Lun, 21/12/2026 - 13:20 Asamblea general La Asociación MIR España (AME) mantendrá durante 2027 al frente de su dirección a la candidatura AME Impulso-Crecemos contigo, respaldada por unanimidad en la Asamblea General…",
+      "enlace": "https://www.diariomedico.com/medicina/medico-joven/mir/jesus-arzua-revalida-presidencia-mir-espana.html",
+      "timestamp": 1797855657,
+      "fecha": "21/12 13:20"
     },
     {
       "medio": "Diariofarma",
@@ -234,96 +404,6 @@
       "fecha": "21/12 10:51"
     },
     {
-      "medio": "Gaceta Médica",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Jesús Arzúa y su directiva continuarán al frente de la Asociación MIR España durante 2027",
-      "resumen": "La candidatura AME IMPULSO plantea auditorías anuales de las unidades docentes y mejoras en las condiciones laborales y formativas de los residentes",
-      "enlace": "https://gacetamedica.com/profesion/ame-impulso-asociacion-mir-espana-2027/",
-      "timestamp": 1797845936,
-      "fecha": "21/12 10:38"
-    },
-    {
-      "medio": "El Global",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "La AEMPS actualiza Herramienta de Información Farmacogenómica",
-      "resumen": "La actualización incluye nuevas autorizaciones y cambios en fichas técnicas desde julio de 2025",
-      "enlace": "https://elglobalfarma.com/politica/aemps-actualiza-herramienta-informacion-farmacogenomica/",
-      "timestamp": 1797845470,
-      "fecha": "21/12 10:31"
-    },
-    {
-      "medio": "Gaceta Médica",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "El CGE reivindica la autonomía enfermera frente a las críticas de la OMC a la EPA",
-      "resumen": "El Consejo General de Enfermería sostiene que el desarrollo de la práctica avanzada no requiere la tutela ni la autorización de otras profesiones sanitarias",
-      "enlace": "https://gacetamedica.com/profesion/cge-enfermera-criticas-omc-epa/",
-      "timestamp": 1797843087,
-      "fecha": "21/12 09:51"
-    },
-    {
-      "medio": "Gaceta Médica",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "El coronavirus MERS abre nuevas incógnitas tras detectarse tres casos sin origen identificado en China",
-      "resumen": "La OMS ha informado que las investigaciones continúan para esclarecer las posibles vías de transmisión",
-      "enlace": "https://gacetamedica.com/investigacion/coronavirus-mers-nuevas-incognitas-tres-casos-china/",
-      "timestamp": 1797842795,
-      "fecha": "21/12 09:46"
-    },
-    {
-      "medio": "El Global",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Jesús Cabrera (CCOO): «La reducción de jornada del convenio de farmacia debe servir de referencia para futuras reivindicaciones»",
-      "resumen": "El responsable de Negociación Colectiva Privada de FSS-CCOO analiza en una entrevista a El GlobalFarma el acuerdo, las mejoras laborales alcanzadas y las reivindicaciones que seguirán sobre la mesa en la próxima negociación",
-      "enlace": "https://elglobalfarma.com/farmacia/jesus-cabrera-ccoo-convenio-farmacia-referencia-futuras-reivindicaciones/",
-      "timestamp": 1797840934,
-      "fecha": "21/12 09:15"
-    },
-    {
-      "medio": "El Global",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Fink-Hooijer (HERA): «Es necesario avanzar en cadenas de suministro y capacidad de fabricación más sólidas»",
-      "resumen": "El GlobalFarma entrevista a la directora general de la HERA para abordar los principales retos de la UE en materia de preparación y respuesta ante amenazas para la salud",
-      "enlace": "https://elglobalfarma.com/politica/fink-hooijer-hera-avanzar-cadenas-suministro-capacidad-fabricacion-solidas/",
-      "timestamp": 1797840843,
-      "fecha": "21/12 09:14"
-    },
-    {
-      "medio": "Gaceta Médica",
-      "ambito": "prensa",
-      "area": "Oncología y Hemato",
-      "titulo": "Una nueva estrategia frente al mieloma múltiple: “Los pacientes agradecen cuando los tratamientos se terminan”",
-      "resumen": "La hematóloga Paula Rodríguez-Otero analiza la combinación de talquetamab y teclistamab de duración finita que ha demostrado una reducción del 89% del riesgo de progresión de la enfermedad",
-      "enlace": "https://gacetamedica.com/investigacion/nueva-estrategia-mieloma-multiple-pacientes-agradecen-tratamientos-terminan/",
-      "timestamp": 1797840795,
-      "fecha": "21/12 09:13"
-    },
-    {
-      "medio": "El Global",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Cuenta atrás para la firma del convenio de farmacia",
-      "resumen": "Patronal y sindicatos formalizarán el 22 de diciembre el acuerdo que recoge una subida salarial del 15% y una reducción de jornada de seis horas en 2028",
-      "enlace": "https://elglobalfarma.com/farmacia/convenio-farmacia-cuenta-atras-firma/",
-      "timestamp": 1797840681,
-      "fecha": "21/12 09:11"
-    },
-    {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Ruiz-Escudero: \"Para gobernar y coordinar de verdad con las CCAA se necesita experiencia y conocimiento del área, no solo teoría\"",
-      "resumen": "Política y Normativa Lucía de Mingo Lun, 21/12/2026 - 08:00 Entrevista Resolver el conflicto con la profesión médica, garantizar una financiación sanitaria suficiente, mejorar el acceso a la innovación farmacéutica y recuperar la…",
-      "enlace": "https://www.diariomedico.com/medicina/politica/ruiz-escudero-gobernar-coordinar-verdad-ccaa-necesita-experiencia-conocimiento-area-teoria.html",
-      "timestamp": 1797836400,
-      "fecha": "21/12 08:00"
-    },
-    {
       "medio": "Diariofarma",
       "ambito": "prensa",
       "area": "Otros / Gestión",
@@ -332,96 +412,6 @@
       "enlace": "https://diariofarma.com/2026/12/20/la-biotech-act-cierra-2026-sin-postura-del-parlamento-y-con-el-consejo-dividido-por-el-ccp",
       "timestamp": 1797800468,
       "fecha": "20/12 22:01"
-    },
-    {
-      "medio": "Diariofarma",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Gimeno Feliu pide blindar la compra pública de valor en el futuro reglamento europeo",
-      "resumen": "El director del Observatorio de Contratación Pública plantea reforzar los objetivos estratégicos del futuro reglamento europeo, explicitar la pluralidad de adjudicatarios para asegurar el suministro y regular específicamente el pago por…",
-      "enlace": "https://diariofarma.com/2026/12/20/gimeno-feliu-propone-blindar-la-compra-publica-de-valor-en-el-futuro-reglamento-europeo",
-      "timestamp": 1797786600,
-      "fecha": "20/12 18:10"
-    },
-    {
-      "medio": "Diariofarma",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "TrialBlazer: la FDA lanza su primera gran reforma regulatoria de ensayos en 40 años",
-      "resumen": "El regulador americano revisa su marco de ensayos clínicos en EE. UU. y selecciona nueve parejas para el piloto Expedited IND",
-      "enlace": "https://diariofarma.com/2026/12/20/trialblazer-la-fda-lanza-su-primera-gran-reforma-regulatoria-de-ensayos-en-40-anos",
-      "timestamp": 1797786433,
-      "fecha": "20/12 18:07"
-    },
-    {
-      "medio": "Diariofarma",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "La Efpia pide evitar solapamientos regulatorios en DiversifyEU y proteger la innovación",
-      "resumen": "La organización europea advierte que el 71% de la producción farmacéutica destinada a exportación no oculta las barreras internas en Europa y reclama que DiversifyEU priorice la ley sectorial, las decisiones empresariales y el comercio…",
-      "enlace": "https://diariofarma.com/2026/12/20/la-efpia-pide-evitar-solapamientos-regulatorios-en-diversifyeu-y-proteger-la-innovacion",
-      "timestamp": 1797785614,
-      "fecha": "20/12 17:53"
-    },
-    {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Eccema crónico de manos: retos diagnósticos y nuevas perspectivas terapéuticas",
-      "resumen": "Dermatología Francisco-Sanchez Dom, 20/12/2026 - 08:00 avances terapéuticos Un a enfermedad dolorosa, que no tiene cura y que no se puede ocultar. Un trastorno que provoca un picor continuo y deja marcas que causan vergüenza, visibles…",
-      "enlace": "https://www.diariomedico.com/medicina/dermatologia/eccema-cronico-manos-retos-diagnosticos-nuevas-perspectivas-terapeuticas.html",
-      "timestamp": 1797750000,
-      "fecha": "20/12 08:00"
-    },
-    {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "La industria farmacéutica convierte la Navidad en motor de impacto social y local",
-      "resumen": "Empresas cristinareal Dom, 20/12/2026 - 08:00 RSC En el actual escenario económico y normativo, las políticas de Responsabilidad Social Corporativa (RSC) y los criterios ambientales, sociales y de gobernanza (ESG) forman parte indivisible…",
-      "enlace": "https://www.diariomedico.com/medicina/empresas/industria-farmaceutica-convierte-navidad-motor-impacto-social-local.html",
-      "timestamp": 1797750000,
-      "fecha": "20/12 08:00"
-    },
-    {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Así funciona la nueva gasa eléctrica que acelera la cicatrización",
-      "resumen": "Dermatología Francisco-Sanchez Dom, 20/12/2026 - 08:00 INNOVACIÓN TERAPÉUTICA Una nueva y revolucionaria gasa , similar al algodón, transforma los pequeños movimientos del cuerpo en estimulación eléctrica, capaz de acelerar la…",
-      "enlace": "https://www.diariomedico.com/medicina/dermatologia/asi-funciona-nueva-gasa-electrica-acelera-cicatrizacion.html",
-      "timestamp": 1797750000,
-      "fecha": "20/12 08:00"
-    },
-    {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Así transcurre el día del examen: de la entrada al aula a las cuatro horas y media de prueba",
-      "resumen": "MIR Rosalía Sierra Sáb, 19/12/2026 - 12:02 Videoconsejos para afrontar el examen MIR El examen MIR no empieza cuando el aspirante responde a la primera pregunta. Antes hay que localizar el aula, acreditar la identidad y esperar a que el…",
-      "enlace": "https://www.diariomedico.com/medicina/medico-joven/mir/asi-transcurre-dia-examen-entrada-aula-cuatro-horas-media-prueba.html",
-      "timestamp": 1797678168,
-      "fecha": "19/12 12:02"
-    },
-    {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Neurología",
-      "titulo": "Nueva 'ventana de oportunidad' farmacológica para síndrome de Down",
-      "resumen": "Neurología raquelserrano Sáb, 19/12/2026 - 08:00 Primeras etapas de la vida Un estudio español en modelos animales ha demostrado que es posible revertir y normalizar alteraciones neuronales propias del síndrome de Down, como el número de…",
-      "enlace": "https://www.diariomedico.com/medicina/neurologia/nueva-ventana-oportunidad-farmacologica-sindrome-down.html",
-      "timestamp": 1797663600,
-      "fecha": "19/12 08:00"
-    },
-    {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Endocrino y Metab.",
-      "titulo": "'Ceguera' familiar ante la patología crónica más prevalente de la infancia",
-      "resumen": "Medicina Preventiva y Salud Pública cristinareal Sáb, 19/12/2026 - 08:00 Pilares de la Salud La enfermedad crónica más prevalente entre la población pediátrica española es la obesidad infantil. Así lo recordaron los protagonistas del…",
-      "enlace": "https://www.diariomedico.com/medicina/medicina-preventiva/ceguera-familiar-patologia-cronica-mas-prevalente-infancia.html",
-      "timestamp": 1797663600,
-      "fecha": "19/12 08:00"
     },
     {
       "medio": "FDA (EE.UU.)",
@@ -532,16 +522,6 @@
       "enlace": "https://www.consalud.es/autonomias/asturias/el-huca-impulsa-una-unidad-de-investigacion-clinica-de-335-metros-cuadrados-en-un-ano-record-de-646-estudios-activos.html",
       "timestamp": 1797516559,
       "fecha": "17/12 15:09"
-    },
-    {
-      "medio": "ConSalud",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "andalucía | El SAS moderniza el sistema de elección de cargos intermedios para adaptarlo a la doctrina judicial que exime a interinos",
-      "resumen": "andalucía: El SAS moderniza el sistema de elección de cargos intermedios para adaptarlo a la doctrina judicial que exime a interinos",
-      "enlace": "https://www.consalud.es/autonomias/andalucia/el-sas-moderniza-el-sistema-de-eleccion-de-cargos-intermedios-para-adaptarlo-doctrina-judicial-que-exime-a-interinos.html",
-      "timestamp": 1797510090,
-      "fecha": "17/12 13:21"
     },
     {
       "medio": "Agencia SINC",
@@ -682,16 +662,6 @@
       "enlace": "https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-7-10-december-2026",
       "timestamp": 1796986860,
       "fecha": "11/12 12:01"
-    },
-    {
-      "medio": "EMA",
-      "ambito": "regulacion",
-      "area": "Infecciosas y Vacunas",
-      "titulo": "New report provides first EU-level analysis of antimicrobial use by animal species",
-      "resumen": "The European Medicines Agency (EMA) has published the third European Sales and Use of Antimicrobials for Veterinary Medicine (ESUAvet) report with data covering 2025. For the…, The third ESUAvet report strengthens EU surveillance through…",
-      "enlace": "https://www.ema.europa.eu/en/news/new-report-provides-first-eu-level-analysis-antimicrobial-use-animal-species",
-      "timestamp": 1796677828,
-      "fecha": "07/12 22:10"
     },
     {
       "medio": "FDA (EE.UU.)",
