@@ -1,8 +1,318 @@
 {
-  "actualizado": "21/12/2026 08:31",
+  "actualizado": "21/12/2026 14:02",
   "fuentes_ok": 10,
-  "total": 74,
+  "total": 73,
   "noticias": [
+    {
+      "medio": "Gaceta Médica",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Dos millones de euros por una ortodoncia: el detalle que hundió la demanda",
+      "resumen": "SABER MÁS DE RESPONSABILIDAD CIVIL Una paciente reclamó a su odontóloga una indemnización millonaria por un tratamiento de ortodoncia. El detalle decisivo fue lo que ocurrió después: abandonó el tratamiento y mantuvo los brackets durante…",
+      "enlace": "https://gacetamedica.com/profesion/dos-millones-euros-ortodoncia-detalle-hundio-demanda/",
+      "timestamp": 1797857678,
+      "fecha": "21/12 13:54"
+    },
+    {
+      "medio": "El Global",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Infarma Barcelona 2027 avanza sus primeros ponentes y abre la convocatoria de pósteres",
+      "resumen": "El congreso, que se celebrará del 16 al 18 de marzo, adelanta los principales temas de su programa científico y ofrece una mención especial de 1.000 euros para trabajos de farmacéuticos colegiados en Barcelona",
+      "enlace": "https://elglobalfarma.com/farmacia/infarma-barcelona-2027-primeros-ponentes-convocatoria-posteres/",
+      "timestamp": 1797857266,
+      "fecha": "21/12 13:47"
+    },
+    {
+      "medio": "Diariofarma",
+      "ambito": "prensa",
+      "area": "Endocrino y Metab.",
+      "titulo": "Infarma Barcelona 2027 avanza su programa científico con foco en el cuidado del paciente",
+      "resumen": "El programa científico de la cita barcelones se centra en la longevidad, la obesidad, la ciberseguridad y el papel del farmacéutico ante la IA",
+      "enlace": "https://diariofarma.com/2026/12/21/infarma-barcelona-2027-avanza-su-programa-cientifico-con-foco-en-el-cuidado-del-paciente",
+      "timestamp": 1797856929,
+      "fecha": "21/12 13:42"
+    },
+    {
+      "medio": "El Global",
+      "ambito": "prensa",
+      "area": "Neurología",
+      "titulo": "La farmacia hospitalaria personaliza la atención a los pacientes con migraña con el modelo CMO",
+      "resumen": "La SEFH impulsa la adaptación del modelo de Atención Farmacéutica CMO a los pacientes con migraña, una nueva metodología para mejorar la adherencia y el seguimiento terapéutico",
+      "enlace": "https://elglobalfarma.com/farmacia/farmacia-hospitalaria-personaliza-pacientes-migrana-modelo-cmo/",
+      "timestamp": 1797856740,
+      "fecha": "21/12 13:39"
+    },
+    {
+      "medio": "El Global",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Sanidad publica un nuevo informe de financiación de medicamentos de la CIPM",
+      "resumen": "En la décima ronda del año 2026 Sanidad ha incluido Veoza (Astellas)",
+      "enlace": "https://elglobalfarma.com/politica/sanidad-nuevo-informe-financiacion-medicamentos-cipm/",
+      "timestamp": 1797855852,
+      "fecha": "21/12 13:24"
+    },
+    {
+      "medio": "Diariofarma",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "El Hospital Universitario de Navarra logra el sello Q-PEX en consultas a pacientes externos",
+      "resumen": "El 4,3 % de sus 71.000 dispensaciones se envió a los domicilios de pacientes vulnerables.",
+      "enlace": "https://diariofarma.com/2026/12/21/el-hospital-universitario-de-navarra-logra-el-sello-q-pex-en-farmacia-a-pacientes-externos",
+      "timestamp": 1797855219,
+      "fecha": "21/12 13:13"
+    },
+    {
+      "medio": "Diariofarma",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "La Aemps actualiza HIGEA y clasifica por niveles la utilidad de los test farmacogenéticos",
+      "resumen": "La base de datos de biomarcadores farmacogenómicos de la Aemps añade una clasificación en requerido, recomendado, útil e informativo. No sustituye a las fichas técnicas, que siguen siendo el documento de referencia con validez regulatoria.",
+      "enlace": "https://diariofarma.com/2026/12/21/la-aemps-actualiza-higea-y-clasifica-por-niveles-la-utilidad-de-los-test-farmacogeneticos",
+      "timestamp": 1797854721,
+      "fecha": "21/12 13:05"
+    },
+    {
+      "medio": "Diariofarma",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Unanimidad en Andalucía para sancionar agresiones sanitarias con hasta 60.000 euros",
+      "resumen": "La comunidad cuenta por primera vez con un régimen administrativo sancionador específico para castigar insultos, amenazas o agresiones físicas contra el personal sanitario que no lleguen a constituir delito penal, con multas entre 300 y…",
+      "enlace": "https://diariofarma.com/2026/12/21/unanimidad-en-andalucia-para-sancionar-agresiones-sanitarias-con-hasta-60-000-euros",
+      "timestamp": 1797854546,
+      "fecha": "21/12 13:02"
+    },
+    {
+      "medio": "Diariofarma",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Cataluña moviliza 26 millones para potenciar la investigación en terapias avanzadas",
+      "resumen": "El programa busca conectar la capacidad científica con las necesidades asistenciales y reforzar el acceso.",
+      "enlace": "https://diariofarma.com/2026/12/21/cataluna-moviliza-26-millones-en-2027-para-potenciar-la-investigacion-en-terapias-avanzadas",
+      "timestamp": 1797853994,
+      "fecha": "21/12 12:53"
+    },
+    {
+      "medio": "Gaceta Médica",
+      "ambito": "prensa",
+      "area": "Oncología y Hemato",
+      "titulo": "La Fe destina más de 920.000 euros a incorporar 27 nuevos ecógrafos",
+      "resumen": "Los nuevos equipos se destinan a áreas como Cardiología, Anestesia y Reanimación, Medicina Intensiva, Hematología y Neurología",
+      "enlace": "https://gacetamedica.com/profesion/fe-incorporar-nuevos-ecografos/",
+      "timestamp": 1797853867,
+      "fecha": "21/12 12:51"
+    },
+    {
+      "medio": "Gaceta Médica",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Sanidad publica dos guías para abordar las autolesiones en jóvenes y facilitar el acompañamiento desde su entorno",
+      "resumen": "Estudios nacionales estiman que las autolesiones afectan al 12-15% de las personas de entre 18 y 30 años y hasta a uno de cada tres adolescentes de 12 a 16 años",
+      "enlace": "https://gacetamedica.com/politica/sanidad-guias-autolesiones-jovenes-acompanamiento/",
+      "timestamp": 1797853261,
+      "fecha": "21/12 12:41"
+    },
+    {
+      "medio": "Diariofarma",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Canarias somete a información pública el decreto que regulará el servicio de SPD en farmacias",
+      "resumen": "Las 356 oficinas de farmacia canarias que preparan sistemas personalizados de dosificación dispondrán de tres meses para adaptarse al futuro decreto autonómico, que prohíbe la subcontratación del servicio y obliga a conservar los…",
+      "enlace": "https://diariofarma.com/2026/12/21/canarias-somete-a-informacion-publica-el-decreto-que-regulara-el-servicio-de-spd-en-farmacias",
+      "timestamp": 1797853217,
+      "fecha": "21/12 12:40"
+    },
+    {
+      "medio": "El Global",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "La EFPIA defiende la competitividad europea como principal estrategia para reforzar la seguridad del suministro de medicamentos",
+      "resumen": "La patronal europea recuerda que el 71% de la producción farmacéutica de la UE se destina a la exportación, lo que genera más de 1.000 millones de euros diarios",
+      "enlace": "https://elglobalfarma.com/industria/efpia-competitividad-europea-estrategia-seguridad-suministro-medicamentos/",
+      "timestamp": 1797852753,
+      "fecha": "21/12 12:32"
+    },
+    {
+      "medio": "Agencia SINC",
+      "ambito": "prensa",
+      "area": "Cardiología",
+      "titulo": "Crean una ‘esponja molecular’ que reduce la inflamación del corazón",
+      "resumen": "Un equipo del Centro Nacional de Investigaciones Cardiovasculares Carlos III ha identificado una molécula que favorece la inflamación cardíaca y han revelado que, al bloquearla, reduce el daño en ratones con miocarditis autoinmune. El…",
+      "enlace": "https://www.agenciasinc.es/Noticias/crean-una-esponja-molecular-que-reduce-la-inflamacion-del-corazon",
+      "timestamp": 1797852604,
+      "fecha": "21/12 12:30"
+    },
+    {
+      "medio": "Agencia SINC",
+      "ambito": "prensa",
+      "area": "Respiratorio",
+      "titulo": "¿Qué se sabe sobre las infecciones de MERS-CoV vistas en China?",
+      "resumen": "El pasado 18 de diciembre, China notificó el contagio de tres personas con coronavirus del síndrome respiratorio de Oriente Medio y el fallecimiento de una de ellas. Por lo general, la infección en humanos con este virus puede ocurrir a…",
+      "enlace": "https://www.agenciasinc.es/Noticias/que-se-sabe-sobre-las-infecciones-de-mers-cov-vistas-en-china",
+      "timestamp": 1797851362,
+      "fecha": "21/12 12:09"
+    },
+    {
+      "medio": "El Global",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Nuevos servicios y financiación estable: las claves del concierto de farmacia en Galicia",
+      "resumen": "El acuerdo entre el Sergas y los cuatro Colegios Oficiales de Farmacéuticos de Galicia entrará en vigor el 1 de enero y tendrá una vigencia inicial de dos años",
+      "enlace": "https://elglobalfarma.com/farmacia/nuevos-servicios-financiacion-estable-claves-concierto-farmacia-galicia/",
+      "timestamp": 1797850095,
+      "fecha": "21/12 11:48"
+    },
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Infecciosas y Vacunas",
+      "titulo": "Una molécula diseñada con IA asesta un doble golpe a bacterias ocultas en células humanas",
+      "resumen": "Investigación raquelserrano Lun, 21/12/2026 - 11:47 Importante reto en infecciones Un antibiótico capaz de frenar el crecimiento de las bacterias en una placa de laboratorio puede experimentar dificultades para alcanzarlas cuando se…",
+      "enlace": "https://www.diariomedico.com/medicina/investigacion/molecula-disenada-ia-asesta-doble-golpe-bacterias-ocultas-celulas-humanas.html",
+      "timestamp": 1797850052,
+      "fecha": "21/12 11:47"
+    },
+    {
+      "medio": "El Global",
+      "ambito": "prensa",
+      "area": "Respiratorio",
+      "titulo": "La Comisión Europea amplía la indicación de Enflonsia a niños de hasta 24 meses en su segunda temporada de VRS",
+      "resumen": "La ampliación de la indicación se basa en la trayectoria de MSD en la investigación y la prevención de enfermedades infecciosas, y extiende la prevención de la enfermedad del tracto respiratorio inferior",
+      "enlace": "https://elglobalfarma.com/industria/comision-europea-amplia-indicacion-enflonsia-ninos-24-meses-segunda-temporada-vrs/",
+      "timestamp": 1797849806,
+      "fecha": "21/12 11:43"
+    },
+    {
+      "medio": "Agencia SINC",
+      "ambito": "prensa",
+      "area": "Oncología y Hemato",
+      "titulo": "Desarrollan nanofármacos magnéticos prometedores para mejorar el tratamiento del cáncer de colon",
+      "resumen": "Los nuevos nanofármacos combinan tres aplicaciones: administración controlada de quimioterapia, generación de calor mediante hipertermia magnética y su potencial utilización como agentes de contraste en resonancia magnética. Los estudios…",
+      "enlace": "https://www.agenciasinc.es/Noticias/desarrollan-nanofarmacos-magneticos-prometedores-para-mejorar-el-tratamiento-del-cancer-de-colon",
+      "timestamp": 1797848692,
+      "fecha": "21/12 11:24"
+    },
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Oncología y Hemato",
+      "titulo": "La quimioterapia llega a casa: el Niño Jesús atiende a 31 menores en seis meses",
+      "resumen": "Pediatría saradomingo Lun, 21/12/2026 - 11:18 Atención domiciliaria La Unidad de Hospitalización Oncohematológica en Domicilio del Hospital Infantil Niño Jesús ha alcanzado cien servicios atendidos, beneficiando a 31 menores. Es los…",
+      "enlace": "https://www.diariomedico.com/medicina/pediatria/quimioterapia-llega-casa-nino-jesus-atiende-31-menores-seis-meses.html",
+      "timestamp": 1797848324,
+      "fecha": "21/12 11:18"
+    },
+    {
+      "medio": "Gaceta Médica",
+      "ambito": "prensa",
+      "area": "Oncología y Hemato",
+      "titulo": "El VHIO traza un mapa de puntos débiles del cáncer para orientar nuevas terapias antitumorales",
+      "resumen": "Los resultados de este trabajo abren la puerta a desarrollar nuevos tratamientos dirigidos y superar algunas limitaciones de las terapias actuales en cáncer de mama avanzado",
+      "enlace": "https://gacetamedica.com/investigacion/vhio-mapa-puntos-debiles-cancer-terapias-antitumorales/",
+      "timestamp": 1797847946,
+      "fecha": "21/12 11:12"
+    },
+    {
+      "medio": "Gaceta Médica",
+      "ambito": "prensa",
+      "area": "Endocrino y Metab.",
+      "titulo": "Cantabria ampliará a 38 las enfermedades detectables mediante la prueba del talón en el primer semestre de 2027",
+      "resumen": "En lo que va de legislatura, ha incrementado de 12 a 29 el número de patologías endocrino-metabólicas que la denominada ‘prueba del talón’ es capaz de revelar",
+      "enlace": "https://gacetamedica.com/politica/cantabria-enfermedades-detectables-prueba-talon-primer-semestre-2027/",
+      "timestamp": 1797847095,
+      "fecha": "21/12 10:58"
+    },
+    {
+      "medio": "Gaceta Médica",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "La música, la Navidad y las quinielas para Sanidad",
+      "resumen": "Estos días pasa lo de siempre: quien no está en las quinielas quiere colocar ahí su nombre y quien realmente puede pasar a la terna final todavía no lo sabe",
+      "enlace": "https://gacetamedica.com/opinion/sanidad-ministro-quinielas/",
+      "timestamp": 1797846683,
+      "fecha": "21/12 10:51"
+    },
+    {
+      "medio": "Gaceta Médica",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Jesús Arzúa y su directiva continuarán al frente de la Asociación MIR España durante 2027",
+      "resumen": "La candidatura AME IMPULSO plantea auditorías anuales de las unidades docentes y mejoras en las condiciones laborales y formativas de los residentes",
+      "enlace": "https://gacetamedica.com/profesion/ame-impulso-asociacion-mir-espana-2027/",
+      "timestamp": 1797845936,
+      "fecha": "21/12 10:38"
+    },
+    {
+      "medio": "El Global",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "La AEMPS actualiza Herramienta de Información Farmacogenómica",
+      "resumen": "La actualización incluye nuevas autorizaciones y cambios en fichas técnicas desde julio de 2025",
+      "enlace": "https://elglobalfarma.com/politica/aemps-actualiza-herramienta-informacion-farmacogenomica/",
+      "timestamp": 1797845470,
+      "fecha": "21/12 10:31"
+    },
+    {
+      "medio": "Gaceta Médica",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "El CGE reivindica la autonomía enfermera frente a las críticas de la OMC a la EPA",
+      "resumen": "El Consejo General de Enfermería sostiene que el desarrollo de la práctica avanzada no requiere la tutela ni la autorización de otras profesiones sanitarias",
+      "enlace": "https://gacetamedica.com/profesion/cge-enfermera-criticas-omc-epa/",
+      "timestamp": 1797843087,
+      "fecha": "21/12 09:51"
+    },
+    {
+      "medio": "Gaceta Médica",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "El coronavirus MERS abre nuevas incógnitas tras detectarse tres casos sin origen identificado en China",
+      "resumen": "La OMS ha informado que las investigaciones continúan para esclarecer las posibles vías de transmisión",
+      "enlace": "https://gacetamedica.com/investigacion/coronavirus-mers-nuevas-incognitas-tres-casos-china/",
+      "timestamp": 1797842795,
+      "fecha": "21/12 09:46"
+    },
+    {
+      "medio": "El Global",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Jesús Cabrera (CCOO): «La reducción de jornada del convenio de farmacia debe servir de referencia para futuras reivindicaciones»",
+      "resumen": "El responsable de Negociación Colectiva Privada de FSS-CCOO analiza en una entrevista a El GlobalFarma el acuerdo, las mejoras laborales alcanzadas y las reivindicaciones que seguirán sobre la mesa en la próxima negociación",
+      "enlace": "https://elglobalfarma.com/farmacia/jesus-cabrera-ccoo-convenio-farmacia-referencia-futuras-reivindicaciones/",
+      "timestamp": 1797840934,
+      "fecha": "21/12 09:15"
+    },
+    {
+      "medio": "El Global",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Fink-Hooijer (HERA): «Es necesario avanzar en cadenas de suministro y capacidad de fabricación más sólidas»",
+      "resumen": "El GlobalFarma entrevista a la directora general de la HERA para abordar los principales retos de la UE en materia de preparación y respuesta ante amenazas para la salud",
+      "enlace": "https://elglobalfarma.com/politica/fink-hooijer-hera-avanzar-cadenas-suministro-capacidad-fabricacion-solidas/",
+      "timestamp": 1797840843,
+      "fecha": "21/12 09:14"
+    },
+    {
+      "medio": "Gaceta Médica",
+      "ambito": "prensa",
+      "area": "Oncología y Hemato",
+      "titulo": "Una nueva estrategia frente al mieloma múltiple: “Los pacientes agradecen cuando los tratamientos se terminan”",
+      "resumen": "La hematóloga Paula Rodríguez-Otero analiza la combinación de talquetamab y teclistamab de duración finita que ha demostrado una reducción del 89% del riesgo de progresión de la enfermedad",
+      "enlace": "https://gacetamedica.com/investigacion/nueva-estrategia-mieloma-multiple-pacientes-agradecen-tratamientos-terminan/",
+      "timestamp": 1797840795,
+      "fecha": "21/12 09:13"
+    },
+    {
+      "medio": "El Global",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Cuenta atrás para la firma del convenio de farmacia",
+      "resumen": "Patronal y sindicatos formalizarán el 22 de diciembre el acuerdo que recoge una subida salarial del 15% y una reducción de jornada de seis horas en 2028",
+      "enlace": "https://elglobalfarma.com/farmacia/convenio-farmacia-cuenta-atras-firma/",
+      "timestamp": 1797840681,
+      "fecha": "21/12 09:11"
+    },
     {
       "medio": "Diario Médico",
       "ambito": "prensa",
@@ -17,7 +327,7 @@
       "medio": "Diariofarma",
       "ambito": "prensa",
       "area": "Otros / Gestión",
-      "titulo": "La Biotech Act cierra 2026 sin postura del Parlamento y con el Consejo dividido por el CCP",
+      "titulo": "La Biotech Act cierra 2026 sin postura del Parlamento y el Consejo dividido por el CCP",
       "resumen": "La Biotech Act termina el año sin posición del Parlamento ni del Consejo. La prórroga del CCP enfrenta a los Estados, la exención de fabricación de biosimilares gana peso y la propuesta española de acceso suma apoyos con Padilla en…",
       "enlace": "https://diariofarma.com/2026/12/20/la-biotech-act-cierra-2026-sin-postura-del-parlamento-y-con-el-consejo-dividido-por-el-ccp",
       "timestamp": 1797800468,
@@ -54,26 +364,6 @@
       "fecha": "20/12 17:53"
     },
     {
-      "medio": "Diariofarma",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "La POP plantea doce medidas para una prevención crónica equitativa en el SNS",
-      "resumen": "El Observatorio de la Atención al Paciente 2026 de la POP recoge doce propuestas para mejorar la prevención en pacientes crónicos, reforzar la coordinación comunitaria y corregir deficiencias en el registro clínico y los determinantes…",
-      "enlace": "https://diariofarma.com/2026/12/20/la-pop-plantea-doce-medidas-para-una-prevencion-cronica-equitativa-en-el-sns",
-      "timestamp": 1797767807,
-      "fecha": "20/12 12:56"
-    },
-    {
-      "medio": "Diariofarma",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "La MHRA refuerza la retirada de Uniphyllin 200 mg tras detectar liberación más rápida de lo esperado",
-      "resumen": "El regulador británico amplió la retirada de dos lotes de Uniphyllin 200 mg de liberación prolongada, con 17 236 envases vendidos, ante un posible aumento en la velocidad de absorción de teofilina y el consiguiente riesgo de reacciones…",
-      "enlace": "https://diariofarma.com/2026/12/20/la-mhra-refuerza-la-retirada-de-uniphyllin-200-mg-tras-detectar-liberacion-mas-rapida-de-lo-esperado",
-      "timestamp": 1797767300,
-      "fecha": "20/12 12:48"
-    },
-    {
       "medio": "Diario Médico",
       "ambito": "prensa",
       "area": "Otros / Gestión",
@@ -102,16 +392,6 @@
       "enlace": "https://www.diariomedico.com/medicina/dermatologia/asi-funciona-nueva-gasa-electrica-acelera-cicatrizacion.html",
       "timestamp": 1797750000,
       "fecha": "20/12 08:00"
-    },
-    {
-      "medio": "Diariofarma",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Galicia prevé eliminar la facturación con el cupón precinto en un plazo de seis meses",
-      "resumen": "El nuevo concierto de prestación farmacéutica, que entrará en vigor el 1 de enero de 2027, contempla alcanzar una cobertura del identificador digital del 80% en tres meses y reforzar la actividad asistencial de las farmacias comunitarias.",
-      "enlace": "https://diariofarma.com/2026/12/19/galicia-preve-eliminar-la-facturacion-con-el-cupon-precinto-en-un-plazo-de-seis-meses",
-      "timestamp": 1797681233,
-      "fecha": "19/12 12:53"
     },
     {
       "medio": "Diario Médico",
@@ -164,16 +444,6 @@
       "fecha": "18/12 17:47"
     },
     {
-      "medio": "Diariofarma",
-      "ambito": "prensa",
-      "area": "Infecciosas y Vacunas",
-      "titulo": "Aemps activa el despliegue para las presentaciones voluntarias de información electrónica (ePI)",
-      "resumen": "La EMA puso en marcha la iniciativa para toda la Unión Europea el pasado día 14 para vacunas centralizadas.",
-      "enlace": "https://diariofarma.com/2026/12/18/la-aemps-activa-el-despliegue-de-las-presentaciones-voluntarias-de-la-informacion-electronica-de-producto-epi",
-      "timestamp": 1797612326,
-      "fecha": "18/12 17:45"
-    },
-    {
       "medio": "FDA (EE.UU.)",
       "ambito": "internacional",
       "area": "Otros / Gestión",
@@ -182,106 +452,6 @@
       "enlace": "http://www.fda.gov/news-events/press-announcements/fda-finalizes-guidances-aimed-reducing-risk-tuberculosis-transmission-and-sepsis-risk-through",
       "timestamp": 1797603787,
       "fecha": "18/12 15:23"
-    },
-    {
-      "medio": "Gaceta Médica",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Raquel Murillo (A.M.A) recibe el Premio a la Excelencia del Hospital Universitario Santa Cristina",
-      "resumen": "El hospital público de la Comunidad de Madrid ha reconocido la trayectoria de Raquel Murillo, directora general de A.M.A., por su contribución a la protección y defensa de los profesionales sanitarios",
-      "enlace": "https://gacetamedica.com/profesion/raquel-murillo-a-m-a-premio-hospital-universitario-santa-cristina/",
-      "timestamp": 1797599153,
-      "fecha": "18/12 14:05"
-    },
-    {
-      "medio": "El Global",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Linovera, de B. Braun, certificado para el cuidado de la piel de pacientes pediátricos",
-      "resumen": "La certificación, conforme al Reglamento MDR, incluye el uso de Linovera y Linovera emulsión en niños, lactantes y neonatos de muy bajo peso al nacer (≥0,5 kg), siempre bajo supervisión de un profesional sanitario",
-      "enlace": "https://elglobalfarma.com/industria/linovera-b-braun-cuidado-piel-pacientes-pediatricos/",
-      "timestamp": 1797598875,
-      "fecha": "18/12 14:01"
-    },
-    {
-      "medio": "Gaceta Médica",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "La Comunidad Valenciana aprueba una OPE con 5.744 plazas tras el acuerdo unánime con los sindicatos",
-      "resumen": "Con 1.114 vacantes para el colectivo médico y 1.303 de enfermería, la nueva Oferta Pública de Empleo fija el mapa de acceso y especialidades asistenciales",
-      "enlace": "https://gacetamedica.com/profesion/ope-comunidad-valenciana-5744-plazas-acuerdo-sindicatos/",
-      "timestamp": 1797598091,
-      "fecha": "18/12 13:48"
-    },
-    {
-      "medio": "El Global",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Una puerta abierta en la EMA",
-      "resumen": "La relevancia de su nominación al frente de la EMA ha quedado patente en la respuesta que ha suscitado, con muestras de reconocimiento tanto desde las distintas administraciones públicas como desde el conjunto del sector sanitario",
-      "enlace": "https://elglobalfarma.com/opinion/editorial/puerta-abierta-ema/",
-      "timestamp": 1797597804,
-      "fecha": "18/12 13:43"
-    },
-    {
-      "medio": "Gaceta Médica",
-      "ambito": "prensa",
-      "area": "Infecciosas y Vacunas",
-      "titulo": "La gripe llama a la puerta en Navidad",
-      "resumen": "La situación epidemiológica nacional mantiene, por ahora, una intensidad baja, pero el repunte registrado en Madrid recuerda la importancia de no bajar la guardia ante unas semanas marcadas por los encuentros y los desplazamientos",
-      "enlace": "https://gacetamedica.com/opinion/editoriales/gripe-llama-puerta-navidad/",
-      "timestamp": 1797597631,
-      "fecha": "18/12 13:40"
-    },
-    {
-      "medio": "El Global",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "¿Cuánto tardan en estar disponibles los nuevos medicamentos en España frente a otros países?",
-      "resumen": "Un informe de IQVIA examina las diferencias en acceso a nuevas terapias en EEUU, la Unión Europea, Japón y China entre 2015 y 2024",
-      "enlace": "https://elglobalfarma.com/politica/disponibles-medicamentos-espana-paises/",
-      "timestamp": 1797596748,
-      "fecha": "18/12 13:25"
-    },
-    {
-      "medio": "El Global",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "El nuevo concierto de farmacia en Galicia abre la puerta a eliminar el cupón precinto",
-      "resumen": "El nuevo concierto farmacéutico, que entrará en vigor el 1 de enero, busca reforzar la función asistencial de las farmacias comunitarias",
-      "enlace": "https://elglobalfarma.com/politica/convierto-farmacia-galicia-eliminar-cupon-precinto/",
-      "timestamp": 1797596397,
-      "fecha": "18/12 13:19"
-    },
-    {
-      "medio": "Gaceta Médica",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Madrid aprueba sus Presupuestos para 2027 con 1.169 millones de euros adicionales para Sanidad",
-      "resumen": "Las cuentas autonómicas, que ascienden a 32.911 millones de euros, incorporan una deducción en el tramo autonómico del IRPF para las ayudas que reciben los afectados por la talidomida",
-      "enlace": "https://gacetamedica.com/politica/madrid-presupuestos-2027-incremento-sanidad/",
-      "timestamp": 1797596329,
-      "fecha": "18/12 13:18"
-    },
-    {
-      "medio": "Gaceta Médica",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Andalucía perfila la estrategia ‘Talento SAS’ para estructurar el retorno y la fidelización de sanitarios",
-      "resumen": "El Servicio Andaluz de Salud articula un plan integral fundamentado en tres ejes operativos para acompañar la vida laboral del personal sanitario, al tiempo que consolida mejoras salariales, una carrera profesional flexible y procesos de…",
-      "enlace": "https://gacetamedica.com/profesion/andalucia-estrategia-talento-sas-retorno-fidelizacion-sanitarios/",
-      "timestamp": 1797595801,
-      "fecha": "18/12 13:10"
-    },
-    {
-      "medio": "Gaceta Médica",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "El brote de ébola en la República Democrática del Congo supera los 13.300 casos confirmados y los 6.700 fallecimientos",
-      "resumen": "La OMS reclama una tregua de al menos seis meses para facilitar la respuesta sanitaria frente a una epidemia que continúa extendiéndose por ocho provincias del país y cuya evolución está condicionada por la violencia armada y las…",
-      "enlace": "https://gacetamedica.com/investigacion/brote-ebola-republica-democratica-congo-supera-13300-casos-confirmados-6700-fallecimientos/",
-      "timestamp": 1797595531,
-      "fecha": "18/12 13:05"
     },
     {
       "medio": "Agencia SINC",
@@ -294,76 +464,6 @@
       "fecha": "18/12 13:00"
     },
     {
-      "medio": "Diariofarma",
-      "ambito": "prensa",
-      "area": "Oncología y Hemato",
-      "titulo": "Clínic-Idibaps inicia un ensayo fase I con CAR-T académica para mama HER2+",
-      "resumen": "El estudio ARI-HER2 arranca el reclutamiento en tres hospitales españoles para probar una terapia celular CAR-T de baja afinidad frente a HER2 en pacientes con cáncer de mama HER2 positivo avanzado que progresaron tras tratamientos previos.",
-      "enlace": "https://diariofarma.com/2026/12/18/clinic-idibaps-inicia-un-ensayo-fase-i-con-car-t-academica-para-mama-her2",
-      "timestamp": 1797595152,
-      "fecha": "18/12 12:59"
-    },
-    {
-      "medio": "Diariofarma",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Rob Davis (MSD) presidirá la Ifpma y el BCR a partir de febrero de 2027",
-      "resumen": "La federación internacional renueva su cúpula directiva para el periodo 2027-2028 con el relevo de Thomas Schinecker (Roche) y el foco en el acceso, la innovación y la colaboración con los gobiernos.",
-      "enlace": "https://diariofarma.com/2026/12/18/rob-davis-msd-presidira-la-ifpma-y-el-bcr-a-partir-de-febrero-de-2027",
-      "timestamp": 1797594661,
-      "fecha": "18/12 12:51"
-    },
-    {
-      "medio": "Gaceta Médica",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Marina Díaz Marsá es la nueva presidenta de la Fundación Española de Psiquiatría y Salud Mental",
-      "resumen": "La especialista en Psiquiatría asume la dirección de la entidad por un periodo de dos años con el objetivo de erradicar el estigma y reforzar el rigor científico",
-      "enlace": "https://gacetamedica.com/profesion/marina-diaz-marsa-nueva-presidenta-fundacion-espanola-psiquiatria-salud-mental/",
-      "timestamp": 1797593849,
-      "fecha": "18/12 12:37"
-    },
-    {
-      "medio": "Gaceta Médica",
-      "ambito": "prensa",
-      "area": "Infecciosas y Vacunas",
-      "titulo": "Hallan una nueva variante genética vinculada a la resistencia a los antibióticos que permitirá aplicar tratamientos más eficaces",
-      "resumen": "La investigación, realizada de forma conjunta por el Hospital Universitario Torrecárdenas de Almería y el Hospital Son Espases de Mallorca, logró caracterizar la variante PDC-713 en la cepa HUT-02",
-      "enlace": "https://gacetamedica.com/investigacion/nueva-variante-genetica-vinculada-resistencia-antibioticos/",
-      "timestamp": 1797592967,
-      "fecha": "18/12 12:22"
-    },
-    {
-      "medio": "El Global",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "La sostenibilidad de la industria farmacéutica empieza en su cadena de suministro",
-      "resumen": "ROVI refuerza la evaluación de sus proveedores con criterios ambientales, sociales y éticos, un ámbito cada vez más relevante para que las compañías farmacéuticas extiendan sus compromisos de sostenibilidad",
-      "enlace": "https://elglobalfarma.com/industria/rsc-mas/sostenibilidad-industria-farmaceutica-empieza-cadena-suministro/",
-      "timestamp": 1797592462,
-      "fecha": "18/12 12:14"
-    },
-    {
-      "medio": "Gaceta Médica",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "La sostenibilidad de la industria farmacéutica empieza en su cadena de suministro",
-      "resumen": "ROVI refuerza la evaluación de sus proveedores con criterios ambientales, sociales y éticos, un ámbito cada vez más relevante para que las compañías farmacéuticas extiendan sus compromisos de sostenibilidad",
-      "enlace": "https://gacetamedica.com/investigacion/rsc/sostenibilidad-industria-farmaceutica-empieza-cadena-suministro-rovi/",
-      "timestamp": 1797592123,
-      "fecha": "18/12 12:08"
-    },
-    {
-      "medio": "Gaceta Médica",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Cádiz encara el 2027 con 32,5 millones para un nuevo hospital y el impulso de sus centros de salud",
-      "resumen": "El proyecto de presupuestos de la Junta de Andalucía reservará 32,5 millones de euros para cinco centros de salud clave de la provincia y destinará nueve millones de euros a la redacción del proyecto básico del futuro hospital de la capital",
-      "enlace": "https://gacetamedica.com/profesion/cadiz-2027-325-millones-nuevo-hospital-impulso-centros-salud/",
-      "timestamp": 1797591858,
-      "fecha": "18/12 12:04"
-    },
-    {
       "medio": "EMA",
       "ambito": "regulacion",
       "area": "Otros / Gestión",
@@ -372,16 +472,6 @@
       "enlace": "https://www.ema.europa.eu/en/news/ema-business-hours-over-holiday-period-3",
       "timestamp": 1797591600,
       "fecha": "18/12 12:00"
-    },
-    {
-      "medio": "El Global",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Carmen Álvarez Lorenzo, primera mujer al frente de la Real Academia de Farmacia de Galicia",
-      "resumen": "La catedrática de la Universidade de Santiago de Compostela y Premio Nacional de Investigación 2026 fue elegida en la reunión celebrada el pasado 16 de diciembre y asumirá la presidencia a principios de 2027, en sustitución de Ángel…",
-      "enlace": "https://elglobalfarma.com/farmacia/carmen-alvarez-lorenzo-real-academia-farmacia-galicia/",
-      "timestamp": 1797591014,
-      "fecha": "18/12 11:50"
     },
     {
       "medio": "Agencia SINC",
@@ -394,16 +484,6 @@
       "fecha": "18/12 11:39"
     },
     {
-      "medio": "El Global",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Hefame propone digitalizar la carga y descarga junto a las farmacias con datos en tiempo real",
-      "resumen": "La responsable de Transporte de la cooperativa destaca la importancia de establecer zonas de descarga en todas las farmacias y de organizar horarios de acceso urbano que faciliten el reparto esencial de medicamentos",
-      "enlace": "https://elglobalfarma.com/farmacia/hefame-digitalizar-carga-descarga-farmacias-tiempo-real/",
-      "timestamp": 1797590141,
-      "fecha": "18/12 11:35"
-    },
-    {
       "medio": "Agencia SINC",
       "ambito": "prensa",
       "area": "Infecciosas y Vacunas",
@@ -412,36 +492,6 @@
       "enlace": "https://www.agenciasinc.es/Noticias/el-aumento-de-la-temperatura-del-aire-influye-en-la-aparicion-de-enfermedades-infecciosas",
       "timestamp": 1797587702,
       "fecha": "18/12 10:55"
-    },
-    {
-      "medio": "El Global",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Rob Davis (MSD) será el nuevo presidente de la IFPMA a partir de febrero de 2027",
-      "resumen": "Tras conocerse su nombramiento, Davis ha defendido el papel de la industria farmacéutica como socio de los gobiernos",
-      "enlace": "https://elglobalfarma.com/industria/rob-davis-msd-presidente-ifpma-febrero-2027/",
-      "timestamp": 1797583513,
-      "fecha": "18/12 09:45"
-    },
-    {
-      "medio": "El Global",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Elena Jiménez (FEFE): «El acuerdo del convenio de farmacia logra un equilibrio entre las condiciones laborales y la realidad del sector»",
-      "resumen": "La secretaria general de FEFE repasa en El GlobalFarma las claves del convenio de farmacia, su impacto en las condiciones laborales y los retos económicos y organizativos de las oficinas de farmacia",
-      "enlace": "https://elglobalfarma.com/farmacia/elena-jimenez-fefe-acuerdo-convenio-farmacia-condiciones-laborales-sector/",
-      "timestamp": 1797582397,
-      "fecha": "18/12 09:26"
-    },
-    {
-      "medio": "El Global",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Hacia una respuesta rápida y coordinada con las CCAA y Europa: la apuesta por una reserva estratégica híbrida",
-      "resumen": "El informe 'Resiliencia sanitaria en España: Preparación y respuesta ante emergencias sanitarias. Prioridades para transformar planes y capacidades en una respuesta efectiva', elaborado por FUNDAMED, propone estudiar una reserva…",
-      "enlace": "https://elglobalfarma.com/politica/respuesta-rapida-coordinada-ccaa-europa-apuesta-reserva-estrategica-hibrida/",
-      "timestamp": 1797582160,
-      "fecha": "18/12 09:22"
     },
     {
       "medio": "Agencia SINC",
@@ -494,36 +544,6 @@
       "fecha": "17/12 13:21"
     },
     {
-      "medio": "ConSalud",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "país vasco | El gasto interno en I+D en biotecnología crece un 4,6% y alcanza los 202,6 millones en País Vasco en 2025",
-      "resumen": "país vasco: El gasto interno en I+D en biotecnología crece un 4,6% y alcanza los 202,6 millones en País Vasco en 2025",
-      "enlace": "https://www.consalud.es/autonomias/pais-vasco/el-gasto-interno-en-i-d-en-biotecnologia-crece-un-46-y-alcanza-los-2026-millones-en-euskadi-en-2025.html",
-      "timestamp": 1797510001,
-      "fecha": "17/12 13:20"
-    },
-    {
-      "medio": "ConSalud",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "avances | Qué es el glicocálix endotelial, potencial biomarcador para el diagnóstico y diana terapéutico en la anafilaxia",
-      "resumen": "avances: Qué es el glicocálix endotelial, potencial biomarcador para el diagnóstico y diana terapéutico en la anafilaxia",
-      "enlace": "https://www.consalud.es/pacientes/pacientes-avances/que-es-el-glicocalix-endotelial-potencial-biomarcador-para-el-diagnostico-y-diana-terapeutico-en-la-anafilaxia.html",
-      "timestamp": 1797508580,
-      "fecha": "17/12 12:56"
-    },
-    {
-      "medio": "ConSalud",
-      "ambito": "prensa",
-      "area": "Neurología",
-      "titulo": "pacientes | La neumonía se sitúa como principal causa inmediata de muerte en pacientes con demencia y párkinson",
-      "resumen": "pacientes: La neumonía se sitúa como principal causa inmediata de muerte en pacientes con demencia y párkinson",
-      "enlace": "https://www.consalud.es/pacientes/la-neumonia-se-situa-como-principal-causa-inmediata-de-muerte-en-pacientes-con-demencia-y-parkinson.html",
-      "timestamp": 1797508499,
-      "fecha": "17/12 12:54"
-    },
-    {
       "medio": "Agencia SINC",
       "ambito": "prensa",
       "area": "Neurología",
@@ -552,36 +572,6 @@
       "enlace": "https://www.agenciasinc.es/Noticias/estados-unidos-aprueba-el-primer-analisis-de-sangre-para-detectar-multiples-tipos-de-cancer",
       "timestamp": 1797504880,
       "fecha": "17/12 11:54"
-    },
-    {
-      "medio": "Agencia SINC",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Los neandertales retiraban la carne de sus muertos, pero no como alimento",
-      "resumen": "El análisis de restos de hace unos 57 000 años en un yacimiento del suroeste de Francia revela que los cadáveres humanos recibieron un tratamiento diferente al de los animales cazados. Las marcas óseas apuntan a prácticas cuyas…",
-      "enlace": "https://www.agenciasinc.es/Noticias/los-neandertales-retiraban-la-carne-de-sus-muertos-pero-no-como-alimento",
-      "timestamp": 1797497187,
-      "fecha": "17/12 09:46"
-    },
-    {
-      "medio": "Agencia SINC",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Descubren en Orce una fortificación de hace 4 500 años",
-      "resumen": "La campaña arqueológica en el yacimiento del Cerro de la Virgen ha sacado a la luz más de 45 metros de muralla y una vivienda de la Edad del Bronce adosada a su exterior. Los trabajos, retomados tras más de dos décadas de inactividad,…",
-      "enlace": "https://www.agenciasinc.es/Noticias/descubren-en-orce-una-fortificacion-de-hace-4-500-anos",
-      "timestamp": 1797494403,
-      "fecha": "17/12 09:00"
-    },
-    {
-      "medio": "Agencia SINC",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Los cantantes de heavy metal registran una mayor mortalidad que los bateristas, en contra del mito de Spinal Tap",
-      "resumen": "Al contrario de lo que mostraba la película ochentera This is Spinal Tap, los miembros que tocaban la batería en los grupos de heavy metal no mueren con más frecuencia. Un nuevo estudio muestra que la tasa más alta la tienen los vocalistas.",
-      "enlace": "https://www.agenciasinc.es/Noticias/los-cantantes-de-heavy-metal-registran-una-mayor-mortalidad-que-los-bateristas-en-contra-del-mito-de-spinal-tap",
-      "timestamp": 1797492003,
-      "fecha": "17/12 08:20"
     },
     {
       "medio": "EMA",
