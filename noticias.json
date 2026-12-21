@@ -1,8 +1,28 @@
 {
-  "actualizado": "20/12/2026 19:30",
+  "actualizado": "21/12/2026 08:31",
   "fuentes_ok": 10,
-  "total": 75,
+  "total": 74,
   "noticias": [
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Ruiz-Escudero: \"Para gobernar y coordinar de verdad con las CCAA se necesita experiencia y conocimiento del área, no solo teoría\"",
+      "resumen": "Política y Normativa Lucía de Mingo Lun, 21/12/2026 - 08:00 Entrevista Resolver el conflicto con la profesión médica, garantizar una financiación sanitaria suficiente, mejorar el acceso a la innovación farmacéutica y recuperar la…",
+      "enlace": "https://www.diariomedico.com/medicina/politica/ruiz-escudero-gobernar-coordinar-verdad-ccaa-necesita-experiencia-conocimiento-area-teoria.html",
+      "timestamp": 1797836400,
+      "fecha": "21/12 08:00"
+    },
+    {
+      "medio": "Diariofarma",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "La Biotech Act cierra 2026 sin postura del Parlamento y con el Consejo dividido por el CCP",
+      "resumen": "La Biotech Act termina el año sin posición del Parlamento ni del Consejo. La prórroga del CCP enfrenta a los Estados, la exención de fabricación de biosimilares gana peso y la propuesta española de acceso suma apoyos con Padilla en…",
+      "enlace": "https://diariofarma.com/2026/12/20/la-biotech-act-cierra-2026-sin-postura-del-parlamento-y-con-el-consejo-dividido-por-el-ccp",
+      "timestamp": 1797800468,
+      "fecha": "20/12 22:01"
+    },
     {
       "medio": "Diariofarma",
       "ambito": "prensa",
@@ -148,7 +168,7 @@
       "ambito": "prensa",
       "area": "Infecciosas y Vacunas",
       "titulo": "Aemps activa el despliegue para las presentaciones voluntarias de información electrónica (ePI)",
-      "resumen": "La EMA puso en marcha la iniciativa para toda la Unión Europea el pasado día 14 para vacunas centralizadas,",
+      "resumen": "La EMA puso en marcha la iniciativa para toda la Unión Europea el pasado día 14 para vacunas centralizadas.",
       "enlace": "https://diariofarma.com/2026/12/18/la-aemps-activa-el-despliegue-de-las-presentaciones-voluntarias-de-la-informacion-electronica-de-producto-epi",
       "timestamp": 1797612326,
       "fecha": "18/12 17:45"
@@ -292,16 +312,6 @@
       "enlace": "https://diariofarma.com/2026/12/18/rob-davis-msd-presidira-la-ifpma-y-el-bcr-a-partir-de-febrero-de-2027",
       "timestamp": 1797594661,
       "fecha": "18/12 12:51"
-    },
-    {
-      "medio": "Diariofarma",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Carmen Álvarez, primera mujer al frente de la Real Academia de Farmacia de Galicia",
-      "resumen": "La corporación farmacéutica gallega abrió el tránsito hacia una nueva etapa directiva, con toma de posesión prevista a principios de 2027 y continuidad en la mayor parte de la Junta de Gobierno.",
-      "enlace": "https://diariofarma.com/2026/12/18/carmen-alvarez-primera-mujer-al-frente-de-la-real-academia-de-farmacia-de-galicia",
-      "timestamp": 1797593945,
-      "fecha": "18/12 12:39"
     },
     {
       "medio": "Gaceta Médica",
@@ -514,16 +524,6 @@
       "fecha": "17/12 12:54"
     },
     {
-      "medio": "ConSalud",
-      "ambito": "prensa",
-      "area": "Infecciosas y Vacunas",
-      "titulo": "Infecciosas | El VRS provoca complicaciones clínicas, deterioro de calidad y carga de enfermedad en adultos mayores",
-      "resumen": "Infecciosas: El VRS provoca complicaciones clínicas, deterioro de calidad y carga de enfermedad en adultos mayores",
-      "enlace": "https://www.consalud.es/pacientes/infecciosas/un-estudio-advierte-que-el-vrs-provoca-complicaciones-clinicas-deterioro-de-calidad-y-carga-de-enfermedad-en-adultos-mayores.html",
-      "timestamp": 1797508420,
-      "fecha": "17/12 12:53"
-    },
-    {
       "medio": "Agencia SINC",
       "ambito": "prensa",
       "area": "Neurología",
@@ -532,16 +532,6 @@
       "enlace": "https://www.agenciasinc.es/Noticias/la-forma-de-las-neuronas-podria-ser-la-clave-para-explicar-la-complejidad-de-los-circuitos-cerebrales-humanos",
       "timestamp": 1797507070,
       "fecha": "17/12 12:31"
-    },
-    {
-      "medio": "ConSalud",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Comunidad Madrid | Madrid alcanza los 85,7 años de esperanza de vida y lidera la Unión Europea",
-      "resumen": "Comunidad Madrid: Madrid alcanza los 85,7 años de esperanza de vida y lidera la Unión Europea",
-      "enlace": "https://www.consalud.es/autonomias/c-madrid/madrid-alcanza-los-857-anos-de-esperanza-de-vida-y-lidera-la-union-europea.html",
-      "timestamp": 1797505938,
-      "fecha": "17/12 12:12"
     },
     {
       "medio": "Agencia SINC",
