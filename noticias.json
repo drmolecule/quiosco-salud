@@ -1,8 +1,138 @@
 {
-  "actualizado": "22/12/2026 14:00",
+  "actualizado": "22/12/2026 19:31",
   "fuentes_ok": 10,
-  "total": 71,
+  "total": 66,
   "noticias": [
+    {
+      "medio": "Diariofarma",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "“Como reguladores, no podemos quedarnos al margen del reto de mejorar el acceso”",
+      "resumen": "María Jesús Lamas, directora de la Aemps y nominada para dirigir la Agencia Europea de Medicamentos (EMA), explica a Diariofarma cómo quiere afrontar desde su nueva responsabilidad las puesta en marcha de la nueva legislación, el acceso…",
+      "enlace": "https://diariofarma.com/2026/12/22/como-reguladores-no-podemos-quedarnos-al-margen-del-reto-de-mejorar-el-acceso",
+      "timestamp": 1797961440,
+      "fecha": "22/12 18:44"
+    },
+    {
+      "medio": "Gaceta Médica",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "El PSOE constituye los equipos que definirán su proyecto autonómico y las futuras propuestas sanitarias",
+      "resumen": "La Comisión Gestora aprueba la celebración de una conferencia política autonómica y ratifica las direcciones de sus grupos parlamentarios de cara a la XVI Legislatura",
+      "enlace": "https://gacetamedica.com/politica/psoe-equipos-proyecto-sanitario-autonomico/",
+      "timestamp": 1797960631,
+      "fecha": "22/12 18:30"
+    },
+    {
+      "medio": "Gaceta Médica",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "El IIS La Fe aprueba un presupuesto de 44,46 millones de euros para 2027 y un nuevo Plan Estratégico para impulsar la investigación biomédica",
+      "resumen": "El presupuesto crece un 7,1% respecto a 2026 y destinará más de 30 millones de euros a proyectos de investigación, ensayos clínicos e infraestructuras científico-tecnológicas",
+      "enlace": "https://gacetamedica.com/investigacion/iis-fe-presupuesto-2027-plan-estrategico-investigacion-biomedica/",
+      "timestamp": 1797960325,
+      "fecha": "22/12 18:25"
+    },
+    {
+      "medio": "El Global",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "De farmacia comunitaria y lectura entre líneas",
+      "resumen": "Todavía es pronto para aventurarnos en quinielas sobre nombres y ministrables, pero, leyendo entre líneas, destaca la mención expresa que la Farmacia tuvo en el programa del PP",
+      "enlace": "https://elglobalfarma.com/opinion/de-farmacia-comunitaria-y-leer-entre-lineas/",
+      "timestamp": 1797960251,
+      "fecha": "22/12 18:24"
+    },
+    {
+      "medio": "Diariofarma",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Evaluar medicamentos: quién hace los estudios, quién los revisa y quién responde",
+      "resumen": "Artículo de opinión de Jaume Puig Junoy, Distinguished Professor, UPF-Barcelona School of Management, sobre el sistema de evaluación de tecnologías sanitarias, en el que defiende que una red acreditada de expertos independientes…",
+      "enlace": "https://diariofarma.com/2026/12/22/evaluar-medicamentos-quien-hace-los-estudios-quien-los-revisa-y-quien-responde",
+      "timestamp": 1797960108,
+      "fecha": "22/12 18:21"
+    },
+    {
+      "medio": "Diariofarma",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Mugeju fija en el Concierto 2027 nuevas reglas para farmacia hospitalaria y terapias",
+      "resumen": "Mugeju suscribe el nuevo Concierto de Asistencia Sanitaria para 2027 con Asisa y Segurcaixa Adeslas. El acuerdo entra en vigor el 1 de enero de 2027 e incorpora exigencias en terapias avanzadas y control del gasto en farmacia.",
+      "enlace": "https://diariofarma.com/2026/12/22/mugeju-fija-en-el-concierto-2027-nuevas-reglas-para-farmacia-hospitalaria-y-terapias",
+      "timestamp": 1797958405,
+      "fecha": "22/12 17:53"
+    },
+    {
+      "medio": "El Global",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "El País Vasco da luz verde a 610,7 millones de euros para financiar la prestación farmacéutica en 2027",
+      "resumen": "Esta dotación permitirá atender el gasto derivado de los medicamentos y productos sanitarios dispensados mediante receta médica en las oficinas de farmacia vascas",
+      "enlace": "https://elglobalfarma.com/politica/pais-vasco-luz-verde-financiar-prestacion-farmaceutica-2027/",
+      "timestamp": 1797957111,
+      "fecha": "22/12 17:31"
+    },
+    {
+      "medio": "Diariofarma",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Los presupuestos sanitarios de Cantabria se prorrogan tras el rechazo de Vox",
+      "resumen": "El Parlamento de Cantabria ha rechazado el último proyecto de presupuestos de la legislarura después de que Vox uniera sus voyos a PRC y PSOE. La comunidad prorrogará las cuentas de 2026 y deja sin efecto una dotación sanitaria prevista…",
+      "enlace": "https://diariofarma.com/2026/12/22/los-presupuestos-sanitarios-de-cantabria-se-prorrogan-tras-el-rechazo-de-vox",
+      "timestamp": 1797956409,
+      "fecha": "22/12 17:20"
+    },
+    {
+      "medio": "El Global",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "El COF Burgos estrena los Premios Ruralfarma para reconocer la innovación y el compromiso de la profesión",
+      "resumen": "La primera edición distingue cuatro categorías vinculadas a la farmacia rural, hospitalaria, la salud pública y la atención farmacéutica comunitaria",
+      "enlace": "https://elglobalfarma.com/farmacia/cof-burgos-premios-ruralfarma-reconocer-innovacion-compromiso-profesion/",
+      "timestamp": 1797953172,
+      "fecha": "22/12 16:26"
+    },
+    {
+      "medio": "El Global",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Sanidad financia un 4,5% más de medicamentos en 2026",
+      "resumen": "La CIPM dio luz verde a la financiación de 46 medicamentos entre enero y diciembre de este año, mientras que el año pasado fueron 44",
+      "enlace": "https://elglobalfarma.com/politica/sanidad-financia-mas-medicamentos-2026/",
+      "timestamp": 1797952228,
+      "fecha": "22/12 16:10"
+    },
+    {
+      "medio": "Gaceta Médica",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Los bomberos de la Comunidad de Madrid sorprenden a los niños del Hospital Gregorio Marañón con regalos y un descenso en rápel",
+      "resumen": "Los pequeños pacientes han presenciado la bajada de los bomberos por una de las fachadas interiores del hospital y hasta se han probado sus cascos",
+      "enlace": "https://gacetamedica.com/profesion/bomberos-comunidad-madrid-ninos-hospital-gregorio-maranon-regalos-descenso-rapel/",
+      "timestamp": 1797951684,
+      "fecha": "22/12 16:01"
+    },
+    {
+      "medio": "Gaceta Médica",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Castilla y León declara los primeros puestos de difícil cobertura y convoca el proceso de movilidad para su provisión",
+      "resumen": "La declaración se refiere a la categoría de licenciado especialista en anestesiología y reanimación y de licenciado especialista en Otorrinolaringología",
+      "enlace": "https://gacetamedica.com/politica/castilla-y-leon-primeros-puestos-dificil-cobertura-convoca-proceso-movilidad-provision/",
+      "timestamp": 1797950693,
+      "fecha": "22/12 15:44"
+    },
+    {
+      "medio": "Diariofarma",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "FEFE y sindicatos firman el XXVI Convenio de Oficinas de Farmacia hasta 2028",
+      "resumen": "El texto, acordado tras dos años de negociaciones, fija subidas salariales hasta 2028, reduce la jornada anual en seis horas y da estabilidad al sector.",
+      "enlace": "https://diariofarma.com/2026/12/22/fefe-y-sindicatos-firman-el-xxvi-convenio-de-oficinas-de-farmacia-hasta-2028",
+      "timestamp": 1797945310,
+      "fecha": "22/12 14:15"
+    },
     {
       "medio": "El Global",
       "ambito": "prensa",
@@ -24,10 +154,20 @@
       "fecha": "22/12 13:43"
     },
     {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Cardiología",
+      "titulo": "Aval al uso de estatinas en prevención primaria en adultos jóvenes de alto riesgo",
+      "resumen": "Cardiología naiarabrocal Mar, 22/12/2026 - 13:32 'Annals of Internal Medicine' El tratamiento con estatinas en prevención primaria en adultos jóvenes de alto riesgo cardiovascular se asocia con un riesgo de eventos cardiovasculares un 26%…",
+      "enlace": "https://www.diariomedico.com/medicina/cardiologia/aval-estatinas-prevencion-primaria-adultos-jovenes-alto-riesgo.html",
+      "timestamp": 1797942769,
+      "fecha": "22/12 13:32"
+    },
+    {
       "medio": "Diariofarma",
       "ambito": "prensa",
       "area": "Otros / Gestión",
-      "titulo": "País Vasco autoriza 610,696 millones para financiar la prestación farmacéutica en 2027",
+      "titulo": "País Vasco autoriza 610 millones para financiar la prestación farmacéutica en 2027",
       "resumen": "La medida se enmarca en el concierto suscrito con los colegios farmacéuticos de Vizcaya, Guipúzcoa y Álava.",
       "enlace": "https://diariofarma.com/2026/12/22/pais-vasco-autoriza-610696-millones-para-financiar-la-prestacion-farmaceutica-en-2027",
       "timestamp": 1797942031,
@@ -74,6 +214,16 @@
       "fecha": "22/12 12:52"
     },
     {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Galicia reorganiza sus áreas sanitarias y aprueba 1.672 plazas de empleo público en 2026",
+      "resumen": "Política y Normativa cristinareal Mar, 22/12/2026 - 12:46 Organización y RRHH La Xunta de Galicia ha aprobado dos medidas que afectan a la organización y los recursos humanos de su sistema sanitario público: la modificación de la…",
+      "enlace": "https://www.diariomedico.com/medicina/politica/galicia-reorganiza-areas-sanitarias-aprueba-1672-plazas-empleo-publico-2026.html",
+      "timestamp": 1797939988,
+      "fecha": "22/12 12:46"
+    },
+    {
       "medio": "Gaceta Médica",
       "ambito": "prensa",
       "area": "Oncología y Hemato",
@@ -92,6 +242,16 @@
       "enlace": "https://gacetamedica.com/profesion/elena-fernandez-markaida-decana-colegio-psicologia-bizkaia/",
       "timestamp": 1797938771,
       "fecha": "22/12 12:26"
+    },
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Erradicar el 'H. Pylori' y mantener el protector gástrico evita resangrados digestivos",
+      "resumen": "Aparato Digestivo raquelserrano Mar, 22/12/2026 - 12:25 En los que toman antitrombóticos Una investigación dirigida por investigadores del IIS Aragón y del Biogipuzkoa revela que el uso prolongado de protectores gástricos minimiza el…",
+      "enlace": "https://www.diariomedico.com/medicina/aparato-digestivo/erradicar-h-pylori-mantener-protector-gastrico-evita-resangrados-digestivos.html",
+      "timestamp": 1797938757,
+      "fecha": "22/12 12:25"
     },
     {
       "medio": "El Global",
@@ -134,16 +294,6 @@
       "fecha": "22/12 12:00"
     },
     {
-      "medio": "Gaceta Médica",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "SATSE reclama que el nuevo Congreso ponga el foco en la sanidad y sus profesionales",
-      "resumen": "El Sindicato de Enfermería subraya que la pasada legislatura se caracterizó por la falta de interés y voluntad por parte del conjunto de partidos políticos para acordar e impulsar la tramitación y aprobación de nuevas normas en materia…",
-      "enlace": "https://gacetamedica.com/profesion/satse-congreso-foco-sanidad-profesionales/",
-      "timestamp": 1797935593,
-      "fecha": "22/12 11:33"
-    },
-    {
       "medio": "Agencia SINC",
       "ambito": "prensa",
       "area": "Otros / Gestión",
@@ -152,16 +302,6 @@
       "enlace": "https://www.agenciasinc.es/Noticias/el-aumento-del-nivel-del-mar-modifico-las-estrategias-de-caza-de-los-ultimos-grupos-cazadores-recolectores-del-mediterraneo",
       "timestamp": 1797935403,
       "fecha": "22/12 11:30"
-    },
-    {
-      "medio": "Gaceta Médica",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Lotería de Navidad y sanidad: las veces en las que la suerte ha mirado a los hospitales",
-      "resumen": "La Lotería de Navidad ha repartido premios en hospitales y entre profesionales sanitarios en distintas ediciones del sorteo",
-      "enlace": "https://gacetamedica.com/profesion/loteria-navidad-premio-hospitales/",
-      "timestamp": 1797935157,
-      "fecha": "22/12 11:25"
     },
     {
       "medio": "El Global",
@@ -204,16 +344,6 @@
       "fecha": "22/12 11:07"
     },
     {
-      "medio": "Gaceta Médica",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "El Hospital Niño Jesús de la Comunidad de Madrid alcanza 100 servicios en su Unidad de Hospitalización Oncohematológica en Domicilio",
-      "resumen": "Esta modalidad permite que niños y adolescentes seleccionados por el equipo asistencial del complejo Niño Jesús permanezcan en su entorno familiar y reduzcan sus desplazamientos al complejo",
-      "enlace": "https://gacetamedica.com/profesion/hospital-nino-jesus-madrid-servicios-unidad-hospitalizacion-oncohematologica-domicilio/",
-      "timestamp": 1797933757,
-      "fecha": "22/12 11:02"
-    },
-    {
       "medio": "Diariofarma",
       "ambito": "prensa",
       "area": "Otros / Gestión",
@@ -234,16 +364,6 @@
       "fecha": "22/12 09:46"
     },
     {
-      "medio": "Gaceta Médica",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Cataluña impulsa el despliegue de la historia clínica única con una inversión prevista de 243 millones de euros",
-      "resumen": "El objetivo es que sea la información clínica la que acompañe a la persona a lo largo de su recorrido asistencial, y no el paciente o su familia quienes tengan que trasladarla de un servicio sanitario a otro",
-      "enlace": "https://gacetamedica.com/politica/cataluna-despliegue-historia-clinica-unica-inversion/",
-      "timestamp": 1797928915,
-      "fecha": "22/12 09:41"
-    },
-    {
       "medio": "Diario Médico",
       "ambito": "prensa",
       "area": "Otros / Gestión",
@@ -251,16 +371,6 @@
       "resumen": "Política y Normativa Lucía de Mingo Mar, 22/12/2026 - 09:31 Poner coto al negocio El Ministerio de Sanidad considera necesario actualizar la normativa ante la aparición de plataformas que ofrecen acceso a recetas privadas mediante…",
       "enlace": "https://www.diariomedico.com/farmacia/politica/caso-hi-doctor-abre-ojos-sanidad-plantea-reforma-legal-capar-plataformas.html",
       "timestamp": 1797928318,
-      "fecha": "22/12 09:31"
-    },
-    {
-      "medio": "Diariofarma",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Sanidad valora una reforma legal ante nuevas formas de prescripción de fármacos online",
-      "resumen": "Tras recibir avisos sobre cinco plataformas de recetas en internet, el Ministerio abrió investigaciones y ahora plantea una reforma normativa. El objetivo es concretar qué valoración clínica resulta exigible antes de prescribir mediante…",
-      "enlace": "https://diariofarma.com/2026/12/22/sanidad-valora-una-reforma-legal-ante-nuevas-formas-de-prescripcion-de-farmacos-online",
-      "timestamp": 1797928279,
       "fecha": "22/12 09:31"
     },
     {
@@ -274,26 +384,6 @@
       "fecha": "22/12 09:07"
     },
     {
-      "medio": "El Global",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "El convenio de farmacia afronta su firma tras más de dos años de negociación",
-      "resumen": "El acuerdo, que se firma este martes, recoge una subida salarial del 15% repartida en cuatro años y una reducción de seis horas de jornada a partir de 2028",
-      "enlace": "https://elglobalfarma.com/farmacia/convenio-farmacia-firma-mas-dos-anos-negociacion/",
-      "timestamp": 1797926820,
-      "fecha": "22/12 09:07"
-    },
-    {
-      "medio": "Diariofarma",
-      "ambito": "prensa",
-      "area": "Oncología y Hemato",
-      "titulo": "Un proyecto para predecir la toxicidad de los anticuerpos biespecíficos con proteómica y datos clínicos",
-      "resumen": "Coordinado por Farmacia Hospitalaria junto a Hematología y Biología Molecular, el estudio prospectivo evaluará a 50 pacientes para anticipar el síndrome de liberación de citoquinas y la neurotoxicidad, y optimizar el escalado de dosis.",
-      "enlace": "https://diariofarma.com/2026/12/22/un-proyecto-para-predecir-la-toxicidad-de-los-anticuerpos-biespecificos-con-proteomica-y-datos-clinicos",
-      "timestamp": 1797923906,
-      "fecha": "22/12 08:18"
-    },
-    {
       "medio": "Agencia SINC",
       "ambito": "prensa",
       "area": "Otros / Gestión",
@@ -301,16 +391,6 @@
       "resumen": "La identificación de nuevos electrolitos de litio —heredados de la tecnología de baterías— y el ajuste preciso de las condiciones de reacción permiten alcanzar eficiencias cercanas al 100 % en la producción de amoniaco, clave para la…",
       "enlace": "https://www.agenciasinc.es/Noticias/estudiando-las-pilas-descubren-una-nueva-via-para-producir-amoniaco-de-forma-sostenible",
       "timestamp": 1797922803,
-      "fecha": "22/12 08:00"
-    },
-    {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "¿Y yo cómo sé que mi médico realmente tiene la especialidad?",
-      "resumen": "Profesión Rosalía Sierra Mar, 22/12/2026 - 08:00 Entrevista La dificultad para comprobar la formación de un médico llevó a Néstor García Collado , presidente ejecutivo de la Alianza Iberoamericana de Médicos Especialistas (Aidme), a poner…",
-      "enlace": "https://www.diariomedico.com/medicina/profesion/medico-realmente-especialidad.html",
-      "timestamp": 1797922800,
       "fecha": "22/12 08:00"
     },
     {
@@ -324,106 +404,6 @@
       "fecha": "21/12 22:30"
     },
     {
-      "medio": "El Global",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "La Fundación Lilly aborda la relación entre ciencia y arte en un nuevo número de Revista de Occidente",
-      "resumen": "El monográfico reivindica la complementariedad de la ciencia y el arte como formas de explorar, interpretar y comprender la realidad",
-      "enlace": "https://elglobalfarma.com/industria/fundacion-lilly-ciencia-arte-revista-occidente/",
-      "timestamp": 1797871707,
-      "fecha": "21/12 17:48"
-    },
-    {
-      "medio": "Diariofarma",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Emer Cooke se despide de la EMA tras seis años: “El éxito nos pertenece a todos”",
-      "resumen": "En su mensaje de fin de año del 21 de diciembre de 2026, Emer Cooke se despidió de la Agencia Europea de Medicamentos antes del fin de su mandato el 30 de abril de 2027. María Jesús Lamas tomará el relevo a partir de mayo tras un balance…",
-      "enlace": "https://diariofarma.com/2026/12/21/emer-cooke-se-despide-de-la-ema-el-exito-nos-pertenece-a-todos-tras-seis-anos",
-      "timestamp": 1797870727,
-      "fecha": "21/12 17:32"
-    },
-    {
-      "medio": "El Global",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "La AEMPS registra un 13% más de incidentes graves relacionados con productos sanitarios",
-      "resumen": "La agencia evaluó 30.785 incidentes graves y 993 acciones correctivas de seguridad durante el año, un 4,75% más que en 2024",
-      "enlace": "https://elglobalfarma.com/politica/aemps-incidentes-graves-productos-sanitarios/",
-      "timestamp": 1797869818,
-      "fecha": "21/12 17:16"
-    },
-    {
-      "medio": "Diariofarma",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "La FDA propone usar métodos bayesianos para agilizar ensayos clínicos pediátricos",
-      "resumen": "El documento busca facilitar la extrapolación de datos de adultos y abre un plazo de consulta de 60 días.",
-      "enlace": "https://diariofarma.com/2026/12/21/la-fda-propone-usar-metodos-bayesianos-para-agilizar-ensayos-clinicos-pediatricos",
-      "timestamp": 1797869153,
-      "fecha": "21/12 17:05"
-    },
-    {
-      "medio": "El Global",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Las farmacias canarias tendrán que cumplir nuevos requisitos para prestar el servicio de SPD",
-      "resumen": "El proyecto de decreto, sometido a información pública, establece las condiciones de formación, instalaciones y trazabilidad para prestar este servicio farmacéutico",
-      "enlace": "https://elglobalfarma.com/farmacia/farmacias-canarias-nuevos-requisitos-servicio-spd/",
-      "timestamp": 1797868759,
-      "fecha": "21/12 16:59"
-    },
-    {
-      "medio": "Diariofarma",
-      "ambito": "prensa",
-      "area": "Oncología y Hemato",
-      "titulo": "Financiación, biotecnología y datos de salud, retos sanitarios de Europa para 2027",
-      "resumen": "Con el cierre del presupuesto 2021-2027, los Veintisiete afrontan en 2027 la tarea de asegurar fondos para el Plan Europeo de Lucha contra el Cáncer, modernizar la regulación de productos sanitarios y reforzar la respuesta ante…",
-      "enlace": "https://diariofarma.com/2026/12/21/financiacion-biotecnologia-y-datos-de-salud-retos-sanitarios-de-europa-para-2027",
-      "timestamp": 1797868098,
-      "fecha": "21/12 16:48"
-    },
-    {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Gotas de más, recetas erróneas y dosis duplicadas: el peligro oculto de la vitamina D",
-      "resumen": "Farmacia Comunitaria Lucía de Mingo Lun, 21/12/2026 - 16:00 Con los ojos abiertos Una pauta de calcifediol registrada en horas en lugar de en semanas. Una dispensación que no se corresponde con la frecuencia prescrita. Un paciente que…",
-      "enlace": "https://www.diariomedico.com/farmacia/comunitaria/gotas-mas-recetas-erroneas-dosis-duplicadas-peligro-oculto-vitamina-d.html",
-      "timestamp": 1797865200,
-      "fecha": "21/12 16:00"
-    },
-    {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Inmunología y Reuma",
-      "titulo": "El SAS indemniza con 5.571 euros a un paciente por retrasar el diagnóstico de una artritis séptica tras una artroscopia",
-      "resumen": "Profesión soledadvalle Lun, 21/12/2026 - 15:29 Acuerdo El Servicio Andaluz de Salud (SAS) ha reconocido su responsabilidad patrimonial por el retraso en el diagnóstico de una artritis séptica tras una artroscopia de rodilla practicada a…",
-      "enlace": "https://www.diariomedico.com/medicina/profesion/sas-indemniza-5571-euros-paciente-retrasar-diagnostico-artritis-septica-artroscopia.html",
-      "timestamp": 1797863340,
-      "fecha": "21/12 15:29"
-    },
-    {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Oncología y Hemato",
-      "titulo": "Resultados prometedores de una terapia CAR-T en mieloma múltiple en recaída y de nuevo diagnóstico",
-      "resumen": "Hematología y Hemoterapia cristinareal Lun, 21/12/2026 - 15:03 Anitocabtagén autoleucel Una terapia CAR-T en investigación muestra una elevada eficacia en pacientes con mieloma múltiple (MM) en recaída o refractario que habían recibido…",
-      "enlace": "https://www.diariomedico.com/medicina/hematologia/resultados-prometedores-terapia-car-t-mieloma-multiple-recaida-nuevo-diagnostico.html",
-      "timestamp": 1797861834,
-      "fecha": "21/12 15:03"
-    },
-    {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Nuevo encontronazo médicos-enfermeras a cuenta de la enfermería de práctica avanzada",
-      "resumen": "Profesión Rosalía Sierra Lun, 21/12/2026 - 14:40 Competencias La publicación del Marco de referencia para el desarrollo e implantación de la Enfermera de Práctica Avanzada (EPA) en el Sistema Nacional de Salud (SNS) ha abierto un nuevo…",
-      "enlace": "https://www.diariomedico.com/medicina/profesion/nuevo-encontronazo-medicos-enfermeras-cuenta-enfermeria-practica-avanzada.html",
-      "timestamp": 1797860418,
-      "fecha": "21/12 14:40"
-    },
-    {
       "medio": "EMA",
       "ambito": "regulacion",
       "area": "Otros / Gestión",
@@ -432,16 +412,6 @@
       "enlace": "https://www.ema.europa.eu/en/news/emer-cooke-emas-executive-director-2026-end-year-message",
       "timestamp": 1797858963,
       "fecha": "21/12 14:16"
-    },
-    {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Jesús Arzúa revalida la presidencia de MIR España",
-      "resumen": "MIR Rosalía Sierra Lun, 21/12/2026 - 13:20 Asamblea general La Asociación MIR España (AME) mantendrá durante 2027 al frente de su dirección a la candidatura AME Impulso-Crecemos contigo, respaldada por unanimidad en la Asamblea General…",
-      "enlace": "https://www.diariomedico.com/medicina/medico-joven/mir/jesus-arzua-revalida-presidencia-mir-espana.html",
-      "timestamp": 1797855657,
-      "fecha": "21/12 13:20"
     },
     {
       "medio": "Agencia SINC",
@@ -542,26 +512,6 @@
       "enlace": "https://www.agenciasinc.es/Noticias/el-aumento-de-la-temperatura-del-aire-influye-en-la-aparicion-de-enfermedades-infecciosas",
       "timestamp": 1797587702,
       "fecha": "18/12 10:55"
-    },
-    {
-      "medio": "ConSalud",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "murcia | Murcia aprueba 6,75 millones para un nuevo centro de salud en Lorca y un consultorio en Puerto Lumbreras",
-      "resumen": "murcia: Murcia aprueba 6,75 millones para un nuevo centro de salud en Lorca y un consultorio en Puerto Lumbreras",
-      "enlace": "https://www.consalud.es/autonomias/murcia/murcia-aprueba-675-millones-para-un-nuevo-centro-de-salud-en-lorca-y-un-consultorio-en-puerto-lumbreras.html",
-      "timestamp": 1797519471,
-      "fecha": "17/12 15:57"
-    },
-    {
-      "medio": "ConSalud",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "asturias | El HUCA impulsa una unidad de investigación clínica en un año récord de estudios activos",
-      "resumen": "asturias: El HUCA impulsa una unidad de investigación clínica en un año récord de estudios activos",
-      "enlace": "https://www.consalud.es/autonomias/asturias/el-huca-impulsa-una-unidad-de-investigacion-clinica-de-335-metros-cuadrados-en-un-ano-record-de-646-estudios-activos.html",
-      "timestamp": 1797516559,
-      "fecha": "17/12 15:09"
     },
     {
       "medio": "EMA",
