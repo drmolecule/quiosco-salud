@@ -1,8 +1,48 @@
 {
-  "actualizado": "21/12/2026 19:32",
+  "actualizado": "22/12/2026 08:31",
   "fuentes_ok": 10,
-  "total": 70,
+  "total": 71,
   "noticias": [
+    {
+      "medio": "Diariofarma",
+      "ambito": "prensa",
+      "area": "Oncología y Hemato",
+      "titulo": "Un proyecto para predecir la toxicidad de los anticuerpos biespecíficos con proteómica y datos clínicos",
+      "resumen": "Coordinado por Farmacia Hospitalaria junto a Hematología y Biología Molecular, el estudio prospectivo evaluará a 50 pacientes para anticipar el síndrome de liberación de citoquinas y la neurotoxicidad, y optimizar el escalado de dosis.",
+      "enlace": "https://diariofarma.com/2026/12/22/un-proyecto-para-predecir-la-toxicidad-de-los-anticuerpos-biespecificos-con-proteomica-y-datos-clinicos",
+      "timestamp": 1797923906,
+      "fecha": "22/12 08:18"
+    },
+    {
+      "medio": "Agencia SINC",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Estudiando las pilas, descubren una nueva vía para producir amoniaco de forma sostenible",
+      "resumen": "La identificación de nuevos electrolitos de litio —heredados de la tecnología de baterías— y el ajuste preciso de las condiciones de reacción permiten alcanzar eficiencias cercanas al 100 % en la producción de amoniaco, clave para la…",
+      "enlace": "https://www.agenciasinc.es/Noticias/estudiando-las-pilas-descubren-una-nueva-via-para-producir-amoniaco-de-forma-sostenible",
+      "timestamp": 1797922803,
+      "fecha": "22/12 08:00"
+    },
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "¿Y yo cómo sé que mi médico realmente tiene la especialidad?",
+      "resumen": "Profesión Rosalía Sierra Mar, 22/12/2026 - 08:00 Entrevista La dificultad para comprobar la formación de un médico llevó a Néstor García Collado , presidente ejecutivo de la Alianza Iberoamericana de Médicos Especialistas (Aidme), a poner…",
+      "enlace": "https://www.diariomedico.com/medicina/profesion/medico-realmente-especialidad.html",
+      "timestamp": 1797922800,
+      "fecha": "22/12 08:00"
+    },
+    {
+      "medio": "ConSalud",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "medicina | José Manuel Porcel (SEMI): “No debemos ignorar la pérdida de atractivo de Medicina Interna en el MIR”",
+      "resumen": "medicina: José Manuel Porcel (SEMI): “No debemos ignorar la pérdida de atractivo de Medicina Interna en el MIR”",
+      "enlace": "https://www.consalud.es/profesionales/medicina/jose-manuel-porcel-semi-no-debemos-ignorar-la-perdida-de-atractivo-de-medicina-interna-en-el-mir.html",
+      "timestamp": 1797888602,
+      "fecha": "21/12 22:30"
+    },
     {
       "medio": "El Global",
       "ambito": "prensa",
@@ -404,16 +444,6 @@
       "fecha": "21/12 10:51"
     },
     {
-      "medio": "Diariofarma",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "La Biotech Act cierra 2026 sin postura del Parlamento y el Consejo dividido por el CCP",
-      "resumen": "La Biotech Act termina el año sin posición del Parlamento ni del Consejo. La prórroga del CCP enfrenta a los Estados, la exención de fabricación de biosimilares gana peso y la propuesta española de acceso suma apoyos con Padilla en…",
-      "enlace": "https://diariofarma.com/2026/12/20/la-biotech-act-cierra-2026-sin-postura-del-parlamento-y-con-el-consejo-dividido-por-el-ccp",
-      "timestamp": 1797800468,
-      "fecha": "20/12 22:01"
-    },
-    {
       "medio": "FDA (EE.UU.)",
       "ambito": "internacional",
       "area": "Otros / Gestión",
@@ -507,16 +537,6 @@
       "medio": "ConSalud",
       "ambito": "prensa",
       "area": "Otros / Gestión",
-      "titulo": "pacientes | La otosífilis, una amenaza auditiva fruto del sífilis que puede generar daños irreversibles",
-      "resumen": "pacientes: La otosífilis, una amenaza auditiva fruto del sífilis que puede generar daños irreversibles",
-      "enlace": "https://www.consalud.es/pacientes/la-otosifilis-una-amenaza-auditiva-fruto-del-sifilis-que-puede-generar-danos-irreversibles.html",
-      "timestamp": 1797518341,
-      "fecha": "17/12 15:39"
-    },
-    {
-      "medio": "ConSalud",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
       "titulo": "asturias | El HUCA impulsa una unidad de investigación clínica en un año récord de estudios activos",
       "resumen": "asturias: El HUCA impulsa una unidad de investigación clínica en un año récord de estudios activos",
       "enlace": "https://www.consalud.es/autonomias/asturias/el-huca-impulsa-una-unidad-de-investigacion-clinica-de-335-metros-cuadrados-en-un-ano-record-de-646-estudios-activos.html",
@@ -542,16 +562,6 @@
       "enlace": "https://www.agenciasinc.es/Noticias/una-colision-de-la-via-lactea-con-otra-galaxia-desencadeno-la-formacion-de-millones-de-estrellas",
       "timestamp": 1797504943,
       "fecha": "17/12 11:55"
-    },
-    {
-      "medio": "Agencia SINC",
-      "ambito": "prensa",
-      "area": "Oncología y Hemato",
-      "titulo": "Estados Unidos aprueba el primer análisis de sangre para detectar múltiples tipos de cáncer",
-      "resumen": "La prueba, llamada Galleri, analiza el ADN libre circulante de las células, y en el caso de las cancerosas, puede detectar sus marcas químicas distintivas o patrones de metilación. Este análisis permitiría hallar vestigios de algunos…",
-      "enlace": "https://www.agenciasinc.es/Noticias/estados-unidos-aprueba-el-primer-analisis-de-sangre-para-detectar-multiples-tipos-de-cancer",
-      "timestamp": 1797504880,
-      "fecha": "17/12 11:54"
     },
     {
       "medio": "EMA",
