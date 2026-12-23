@@ -1,17 +1,257 @@
 {
-  "actualizado": "23/12/2026 08:30",
+  "actualizado": "23/12/2026 14:01",
   "fuentes_ok": 10,
-  "total": 67,
+  "total": 65,
   "noticias": [
+    {
+      "medio": "Diariofarma",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Baleares reduce la compra directa, pero la AIReF ve margen para ganar eficiencia",
+      "resumen": "La Autoridad Fiscal constata que el servicio balear de salud ha avanzado hacia un modelo más centralizado y planificado desde 2014, aunque su normativa interna no refleja el funcionamiento actual del sistema.",
+      "enlace": "https://diariofarma.com/2026/12/23/baleares-reduce-la-compra-directa-pero-la-airef-ve-margen-para-ganar-eficiencia",
+      "timestamp": 1798030320,
+      "fecha": "23/12 13:52"
+    },
+    {
+      "medio": "Gaceta Médica",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "El PP reclama transparencia presupuestaria con el gasto sanitario hasta 2030 en el horizonte",
+      "resumen": "El Gobierno en funciones se compromete a remitir información adicional sobre los asuntos más urgentes, mientras el PP advierte de que, sin claridad presupuestaria, entenderá que la voluntad de acometer un traspaso ejemplar \"no es real\"",
+      "enlace": "https://gacetamedica.com/politica/pp-transparencia-presupuestaria-gasto-sanitario-2030-horizonte/",
+      "timestamp": 1798026665,
+      "fecha": "23/12 12:51"
+    },
+    {
+      "medio": "Gaceta Médica",
+      "ambito": "prensa",
+      "area": "Infecciosas y Vacunas",
+      "titulo": "La gripe gana terreno en Madrid: los casos se disparan en una semana",
+      "resumen": "La región suma más de 2.000 nuevos casos en siete días y registra un aumento de la incidencia en Atención Primaria y hospitales, en línea con la tendencia ascendente del síndrome gripal en España",
+      "enlace": "https://gacetamedica.com/investigacion/gripe-madrid-casos-disparan-semana/",
+      "timestamp": 1798026610,
+      "fecha": "23/12 12:50"
+    },
+    {
+      "medio": "Diariofarma",
+      "ambito": "prensa",
+      "area": "Oncología y Hemato",
+      "titulo": "La Comisión Europea publica el primer informe JCA con la Aemps como coevaluadora",
+      "resumen": "El documento analiza ensartinib para cáncer de pulmón no microcítico y se enmarca en los nueve informes emitidos",
+      "enlace": "https://diariofarma.com/2026/12/23/la-comision-europea-publica-el-primer-informe-jca-con-la-aemps-como-coevaluadora",
+      "timestamp": 1798025955,
+      "fecha": "23/12 12:39"
+    },
+    {
+      "medio": "El Global",
+      "ambito": "prensa",
+      "area": "Oncología y Hemato",
+      "titulo": "La Comisión Europea publica el primer informe de evaluación clínica conjunta en el que la AEMPS ha participado como coevaluador",
+      "resumen": "La agencia refuerza su papel europeo en la evaluación de tecnologías sanitarias al participar en esta evaluación para el tratamiento dirigido a pacientes adultos con cáncer de pulmón no microcítico",
+      "enlace": "https://elglobalfarma.com/politica/comision-europea-primer-informe-evaluacion-clinica-conjunta-aemps-coevaluador/",
+      "timestamp": 1798025426,
+      "fecha": "23/12 12:30"
+    },
     {
       "medio": "Diario Médico",
       "ambito": "prensa",
+      "area": "Infecciosas y Vacunas",
+      "titulo": "El 'Gripómetro' de Sanofi avisa: la vacunación cae ante una gripe aún por despegar",
+      "resumen": "Profesión carmentorrente Mié, 23/12/2026 - 12:15 Primeros datos Los primeros datos del Gripómetro de Sanofi -estudio demográfico que alcanza ya 20 ediciones- son claros: hay un retroceso en la vacunación antigripal , especialmente en el…",
+      "enlace": "https://www.diariomedico.com/farmacia/profesion/gripometro-sanofi-avisa-vacunacion-cae-gripe-despegar.html",
+      "timestamp": 1798024547,
+      "fecha": "23/12 12:15"
+    },
+    {
+      "medio": "Gaceta Médica",
+      "ambito": "prensa",
       "area": "Otros / Gestión",
-      "titulo": "Luis Campos, presidente de AMA: \"Por encima de la IA siempre tiene que estar el conocimiento del profesional sanitario\"",
-      "resumen": "Empresas Francisco-Sanchez Mié, 23/12/2026 - 08:00 60 aniversario de la mutua Cuidar a quienes nos cuidan . Con esta vocación, AMA, la mutua de los profesionales sanitarios, celebra 60 años de historia . Seis décadas en las que la…",
-      "enlace": "https://www.diariomedico.com/medicina/empresas/luis-campos-presidente-ama-ia-conocimiento-profesional-sanitario.html",
-      "timestamp": 1798009200,
-      "fecha": "23/12 08:00"
+      "titulo": "Pedro J. Tárraga, nuevo académico de número de la Academia Médico-Quirúrgica Española por Medicina de Familia",
+      "resumen": "El vicepresidente segundo de SEMG Castilla-La Mancha tomará posesión el 17 de marzo de 2027, un reconocimiento que refuerza la presencia de la especialidad en las instituciones académicas",
+      "enlace": "https://gacetamedica.com/profesion/pedro-j-tarraga-academico-academia-medico-quirurgica-espanola/",
+      "timestamp": 1798024107,
+      "fecha": "23/12 12:08"
+    },
+    {
+      "medio": "El Global",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "El dolor de garganta y el flurbiprofeno, una afección frecuente que pone de relieve la importancia de elegir el tratamiento adecuado",
+      "resumen": "El consejo farmacéutico y soluciones como Strefen, con flurbiprofeno, que actúa localmente sobre la inflamación, cobran especial relevancia",
+      "enlace": "https://elglobalfarma.com/farmacia/autocuidado/dolor-garganta-flurbiprofeno-afeccion-frecuente-tratamiento-adecuado/",
+      "timestamp": 1798023454,
+      "fecha": "23/12 11:57"
+    },
+    {
+      "medio": "Diariofarma",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Los colegios sanitarios de Ciudad Real unen fuerzas frente a las agresiones",
+      "resumen": "Los colegios de Médicos, Enfermería, Farmacéuticos y Veterinarios de Ciudad Real presentan la 'Guía de prevención y actuación ante agresiones en el ámbito sanitario'. El documento unifica pautas de seguridad y protección jurídica para los…",
+      "enlace": "https://diariofarma.com/2026/12/23/los-colegios-sanitarios-de-ciudad-real-unen-fuerzas-frente-a-las-agresiones",
+      "timestamp": 1798023284,
+      "fecha": "23/12 11:54"
+    },
+    {
+      "medio": "Gaceta Médica",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "La Fundación IDIS se suma a Connect Health para impulsar la innovación y la transformación digital sanitaria",
+      "resumen": "La entidad, junto a otros partners, será estratégico del nuevo espacio de MWC Barcelona 2027, donde participará en una sesión sobre el potencial del Espacio de Datos de la Sanidad Privada",
+      "enlace": "https://gacetamedica.com/profesion/fundacion-idis-connect-health-innovacion-transformacion-digital-sanitaria/",
+      "timestamp": 1798022874,
+      "fecha": "23/12 11:47"
+    },
+    {
+      "medio": "Diariofarma",
+      "ambito": "prensa",
+      "area": "Infecciosas y Vacunas",
+      "titulo": "La OMS ratifica el antígeno LP.8.1 frente a las variantes actuales del Covid",
+      "resumen": "Tras su última consulta, el grupo asesor de la Organización Mundial de la Salud ratificó el empleo del antígeno monovalente LP.8.1 en las vacunas contra el Covid y señala que también pueden utilizarse otros como XFG y NB.1.8.1",
+      "enlace": "https://diariofarma.com/2026/12/23/la-oms-ratifica-el-antigeno-lp-8-1-frente-a-las-variantes-actuales-del-covid",
+      "timestamp": 1798022718,
+      "fecha": "23/12 11:45"
+    },
+    {
+      "medio": "Diariofarma",
+      "ambito": "prensa",
+      "area": "Oncología y Hemato",
+      "titulo": "Una nueva estrategia dirige el compuesto RT53 a las células del cáncer de próstata",
+      "resumen": "La investigación, publicada en ‘Nature Communications’, acopla una molécula guía al inhibidor de proteínas BET RT53 para liberarlo solo en el interior de las células tumorales de próstata. El avance reduce los efectos secundarios…",
+      "enlace": "https://diariofarma.com/2026/12/23/una-nueva-estrategia-guia-el-compuesto-rt53-directo-a-las-celulas-del-cancer-de-prostata",
+      "timestamp": 1798022381,
+      "fecha": "23/12 11:39"
+    },
+    {
+      "medio": "El Global",
+      "ambito": "prensa",
+      "area": "Oncología y Hemato",
+      "titulo": "Johnson & Johnson y la Fundación Real Madrid dan un nuevo paso al frente por la detección precoz del cáncer de próstata",
+      "resumen": "Por octavo año consecutivo, ambas entidades renuevan su alianza para avanzar en el cuidado de la salud masculina y en la promoción del envejecimiento activo",
+      "enlace": "https://elglobalfarma.com/industria/johnson-johnson-fundacion-real-madrid-deteccion-precoz-cancer-prostata/",
+      "timestamp": 1798021910,
+      "fecha": "23/12 11:31"
+    },
+    {
+      "medio": "Diariofarma",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Lo mejor de 2026 según JAMA, terapias contra la depresión, la hiperlipidemia, la sepsis y enfermedad coronaria estable",
+      "resumen": "Cuatro de los nueve estudios más relevantes del año en la selección de la revista científica JAMA se centran en avances farmacológicos, con el resto para otro tipo de intervenciones, el impacto de la inteligencia artificial en la práctica…",
+      "enlace": "https://diariofarma.com/2026/12/23/lo-mejor-de-2026-segun-jama-terapias-contra-la-depresion-la-hiperlipidemia-la-sepsis-y-enfermedad-coronaria-estable",
+      "timestamp": 1798021778,
+      "fecha": "23/12 11:29"
+    },
+    {
+      "medio": "Agencia SINC",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "SpaceX recupera por primera vez las dos partes de su megacohete Starship",
+      "resumen": "La empresa estadounidense hace historia al recuperar por primera vez las dos partes de su megacohete Starship, un paso clave para reutilizar el vehículo y abaratar los lanzamientos espaciales. Durante este último vuelo, la nave desplegó…",
+      "enlace": "https://www.agenciasinc.es/Noticias/spacex-recupera-por-primera-vez-las-dos-partes-de-su-megacohete-starship",
+      "timestamp": 1798021528,
+      "fecha": "23/12 11:25"
+    },
+    {
+      "medio": "Agencia SINC",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Por qué es necesaria más información sobre el consumo de pescado en embarazadas",
+      "resumen": "Un estudio destaca la necesidad de actualizar y armonizar las guías para los profesionales sanitarios y ofrecer materiales claros y accesibles para un consumo de pescado seguro durante el embarazo. En general, las recomendaciones…",
+      "enlace": "https://www.agenciasinc.es/Noticias/por-que-es-necesaria-mas-informacion-sobre-el-consumo-de-pescado-en-embarazadas",
+      "timestamp": 1798020005,
+      "fecha": "23/12 11:00"
+    },
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Inmunología y Reuma",
+      "titulo": "Los niños que sufrieron maltrato parecen presentar más artritis en la edad adulta",
+      "resumen": "Pediatría raquelserrano Mié, 23/12/2026 - 10:51 'Memoria' en el sistema inmunitario Los resultados de un nuevo estudio observacional llevado a cabo en la Universidad de Toronto, en Ontario, Canadá , y publicado en PLOS One , revelan que…",
+      "enlace": "https://www.diariomedico.com/medicina/pediatria/ninos-sufrieron-maltrato-parecen-presentar-mas-artritis-edad-adulta.html",
+      "timestamp": 1798019478,
+      "fecha": "23/12 10:51"
+    },
+    {
+      "medio": "Gaceta Médica",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "El Gregorio Marañón reúne a pacientes y profesionales en su primer congreso sobre enfermedades inmunomediadas",
+      "resumen": "El CEIMI atiende a cerca de 4.000 pacientes y refuerza su modelo multidisciplinar con un encuentro centrado en la formación, la investigación y la participación de los pacientes",
+      "enlace": "https://gacetamedica.com/profesion/gregorio-maranon-pacientes-profesionales-primer-congreso-enfermedades-inmunomediadas/",
+      "timestamp": 1798018605,
+      "fecha": "23/12 10:36"
+    },
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Oncología y Hemato",
+      "titulo": "La FDA aprueba 'Zenddmya', de Gilead, nueva opción de infusión única en mieloma múltiple refractario",
+      "resumen": "Empresas cristinareal Mié, 23/12/2026 - 10:36 CAR-T La FDA estadounidense ha anunciado la aprobación acelerada a Zenddmya -anitocabtagene autoleucel, conocido como anito-cel- , una CAR-T de última generación desarrollada por Gilead…",
+      "enlace": "https://www.diariomedico.com/medicina/empresas/fda-aprueba-zenddmya-gilead-nueva-opcion-infusion-unica-mieloma-multiple-refractario.html",
+      "timestamp": 1798018598,
+      "fecha": "23/12 10:36"
+    },
+    {
+      "medio": "El Global",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Bexsero (GSK), autorizada por la Comisión Europea para una dosis única de refuerzo contra la meningitis B",
+      "resumen": "En 2024, se notificaron alrededor de 400 casos de EMI entre personas de 15 a 24 años en Europa, siendo el MenB la causa principal",
+      "enlace": "https://elglobalfarma.com/industria/bexsero-gsk-comision-europea-dosis-unica-refuerzo-meningitis-b/",
+      "timestamp": 1798016647,
+      "fecha": "23/12 10:04"
+    },
+    {
+      "medio": "Agencia SINC",
+      "ambito": "prensa",
+      "area": "Neurología",
+      "titulo": "Una proteína conecta la actividad de las neuronas y la expresión de genes para activarlas",
+      "resumen": "Una investigación revela que una proteína apenas estudiada hasta el momento es capaz de unirse a miles de puntos del ADN de las neuronas del hipocampo en el cerebro. Según los resultados, está involucrada en regular los genes que las…",
+      "enlace": "https://www.agenciasinc.es/Noticias/una-proteina-conecta-la-actividad-de-las-neuronas-y-la-expresion-de-genes-para-activarlas",
+      "timestamp": 1798014684,
+      "fecha": "23/12 09:31"
+    },
+    {
+      "medio": "El Global",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Los colegios sanitarios de Ciudad Real presentan una guía común para prevenir y actuar ante las agresiones",
+      "resumen": "El documento reúne pautas de prevención, protección jurídica y actuación para médicos, enfermeros, farmacéuticos y veterinarios, tanto en el ámbito público como en el privado",
+      "enlace": "https://elglobalfarma.com/farmacia/colegios-sanitarios-ciudad-real-guia-comun-prevenir-actuar-agresiones/",
+      "timestamp": 1798014010,
+      "fecha": "23/12 09:20"
+    },
+    {
+      "medio": "Gaceta Médica",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "«El riesgo del coronavirus MERS es bajo para España»",
+      "resumen": "María Velasco (SEIMC y GEPI) explica a Gaceta Médica que la principal incógnita en este momento es conocer el origen de las infecciones notificadas en China",
+      "enlace": "https://gacetamedica.com/investigacion/seimc-riesgo-coronavirus-mers-bajo-espana/",
+      "timestamp": 1798013658,
+      "fecha": "23/12 09:14"
+    },
+    {
+      "medio": "El Global",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Estos son los países que menos tardan en acceder a los nuevos medicamentos",
+      "resumen": "Las diferencias se observan al comparar el número de medicamentos que han conseguido estar disponibles en cada territorio",
+      "enlace": "https://elglobalfarma.com/industria/paises-menos-tardan-acceder-nuevos-medicamentos/",
+      "timestamp": 1798013112,
+      "fecha": "23/12 09:05"
+    },
+    {
+      "medio": "El Global",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "¿Cuáles son los países con más retraso en el acceso a nuevos medicamentos?",
+      "resumen": "Un informe de IQVIA examina las diferencias en acceso a nuevas terapias en EEUU, la Unión Europea, Japón y China entre 2015 y 2024",
+      "enlace": "https://elglobalfarma.com/industria/paises-retraso-acceso-nuevos-medicamentos/",
+      "timestamp": 1798012946,
+      "fecha": "23/12 09:02"
     },
     {
       "medio": "Diario Médico",
@@ -20,16 +260,6 @@
       "titulo": "Estudian nuevas dianas en la pared vascular para revertir la aterosclerosis",
       "resumen": "Investigación cristinareal Mié, 23/12/2026 - 08:00 Con el apoyo de 'Caixa Health Research' El proyecto AtheroPTM , coordinado por el Centro Nacional de Investigaciones Cardiovasculares Carlos III (CNIC) y liderado por Miguel Ángel del…",
       "enlace": "https://www.diariomedico.com/medicina/investigacion/estudian-nuevas-dianas-pared-vascular-revertir-aterosclerosis.html",
-      "timestamp": 1798009200,
-      "fecha": "23/12 08:00"
-    },
-    {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "SOS: no me acuerdo de nada de lo estudiado para el MIR",
-      "resumen": "MIR saradomingo Mié, 23/12/2026 - 08:00 FSE Los nervios forman parte de la vida de cualquier estudiante que se enfrenta a un examen, pero cuando está en juego el futuro profesional, la presión puede convertirse en un problema. A pocas…",
-      "enlace": "https://www.diariomedico.com/medicina/medico-joven/mir/sos-acuerdo-estudiado-mir.html",
       "timestamp": 1798009200,
       "fecha": "23/12 08:00"
     },
@@ -108,7 +338,7 @@
       "ambito": "prensa",
       "area": "Otros / Gestión",
       "titulo": "Los presupuestos sanitarios de Cantabria se prorrogan tras el rechazo de Vox",
-      "resumen": "El Parlamento de Cantabria ha rechazado el último proyecto de presupuestos de la legislarura después de que Vox uniera sus voyos a PRC y PSOE. La comunidad prorrogará las cuentas de 2026 y deja sin efecto una dotación sanitaria prevista…",
+      "resumen": "El Parlamento de Cantabria ha rechazado el último proyecto de presupuestos de la legislatura después de que Vox uniera sus votos a PRC y PSOE. La comunidad prorrogará las cuentas de 2026 y deja sin efecto una dotación sanitaria prevista…",
       "enlace": "https://diariofarma.com/2026/12/22/los-presupuestos-sanitarios-de-cantabria-se-prorrogan-tras-el-rechazo-de-vox",
       "timestamp": 1797956409,
       "fecha": "22/12 17:20"
@@ -122,16 +352,6 @@
       "enlace": "https://elglobalfarma.com/farmacia/cof-burgos-premios-ruralfarma-reconocer-innovacion-compromiso-profesion/",
       "timestamp": 1797953172,
       "fecha": "22/12 16:26"
-    },
-    {
-      "medio": "El Global",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Sanidad financia un 4,5% más de medicamentos en 2026",
-      "resumen": "La CIPM dio luz verde a la financiación de 46 medicamentos entre enero y diciembre de este año, mientras que el año pasado fueron 44",
-      "enlace": "https://elglobalfarma.com/politica/sanidad-financia-mas-medicamentos-2026/",
-      "timestamp": 1797952228,
-      "fecha": "22/12 16:10"
     },
     {
       "medio": "Gaceta Médica",
@@ -154,76 +374,6 @@
       "fecha": "22/12 15:44"
     },
     {
-      "medio": "Diariofarma",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "FEFE y sindicatos firman el XXVI Convenio de Oficinas de Farmacia hasta 2028",
-      "resumen": "El texto, acordado tras dos años de negociaciones, fija subidas salariales hasta 2028, reduce la jornada anual en seis horas y da estabilidad al sector.",
-      "enlace": "https://diariofarma.com/2026/12/22/fefe-y-sindicatos-firman-el-xxvi-convenio-de-oficinas-de-farmacia-hasta-2028",
-      "timestamp": 1797945310,
-      "fecha": "22/12 14:15"
-    },
-    {
-      "medio": "El Global",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Convenio de farmacia: la esperada foto que sella el acuerdo",
-      "resumen": "FEFE y los sindicatos han firmado este martes el XXVI Convenio de Farmacia y ponen fin a más de dos años de negociación",
-      "enlace": "https://elglobalfarma.com/farmacia/convenio-farmacia-foto-sella-acuerdo/",
-      "timestamp": 1797943955,
-      "fecha": "22/12 13:52"
-    },
-    {
-      "medio": "Gaceta Médica",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Los cuatro nuevos centros de urgencias 24 horas de la Comunidad Valenciana atienden más de 2.500 pacientes en sus primeros cinco días",
-      "resumen": "El conseller de Sanidad, Marciano Gómez, ha recordado que a estos centros se sumarán otros 16 que se irán implantando progresivamente entre 2027 y 2028",
-      "enlace": "https://gacetamedica.com/profesion/nuevos-centros-urgencias-24-horas-comunidad-valenciana-pacientes-cinco-dias/",
-      "timestamp": 1797943383,
-      "fecha": "22/12 13:43"
-    },
-    {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Cardiología",
-      "titulo": "Aval al uso de estatinas en prevención primaria en adultos jóvenes de alto riesgo",
-      "resumen": "Cardiología naiarabrocal Mar, 22/12/2026 - 13:32 'Annals of Internal Medicine' El tratamiento con estatinas en prevención primaria en adultos jóvenes de alto riesgo cardiovascular se asocia con un riesgo de eventos cardiovasculares un 26%…",
-      "enlace": "https://www.diariomedico.com/medicina/cardiologia/aval-estatinas-prevencion-primaria-adultos-jovenes-alto-riesgo.html",
-      "timestamp": 1797942769,
-      "fecha": "22/12 13:32"
-    },
-    {
-      "medio": "Diariofarma",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "País Vasco autoriza 610 millones para financiar la prestación farmacéutica en 2027",
-      "resumen": "La medida se enmarca en el concierto suscrito con los colegios farmacéuticos de Vizcaya, Guipúzcoa y Álava.",
-      "enlace": "https://diariofarma.com/2026/12/22/pais-vasco-autoriza-610696-millones-para-financiar-la-prestacion-farmaceutica-en-2027",
-      "timestamp": 1797942031,
-      "fecha": "22/12 13:20"
-    },
-    {
-      "medio": "Gaceta Médica",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Rollán repetirá al frente del Senado: compromiso con la preparación y respuesta ante amenazas sanitarias desde la Cámara Alta",
-      "resumen": "Cayetana Álvarez de Toledo será la presidenta del Congreso tras la votación prevista para este miércoles",
-      "enlace": "https://gacetamedica.com/politica/rollan-presidente-senado-compromiso-preparacion-respuesta-amenazas-sanitarias/",
-      "timestamp": 1797941726,
-      "fecha": "22/12 13:15"
-    },
-    {
-      "medio": "Diariofarma",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Los Premios Ruralfarma distinguen iniciativas de atención farmacéutica rural en Burgos",
-      "resumen": "La primera edición de estos galardone pone el foco en la labor asistencial de la farmacia en Burgos y sirve para reclamar una organización más racional de las guardias que facilite el relevo generacional y la atención en municipios pequeños",
-      "enlace": "https://diariofarma.com/2026/12/22/los-premios-ruralfarma-distinguen-iniciativas-de-atencion-farmaceutica-rural-en-burgos",
-      "timestamp": 1797941300,
-      "fecha": "22/12 13:08"
-    },
-    {
       "medio": "Agencia SINC",
       "ambito": "prensa",
       "area": "Oncología y Hemato",
@@ -232,86 +382,6 @@
       "enlace": "https://www.agenciasinc.es/Noticias/descubren-en-ratones-una-mutacion-asociada-al-cancer-de-ovario-y-la-fertilidad",
       "timestamp": 1797940804,
       "fecha": "22/12 13:00"
-    },
-    {
-      "medio": "El Global",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "STADA amplía su propuesta de autocuidado infantil con una solución natural para las molestias de garganta",
-      "resumen": "Durante los meses de invierno, las molestias de garganta son habituales en la población infantil, especialmente en edad escolar, y pueden manifestarse en forma de irritación o dolor al tragar",
-      "enlace": "https://elglobalfarma.com/farmacia/autocuidado/stada-autocuidado-infantil-solucion-natural-molestias-de-garganta/",
-      "timestamp": 1797940334,
-      "fecha": "22/12 12:52"
-    },
-    {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Galicia reorganiza sus áreas sanitarias y aprueba 1.672 plazas de empleo público en 2026",
-      "resumen": "Política y Normativa cristinareal Mar, 22/12/2026 - 12:46 Organización y RRHH La Xunta de Galicia ha aprobado dos medidas que afectan a la organización y los recursos humanos de su sistema sanitario público: la modificación de la…",
-      "enlace": "https://www.diariomedico.com/medicina/politica/galicia-reorganiza-areas-sanitarias-aprueba-1672-plazas-empleo-publico-2026.html",
-      "timestamp": 1797939988,
-      "fecha": "22/12 12:46"
-    },
-    {
-      "medio": "Gaceta Médica",
-      "ambito": "prensa",
-      "area": "Oncología y Hemato",
-      "titulo": "Madrid extenderá la biopsia líquida para detectar cáncer de próstata y otros tumores urológicos en 2027",
-      "resumen": "La consejera de Sanidad, Fátima Matute, anuncia la ampliación de esta prueba diagnóstica en los hospitales públicos durante un encuentro organizado por la Asociación Española de Urología",
-      "enlace": "https://gacetamedica.com/politica/madrid-biopsia-liquida-cancer-prostata-tumores-urologicos-2027/",
-      "timestamp": 1797939266,
-      "fecha": "22/12 12:34"
-    },
-    {
-      "medio": "Gaceta Médica",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Elena Fernández-Markaida Goitia, nueva decana del Colegio de Psicología de Bizkaia",
-      "resumen": "Su elección abre una nueva etapa en el COP Bizkaia, marcada por el impulso a la profesión, el reconocimiento social de la psicología y los retos de sus profesionales",
-      "enlace": "https://gacetamedica.com/profesion/elena-fernandez-markaida-decana-colegio-psicologia-bizkaia/",
-      "timestamp": 1797938771,
-      "fecha": "22/12 12:26"
-    },
-    {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Erradicar el 'H. Pylori' y mantener el protector gástrico evita resangrados digestivos",
-      "resumen": "Aparato Digestivo raquelserrano Mar, 22/12/2026 - 12:25 En los que toman antitrombóticos Una investigación dirigida por investigadores del IIS Aragón y del Biogipuzkoa revela que el uso prolongado de protectores gástricos minimiza el…",
-      "enlace": "https://www.diariomedico.com/medicina/aparato-digestivo/erradicar-h-pylori-mantener-protector-gastrico-evita-resangrados-digestivos.html",
-      "timestamp": 1797938757,
-      "fecha": "22/12 12:25"
-    },
-    {
-      "medio": "El Global",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "La Acción Estratégica en Salud 2027 eleva su financiación por encima de los 156 millones de euros",
-      "resumen": "La dotación prevista para 2027 supera la de la edición anterior y refleja un incremento de la inversión superior al 75% respecto a la AES de 2018",
-      "enlace": "https://elglobalfarma.com/politica/accion-estrategica-salud-2027-financiacion/",
-      "timestamp": 1797938532,
-      "fecha": "22/12 12:22"
-    },
-    {
-      "medio": "Gaceta Médica",
-      "ambito": "prensa",
-      "area": "Infecciosas y Vacunas",
-      "titulo": "La OMS actualiza sus recomendaciones sobre las vacunas frente a la COVID-19: sus conclusiones",
-      "resumen": "Ha revisado la evolución genética y antigénica del SARS-CoV-2, las respuestas inmunitarias generadas por la infección y la vacunación, así como los datos disponibles sobre la efectividad de las vacunas frente a las variantes circulantes",
-      "enlace": "https://gacetamedica.com/politica/oms-actualiza-recomendaciones-vacunas-covid-19-conclusiones/",
-      "timestamp": 1797937418,
-      "fecha": "22/12 12:03"
-    },
-    {
-      "medio": "Gaceta Médica",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Castilla y León duplicará las ayudas a pacientes que deban desplazarse a otra provincia para recibir atención sanitaria",
-      "resumen": "El Boletín Oficial de Castilla y León (Bocyl) ha publicado la orden que duplica las cuantías destinadas a sufragar los gastos de los pacientes y sus acompañantes que deben trasladarse a otra provincia para recibir tratamiento hospitalario",
-      "enlace": "https://gacetamedica.com/politica/castilla-y-leon-ayudas-pacientes-desplazarse-provincia-recibir-atencion-sanitaria/",
-      "timestamp": 1797937209,
-      "fecha": "22/12 12:00"
     },
     {
       "medio": "Agencia SINC",
@@ -332,66 +402,6 @@
       "enlace": "https://www.agenciasinc.es/Noticias/el-aumento-del-nivel-del-mar-modifico-las-estrategias-de-caza-de-los-ultimos-grupos-cazadores-recolectores-del-mediterraneo",
       "timestamp": 1797935403,
       "fecha": "22/12 11:30"
-    },
-    {
-      "medio": "El Global",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "La evaluación clínica conjunta europea obliga a las compañías a anticipar la generación de evidencia desde el diseño de los ensayos",
-      "resumen": "Un documento elaborado por BIP analiza la experiencia inicial de las JCA y sus implicaciones para la planificación de la evidencia en la industria farmacéutica",
-      "enlace": "https://elglobalfarma.com/industria/evaluacion-clinica-conjunta-europea-companias-generacion-evidencia-diseno-ensayos/",
-      "timestamp": 1797934913,
-      "fecha": "22/12 11:21"
-    },
-    {
-      "medio": "Diariofarma",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Galicia asigna el seguimiento de la prestación farmacéutica a las áreas sanitarias en el nuevo decreto",
-      "resumen": "La Xunta aprueba el decreto que modifica la estructura de las áreas y los distritos sanitarios del sistema público de salud. La norma asigna de forma expresa la coordinación, evaluación y seguimiento de la prestación farmacéutica a las…",
-      "enlace": "https://diariofarma.com/2026/12/22/galicia-asigna-el-seguimiento-de-la-prestacion-farmaceutica-a-las-areas-sanitarias-en-el-nuevo-decreto",
-      "timestamp": 1797934356,
-      "fecha": "22/12 11:12"
-    },
-    {
-      "medio": "Diariofarma",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Los incidentes graves con productos sanitarios crecieron un 13% en 2025, según la Aemps",
-      "resumen": "El primer informe anual de la Aemps sobre vigilancia de productos sanitarios recoge 30.785 incidentes graves en 2025, un 13% más. Los implantes no activos concentraron el 53,9% y los fabricantes emitieron el 98,1% de las notificaciones.",
-      "enlace": "https://diariofarma.com/2026/12/22/los-incidentes-graves-con-productos-sanitarios-crecieron-un-13-en-2025-segun-la-aemps",
-      "timestamp": 1797934027,
-      "fecha": "22/12 11:07"
-    },
-    {
-      "medio": "Diariofarma",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "La AES 2027 arranca con 156 millones ampliables en 50 más y extiende los proyectos hasta 4 y 6 años",
-      "resumen": "La edición incorpora la salud de la mujer como línea prioritaria y recupera las ayudas para sumar nuevos grupos al consorcio Ciber",
-      "enlace": "https://diariofarma.com/2026/12/22/la-aes-2027-arranca-con156-millones-ampliables-en-50-millones-para-idi-sanitaria",
-      "timestamp": 1797932421,
-      "fecha": "22/12 10:40"
-    },
-    {
-      "medio": "El Global",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Sanidad busca poner coto a la prescripción de medicamentos por internet y sin garantías",
-      "resumen": "Padilla confirma que Sanidad ha abierto investigaciones y cuestiona el modelo de Hi-Doctor, que facilitaba \"las prescripciones que la propia población quisiera, independientemente del criterio médico establecido y normalizado\"",
-      "enlace": "https://elglobalfarma.com/politica/sanidad-prescripcion-sin-control-medicamentos-internet/",
-      "timestamp": 1797929188,
-      "fecha": "22/12 09:46"
-    },
-    {
-      "medio": "El Global",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Pey, sobre la Directiva de Aguas Residuales: «La sostenibilidad ambiental y sanitaria deben avanzar de manera conjunta»",
-      "resumen": "En una entrevista con El GlobalFarma, el director general de anefp considera \"imprescindible\" que la aplicación de la directiva se lleve a cabo con \"rigor científico, proporcionalidad y una distribución justa de las responsabilidades\"",
-      "enlace": "https://elglobalfarma.com/farmacia/autocuidado/pey-directiva-aguas-residuales-sostenibilidad-ambiental-sanitaria-conjunta/",
-      "timestamp": 1797926843,
-      "fecha": "22/12 09:07"
     },
     {
       "medio": "Agencia SINC",
@@ -484,16 +494,6 @@
       "fecha": "18/12 15:23"
     },
     {
-      "medio": "Agencia SINC",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "La estrella de Belén no encaja con ningún evento astronómico real",
-      "resumen": "El Evangelio de Mateo describe la aparición de la Estrella de Belén que guio a los reyes magos en su camino hasta la ciudad que recibe el mismo nombre y que se paró “en el lugar en el que nació Jesús”. Ahora, un nuevo estudio propone que…",
-      "enlace": "https://www.agenciasinc.es/Noticias/la-estrella-de-belen-no-encaja-con-ningun-evento-astronomico-real",
-      "timestamp": 1797595204,
-      "fecha": "18/12 13:00"
-    },
-    {
       "medio": "EMA",
       "ambito": "regulacion",
       "area": "Otros / Gestión",
@@ -502,26 +502,6 @@
       "enlace": "https://www.ema.europa.eu/en/news/ema-business-hours-over-holiday-period-3",
       "timestamp": 1797591600,
       "fecha": "18/12 12:00"
-    },
-    {
-      "medio": "Agencia SINC",
-      "ambito": "prensa",
-      "area": "Cardiología",
-      "titulo": "Consiguen generar corazones en embriones de ratón que carecen de ese órgano",
-      "resumen": "Un equipo de investigadores ha logrado que embriones de ratón con un defecto genético que les impide la formación del corazón generen ese órgano. La estrategia se basa en la incorporación de células procedentes de otro ratón que no…",
-      "enlace": "https://www.agenciasinc.es/Noticias/consiguen-generar-corazones-en-embriones-de-raton-que-carecen-de-ese-organo",
-      "timestamp": 1797590349,
-      "fecha": "18/12 11:39"
-    },
-    {
-      "medio": "Agencia SINC",
-      "ambito": "prensa",
-      "area": "Infecciosas y Vacunas",
-      "titulo": "El aumento de la temperatura del aire influye en la aparición de enfermedades infecciosas",
-      "resumen": "Enfermedades como criptosporidiosis, la legionelosis y la salmonelosis se transmiten más por el incremento de temperaturas producto del calentamiento global, según un nuevo estudio. Los resultados del trabajo, realizado en Cataluña,…",
-      "enlace": "https://www.agenciasinc.es/Noticias/el-aumento-de-la-temperatura-del-aire-influye-en-la-aparicion-de-enfermedades-infecciosas",
-      "timestamp": 1797587702,
-      "fecha": "18/12 10:55"
     },
     {
       "medio": "EMA",
