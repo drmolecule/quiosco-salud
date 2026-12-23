@@ -1,8 +1,188 @@
 {
-  "actualizado": "23/12/2026 14:01",
-  "fuentes_ok": 10,
-  "total": 65,
+  "actualizado": "23/12/2026 19:30",
+  "fuentes_ok": 9,
+  "total": 67,
   "noticias": [
+    {
+      "medio": "El Global",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Las claves de la primera gran reforma de la regulación de ensayos clínicos de la FDA en casi 40 años",
+      "resumen": "La iniciativa busca reducir las cargas administrativas, actualizar las responsabilidades de promotores e investigadores y adaptar los requisitos a las características actuales de la investigación clínica",
+      "enlace": "https://elglobalfarma.com/industria/claves-gran-reforma-regulacion-ensayos-clinicos-fda-40-anos/",
+      "timestamp": 1798046466,
+      "fecha": "23/12 18:21"
+    },
+    {
+      "medio": "El Global",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "La AESGP pide simplificar la normativa europea de productos sanitarios en las negociaciones para reformar el MDR",
+      "resumen": "La patronal europea del autocuidado considera que las posiciones del Parlamento Europeo y el Consejo constituyen una base para mejorar el marco regulatorio, pero reclama mayor previsibilidad",
+      "enlace": "https://elglobalfarma.com/farmacia/autocuidado/aesgp-simplificar-normativa-europea-productos-sanitarios-negociaciones-mdr/",
+      "timestamp": 1798045973,
+      "fecha": "23/12 18:12"
+    },
+    {
+      "medio": "Diariofarma",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Una luz verde encendida en Nochebuena: las farmacias cuidan de todos el 24 de diciembre",
+      "resumen": "n la noche más familiar del año, los farmacéuticos de guardia permanecen al otro lado de la ventanilla sin cita previa. Su labor de proximidad ofrece respaldo sanitario y emocional, además de aliviar la presión en los servicios de…",
+      "enlace": "https://diariofarma.com/2026/12/23/una-luz-verde-encendida-en-nochebuena-las-farmacias-cuidan-de-todos-el-24-de-diciembre",
+      "timestamp": 1798045749,
+      "fecha": "23/12 18:09"
+    },
+    {
+      "medio": "Gaceta Médica",
+      "ambito": "prensa",
+      "area": "Respiratorio",
+      "titulo": "La Comunidad Valenciana incide en la importancia de la vacunación frente a la gripe, COVID-19 y el VRS para prevenir las infecciones respiratorias",
+      "resumen": "La secretaria autonómica de Sanidad recuerda “la importancia de estar vacunado para evitar enfermar y para proteger la salud de las personas de nuestro entorno social y familiar”",
+      "enlace": "https://gacetamedica.com/politica/comunidad-valenciana-vacunacion-gripe-covid-19-vrs-infecciones-respiratorias/",
+      "timestamp": 1798044775,
+      "fecha": "23/12 17:52"
+    },
+    {
+      "medio": "Diariofarma",
+      "ambito": "prensa",
+      "area": "Infecciosas y Vacunas",
+      "titulo": "Los primeros datos del ‘Gripometro’ sitúan la vacunación frente a la gripe lejos del objetivo OMS",
+      "resumen": "La cobertura de vacunación antigripal en mayores de 65 años se sitúa en el 53%, tres puntos menos que hace un año, con la mayoría de las comunidades lejos del objetivo del 75% fijado por la OMS.",
+      "enlace": "https://diariofarma.com/2026/12/23/los-primeros-datos-del-gripometro-situan-la-vacunacion-frente-a-la-gripe-lejos-del-objetivo-oms",
+      "timestamp": 1798044235,
+      "fecha": "23/12 17:43"
+    },
+    {
+      "medio": "Gaceta Médica",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Mara Dierssen Sotos, nueva directora científica del IDIVAL",
+      "resumen": "El patronato del Instituto de Investigación Valdecilla ha valorado la idoneidad de la candidatura de Dierssen, que sustituirá al inmunólogo Marcos López Hoyos, que cesó en octubre para facilitar un relevo ordenado y planificado",
+      "enlace": "https://gacetamedica.com/investigacion/mara-dierssen-sotos-directora-cientifica-idival/",
+      "timestamp": 1798042186,
+      "fecha": "23/12 17:09"
+    },
+    {
+      "medio": "Gaceta Médica",
+      "ambito": "prensa",
+      "area": "Oncología y Hemato",
+      "titulo": "Sin perder de vista la «diana»: nuevos datos sobre la conservación del antígeno BCMA en mieloma múltiple",
+      "resumen": "Contar con terapias eficaces, como el ADC que mantiene la diana BCMA y el sistema inmune competente, permite un mayor abanico de opciones posteriores",
+      "enlace": "https://gacetamedica.com/investigacion/diana-nuevos-datos-conservacion-antigeno-bcma-mieloma-multiple/",
+      "timestamp": 1798041712,
+      "fecha": "23/12 17:01"
+    },
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "La RANM advierte: un máster no hace a un médico especialista",
+      "resumen": "Profesión Rosalía Sierra Mié, 23/12/2026 - 17:00 Entrevista Un médico puede acumular másteres universitarios, diplomas y cursos de formación sin tener necesariamente el título oficial de especialista en la disciplina que anuncia. La…",
+      "enlace": "https://www.diariomedico.com/medicina/profesion/ranm-advierte-master-medico-especialista.html",
+      "timestamp": 1798041646,
+      "fecha": "23/12 17:00"
+    },
+    {
+      "medio": "Agencia SINC",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "La IA distorsiona la literatura científica: más de 128 000 citas inventadas en un año",
+      "resumen": "Un análisis de 2,5 millones de artículos publicados entre 2020 y 2025 revela que los errores generados por modelos de lenguaje no solo contaminan la bibliografía académica, sino que acreditan de forma desproporcionada a investigadores…",
+      "enlace": "https://www.agenciasinc.es/Noticias/la-ia-distorsiona-la-literatura-cientifica-mas-de-128-000-citas-inventadas-en-un-ano",
+      "timestamp": 1798041605,
+      "fecha": "23/12 17:00"
+    },
+    {
+      "medio": "El Global",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Convenio de farmacia: la hoja de ruta tras la firma",
+      "resumen": "La patronal y los sindicatos firmaron el 22 de diciembre el XXVI Convenio Colectivo Estatal de Oficinas de Farmacia, que pone fin a más de dos años de negociaciones y encara ahora su tramitación administrativa antes de su publicación en…",
+      "enlace": "https://elglobalfarma.com/farmacia/convenio-farmacia-hoja-ruta-firma/",
+      "timestamp": 1798041191,
+      "fecha": "23/12 16:53"
+    },
+    {
+      "medio": "Gaceta Médica",
+      "ambito": "prensa",
+      "area": "Infecciosas y Vacunas",
+      "titulo": "La gripe supera el umbral epidémico en España en plena semana previa a Navidad",
+      "resumen": "El último informe SiVIRA eleva la tasa de síndrome gripal a 61,9 casos por cada 100.000 habitantes, frente a los 33,9 de la semana anterior, aunque la intensidad se mantiene baja",
+      "enlace": "https://gacetamedica.com/investigacion/gripe-supera-umbral-epidemico-espana-navidad/",
+      "timestamp": 1798041115,
+      "fecha": "23/12 16:51"
+    },
+    {
+      "medio": "El Global",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Lo que debes saber sobre el arranque de la XVI Legislatura en el Congreso y el Senado",
+      "resumen": "Desde la presencia de la farmacéutica Francina Armengol en la Mesa del Congreso hasta la reelección de Pedro Rollán como presidente del Senado y su compromiso con la preparación y respuesta ante emergencias sanitarias",
+      "enlace": "https://elglobalfarma.com/politica/arranque-xvi-legislatura-congreso-senado/",
+      "timestamp": 1798041028,
+      "fecha": "23/12 16:50"
+    },
+    {
+      "medio": "El Global",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Andalucía contará con más de 500 farmacias de guardia durante la Nochebuena",
+      "resumen": "El Consejo Andaluz de Colegios Oficiales de Farmacéuticos (CACOF) pone en valor el compromiso asistencial de la farmacia comunitaria, especialmente en fechas tan señaladas como las fiestas navideñas",
+      "enlace": "https://elglobalfarma.com/farmacia/andalucia-farmacias-guardia-nochebuena/",
+      "timestamp": 1798039586,
+      "fecha": "23/12 16:26"
+    },
+    {
+      "medio": "Gaceta Médica",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "La sanidad se queda en segundo plano en una jornada muy institucional en Congreso y Senado",
+      "resumen": "Tanto en la Cámara Alta como en la Baja, los discursos de sus presidentes no han tenido referencias específicas a la sanidad",
+      "enlace": "https://gacetamedica.com/politica/sanidad-segundo-plano-jornada-institucional-congreso-senado/",
+      "timestamp": 1798037789,
+      "fecha": "23/12 15:56"
+    },
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Álvarez de Toledo sustituye a la farmacéutica Armengol al frente del Congreso",
+      "resumen": "Política y Normativa carmentorrente Mié, 23/12/2026 - 15:53 XVI Legislatura Arranca la XVI legislatura con la constitución de las Cortes. Cayetana Álvarez de Toledo (PP) ha sido elegida presidenta del Congreso de los Diputados al recibir…",
+      "enlace": "https://www.diariomedico.com/farmacia/politica/alvarez-toledo-sustituye-farmaceutica-armengol-frente-congreso.html",
+      "timestamp": 1798037590,
+      "fecha": "23/12 15:53"
+    },
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Oncología y Hemato",
+      "titulo": "La FDA autoriza un ensayo con dióxido de cloro en cáncer y da alas a las pseudoterapias",
+      "resumen": "Oncología naiarabrocal Mié, 23/12/2026 - 15:39 Polémica El dióxido de cloro, un potente agente oxidante utilizado como desinfectante y blanqueante y al que durante años se han atribuido propiedades terapéuticas sin aval científico, se va…",
+      "enlace": "https://www.diariomedico.com/medicina/oncologia/fda-autoriza-ensayo-dioxido-cloro-cancer-da-alas-pseudoterapias.html",
+      "timestamp": 1798036778,
+      "fecha": "23/12 15:39"
+    },
+    {
+      "medio": "Gaceta Médica",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Esta es la representación de la sanidad en las Mesas del Congreso y el Senado",
+      "resumen": "Farmacéuticos, médicos y profesionales de Enfermería están presentes en las nuevas Cortes Generales, con Armengol y Montero en las vicepresidencias de las Mesas del Congreso y el Senado, respectivamente",
+      "enlace": "https://gacetamedica.com/politica/representacion-sanidad-mesas-congreso-senado/",
+      "timestamp": 1798036296,
+      "fecha": "23/12 15:31"
+    },
+    {
+      "medio": "Gaceta Médica",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Comienza la XVI Legislatura y arranca la cuenta atrás para desvelar la incógnita de quién estará al frente de Sanidad",
+      "resumen": "Se oficializan los nombramientos de Pedro Rollán y Cayetana Álvarez de Toledo al frente de Senado y Congreso, respectivamente, y quedan constituidas las mesas de ambas cámaras",
+      "enlace": "https://gacetamedica.com/politica/comienza-xvi-legislatura-cuenta-atras-desvelar-incognita-sanidad/",
+      "timestamp": 1798032677,
+      "fecha": "23/12 14:31"
+    },
     {
       "medio": "Diariofarma",
       "ambito": "prensa",
@@ -12,6 +192,16 @@
       "enlace": "https://diariofarma.com/2026/12/23/baleares-reduce-la-compra-directa-pero-la-airef-ve-margen-para-ganar-eficiencia",
       "timestamp": 1798030320,
       "fecha": "23/12 13:52"
+    },
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "La FDA moderniza el marco normativo de 1987 para agilizar ensayos en humanos",
+      "resumen": "Empresas cristinareal Mié, 23/12/2026 - 13:29 'Operation TrialBlazer', de Trump La agencia reguladora estadounidense FDA ha presentado una doble iniciativa estratégica en el marco de la Operation TrialBlazer , la primera propuesta formal…",
+      "enlace": "https://www.diariomedico.com/medicina/empresas/fda-moderniza-marco-normativo-1987-agilizar-ensayos-humanos.html",
+      "timestamp": 1798028975,
+      "fecha": "23/12 13:29"
     },
     {
       "medio": "Gaceta Médica",
@@ -94,16 +284,6 @@
       "fecha": "23/12 11:54"
     },
     {
-      "medio": "Gaceta Médica",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "La Fundación IDIS se suma a Connect Health para impulsar la innovación y la transformación digital sanitaria",
-      "resumen": "La entidad, junto a otros partners, será estratégico del nuevo espacio de MWC Barcelona 2027, donde participará en una sesión sobre el potencial del Espacio de Datos de la Sanidad Privada",
-      "enlace": "https://gacetamedica.com/profesion/fundacion-idis-connect-health-innovacion-transformacion-digital-sanitaria/",
-      "timestamp": 1798022874,
-      "fecha": "23/12 11:47"
-    },
-    {
       "medio": "Diariofarma",
       "ambito": "prensa",
       "area": "Infecciosas y Vacunas",
@@ -137,7 +317,7 @@
       "medio": "Diariofarma",
       "ambito": "prensa",
       "area": "Otros / Gestión",
-      "titulo": "Lo mejor de 2026 según JAMA, terapias contra la depresión, la hiperlipidemia, la sepsis y enfermedad coronaria estable",
+      "titulo": "Lo mejor de 2026, según JAMA: terapias ante la depresión, hiperlipidemia, sepsis y SCC",
       "resumen": "Cuatro de los nueve estudios más relevantes del año en la selección de la revista científica JAMA se centran en avances farmacológicos, con el resto para otro tipo de intervenciones, el impacto de la inteligencia artificial en la práctica…",
       "enlace": "https://diariofarma.com/2026/12/23/lo-mejor-de-2026-segun-jama-terapias-contra-la-depresion-la-hiperlipidemia-la-sepsis-y-enfermedad-coronaria-estable",
       "timestamp": 1798021778,
@@ -174,26 +354,6 @@
       "fecha": "23/12 10:51"
     },
     {
-      "medio": "Gaceta Médica",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "El Gregorio Marañón reúne a pacientes y profesionales en su primer congreso sobre enfermedades inmunomediadas",
-      "resumen": "El CEIMI atiende a cerca de 4.000 pacientes y refuerza su modelo multidisciplinar con un encuentro centrado en la formación, la investigación y la participación de los pacientes",
-      "enlace": "https://gacetamedica.com/profesion/gregorio-maranon-pacientes-profesionales-primer-congreso-enfermedades-inmunomediadas/",
-      "timestamp": 1798018605,
-      "fecha": "23/12 10:36"
-    },
-    {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Oncología y Hemato",
-      "titulo": "La FDA aprueba 'Zenddmya', de Gilead, nueva opción de infusión única en mieloma múltiple refractario",
-      "resumen": "Empresas cristinareal Mié, 23/12/2026 - 10:36 CAR-T La FDA estadounidense ha anunciado la aprobación acelerada a Zenddmya -anitocabtagene autoleucel, conocido como anito-cel- , una CAR-T de última generación desarrollada por Gilead…",
-      "enlace": "https://www.diariomedico.com/medicina/empresas/fda-aprueba-zenddmya-gilead-nueva-opcion-infusion-unica-mieloma-multiple-refractario.html",
-      "timestamp": 1798018598,
-      "fecha": "23/12 10:36"
-    },
-    {
       "medio": "El Global",
       "ambito": "prensa",
       "area": "Otros / Gestión",
@@ -224,46 +384,6 @@
       "fecha": "23/12 09:20"
     },
     {
-      "medio": "Gaceta Médica",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "«El riesgo del coronavirus MERS es bajo para España»",
-      "resumen": "María Velasco (SEIMC y GEPI) explica a Gaceta Médica que la principal incógnita en este momento es conocer el origen de las infecciones notificadas en China",
-      "enlace": "https://gacetamedica.com/investigacion/seimc-riesgo-coronavirus-mers-bajo-espana/",
-      "timestamp": 1798013658,
-      "fecha": "23/12 09:14"
-    },
-    {
-      "medio": "El Global",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Estos son los países que menos tardan en acceder a los nuevos medicamentos",
-      "resumen": "Las diferencias se observan al comparar el número de medicamentos que han conseguido estar disponibles en cada territorio",
-      "enlace": "https://elglobalfarma.com/industria/paises-menos-tardan-acceder-nuevos-medicamentos/",
-      "timestamp": 1798013112,
-      "fecha": "23/12 09:05"
-    },
-    {
-      "medio": "El Global",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "¿Cuáles son los países con más retraso en el acceso a nuevos medicamentos?",
-      "resumen": "Un informe de IQVIA examina las diferencias en acceso a nuevas terapias en EEUU, la Unión Europea, Japón y China entre 2015 y 2024",
-      "enlace": "https://elglobalfarma.com/industria/paises-retraso-acceso-nuevos-medicamentos/",
-      "timestamp": 1798012946,
-      "fecha": "23/12 09:02"
-    },
-    {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Cardiología",
-      "titulo": "Estudian nuevas dianas en la pared vascular para revertir la aterosclerosis",
-      "resumen": "Investigación cristinareal Mié, 23/12/2026 - 08:00 Con el apoyo de 'Caixa Health Research' El proyecto AtheroPTM , coordinado por el Centro Nacional de Investigaciones Cardiovasculares Carlos III (CNIC) y liderado por Miguel Ángel del…",
-      "enlace": "https://www.diariomedico.com/medicina/investigacion/estudian-nuevas-dianas-pared-vascular-revertir-aterosclerosis.html",
-      "timestamp": 1798009200,
-      "fecha": "23/12 08:00"
-    },
-    {
       "medio": "Diariofarma",
       "ambito": "prensa",
       "area": "Otros / Gestión",
@@ -274,36 +394,6 @@
       "fecha": "22/12 18:44"
     },
     {
-      "medio": "Gaceta Médica",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "El PSOE constituye los equipos que definirán su proyecto autonómico y las futuras propuestas sanitarias",
-      "resumen": "La Comisión Gestora aprueba la celebración de una conferencia política autonómica y ratifica las direcciones de sus grupos parlamentarios de cara a la XVI Legislatura",
-      "enlace": "https://gacetamedica.com/politica/psoe-equipos-proyecto-sanitario-autonomico/",
-      "timestamp": 1797960631,
-      "fecha": "22/12 18:30"
-    },
-    {
-      "medio": "Gaceta Médica",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "El IIS La Fe aprueba un presupuesto de 44,46 millones de euros para 2027 y un nuevo Plan Estratégico para impulsar la investigación biomédica",
-      "resumen": "El presupuesto crece un 7,1% respecto a 2026 y destinará más de 30 millones de euros a proyectos de investigación, ensayos clínicos e infraestructuras científico-tecnológicas",
-      "enlace": "https://gacetamedica.com/investigacion/iis-fe-presupuesto-2027-plan-estrategico-investigacion-biomedica/",
-      "timestamp": 1797960325,
-      "fecha": "22/12 18:25"
-    },
-    {
-      "medio": "El Global",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "De farmacia comunitaria y lectura entre líneas",
-      "resumen": "Todavía es pronto para aventurarnos en quinielas sobre nombres y ministrables, pero, leyendo entre líneas, destaca la mención expresa que la Farmacia tuvo en el programa del PP",
-      "enlace": "https://elglobalfarma.com/opinion/de-farmacia-comunitaria-y-leer-entre-lineas/",
-      "timestamp": 1797960251,
-      "fecha": "22/12 18:24"
-    },
-    {
       "medio": "Diariofarma",
       "ambito": "prensa",
       "area": "Otros / Gestión",
@@ -312,66 +402,6 @@
       "enlace": "https://diariofarma.com/2026/12/22/evaluar-medicamentos-quien-hace-los-estudios-quien-los-revisa-y-quien-responde",
       "timestamp": 1797960108,
       "fecha": "22/12 18:21"
-    },
-    {
-      "medio": "Diariofarma",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Mugeju fija en el Concierto 2027 nuevas reglas para farmacia hospitalaria y terapias",
-      "resumen": "Mugeju suscribe el nuevo Concierto de Asistencia Sanitaria para 2027 con Asisa y Segurcaixa Adeslas. El acuerdo entra en vigor el 1 de enero de 2027 e incorpora exigencias en terapias avanzadas y control del gasto en farmacia.",
-      "enlace": "https://diariofarma.com/2026/12/22/mugeju-fija-en-el-concierto-2027-nuevas-reglas-para-farmacia-hospitalaria-y-terapias",
-      "timestamp": 1797958405,
-      "fecha": "22/12 17:53"
-    },
-    {
-      "medio": "El Global",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "El País Vasco da luz verde a 610,7 millones de euros para financiar la prestación farmacéutica en 2027",
-      "resumen": "Esta dotación permitirá atender el gasto derivado de los medicamentos y productos sanitarios dispensados mediante receta médica en las oficinas de farmacia vascas",
-      "enlace": "https://elglobalfarma.com/politica/pais-vasco-luz-verde-financiar-prestacion-farmaceutica-2027/",
-      "timestamp": 1797957111,
-      "fecha": "22/12 17:31"
-    },
-    {
-      "medio": "Diariofarma",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Los presupuestos sanitarios de Cantabria se prorrogan tras el rechazo de Vox",
-      "resumen": "El Parlamento de Cantabria ha rechazado el último proyecto de presupuestos de la legislatura después de que Vox uniera sus votos a PRC y PSOE. La comunidad prorrogará las cuentas de 2026 y deja sin efecto una dotación sanitaria prevista…",
-      "enlace": "https://diariofarma.com/2026/12/22/los-presupuestos-sanitarios-de-cantabria-se-prorrogan-tras-el-rechazo-de-vox",
-      "timestamp": 1797956409,
-      "fecha": "22/12 17:20"
-    },
-    {
-      "medio": "El Global",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "El COF Burgos estrena los Premios Ruralfarma para reconocer la innovación y el compromiso de la profesión",
-      "resumen": "La primera edición distingue cuatro categorías vinculadas a la farmacia rural, hospitalaria, la salud pública y la atención farmacéutica comunitaria",
-      "enlace": "https://elglobalfarma.com/farmacia/cof-burgos-premios-ruralfarma-reconocer-innovacion-compromiso-profesion/",
-      "timestamp": 1797953172,
-      "fecha": "22/12 16:26"
-    },
-    {
-      "medio": "Gaceta Médica",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Los bomberos de la Comunidad de Madrid sorprenden a los niños del Hospital Gregorio Marañón con regalos y un descenso en rápel",
-      "resumen": "Los pequeños pacientes han presenciado la bajada de los bomberos por una de las fachadas interiores del hospital y hasta se han probado sus cascos",
-      "enlace": "https://gacetamedica.com/profesion/bomberos-comunidad-madrid-ninos-hospital-gregorio-maranon-regalos-descenso-rapel/",
-      "timestamp": 1797951684,
-      "fecha": "22/12 16:01"
-    },
-    {
-      "medio": "Gaceta Médica",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Castilla y León declara los primeros puestos de difícil cobertura y convoca el proceso de movilidad para su provisión",
-      "resumen": "La declaración se refiere a la categoría de licenciado especialista en anestesiología y reanimación y de licenciado especialista en Otorrinolaringología",
-      "enlace": "https://gacetamedica.com/politica/castilla-y-leon-primeros-puestos-dificil-cobertura-convoca-proceso-movilidad-provision/",
-      "timestamp": 1797950693,
-      "fecha": "22/12 15:44"
     },
     {
       "medio": "Agencia SINC",
@@ -452,16 +482,6 @@
       "enlace": "https://www.agenciasinc.es/Noticias/que-se-sabe-sobre-las-infecciones-de-mers-cov-vistas-en-china",
       "timestamp": 1797851362,
       "fecha": "21/12 12:09"
-    },
-    {
-      "medio": "Agencia SINC",
-      "ambito": "prensa",
-      "area": "Oncología y Hemato",
-      "titulo": "Desarrollan nanofármacos magnéticos prometedores para mejorar el tratamiento del cáncer de colon",
-      "resumen": "Los nuevos nanofármacos combinan tres aplicaciones: administración controlada de quimioterapia, generación de calor mediante hipertermia magnética y su potencial utilización como agentes de contraste en resonancia magnética. Los estudios…",
-      "enlace": "https://www.agenciasinc.es/Noticias/desarrollan-nanofarmacos-magneticos-prometedores-para-mejorar-el-tratamiento-del-cancer-de-colon",
-      "timestamp": 1797848692,
-      "fecha": "21/12 11:24"
     },
     {
       "medio": "FDA (EE.UU.)",
