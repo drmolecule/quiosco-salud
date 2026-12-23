@@ -1,14 +1,44 @@
 {
-  "actualizado": "22/12/2026 19:31",
+  "actualizado": "23/12/2026 08:30",
   "fuentes_ok": 10,
-  "total": 66,
+  "total": 67,
   "noticias": [
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Luis Campos, presidente de AMA: \"Por encima de la IA siempre tiene que estar el conocimiento del profesional sanitario\"",
+      "resumen": "Empresas Francisco-Sanchez Mié, 23/12/2026 - 08:00 60 aniversario de la mutua Cuidar a quienes nos cuidan . Con esta vocación, AMA, la mutua de los profesionales sanitarios, celebra 60 años de historia . Seis décadas en las que la…",
+      "enlace": "https://www.diariomedico.com/medicina/empresas/luis-campos-presidente-ama-ia-conocimiento-profesional-sanitario.html",
+      "timestamp": 1798009200,
+      "fecha": "23/12 08:00"
+    },
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Cardiología",
+      "titulo": "Estudian nuevas dianas en la pared vascular para revertir la aterosclerosis",
+      "resumen": "Investigación cristinareal Mié, 23/12/2026 - 08:00 Con el apoyo de 'Caixa Health Research' El proyecto AtheroPTM , coordinado por el Centro Nacional de Investigaciones Cardiovasculares Carlos III (CNIC) y liderado por Miguel Ángel del…",
+      "enlace": "https://www.diariomedico.com/medicina/investigacion/estudian-nuevas-dianas-pared-vascular-revertir-aterosclerosis.html",
+      "timestamp": 1798009200,
+      "fecha": "23/12 08:00"
+    },
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "SOS: no me acuerdo de nada de lo estudiado para el MIR",
+      "resumen": "MIR saradomingo Mié, 23/12/2026 - 08:00 FSE Los nervios forman parte de la vida de cualquier estudiante que se enfrenta a un examen, pero cuando está en juego el futuro profesional, la presión puede convertirse en un problema. A pocas…",
+      "enlace": "https://www.diariomedico.com/medicina/medico-joven/mir/sos-acuerdo-estudiado-mir.html",
+      "timestamp": 1798009200,
+      "fecha": "23/12 08:00"
+    },
     {
       "medio": "Diariofarma",
       "ambito": "prensa",
       "area": "Otros / Gestión",
       "titulo": "“Como reguladores, no podemos quedarnos al margen del reto de mejorar el acceso”",
-      "resumen": "María Jesús Lamas, directora de la Aemps y nominada para dirigir la Agencia Europea de Medicamentos (EMA), explica a Diariofarma cómo quiere afrontar desde su nueva responsabilidad las puesta en marcha de la nueva legislación, el acceso…",
+      "resumen": "María Jesús Lamas, directora de la Aemps y nominada para dirigir la Agencia Europea de Medicamentos (EMA), explica a Diariofarma cómo quiere afrontar desde su nueva responsabilidad la puesta en marcha de la nueva legislación, el acceso…",
       "enlace": "https://diariofarma.com/2026/12/22/como-reguladores-no-podemos-quedarnos-al-margen-del-reto-de-mejorar-el-acceso",
       "timestamp": 1797961440,
       "fecha": "22/12 18:44"
@@ -314,16 +344,6 @@
       "fecha": "22/12 11:21"
     },
     {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Cardiología",
-      "titulo": "La hiperpotasemia, una barrera que superar para optimizar el tratamiento de la insuficiencia cardiaca",
-      "resumen": "Cardiología Francisco-Sanchez Mar, 22/12/2026 - 11:19 Insuficiencia cardiaca La hiperpotasemia continúa siendo una de las principales barreras para la optimización del tratamiento farmacológico en pacientes con insuficiencia cardiaca con…",
-      "enlace": "https://www.diariomedico.com/medicina/cardiologia/hiperpotasemia-barrera-superar-optimizar-tratamiento-insuficiencia-cardiaca.html",
-      "timestamp": 1797934773,
-      "fecha": "22/12 11:19"
-    },
-    {
       "medio": "Diariofarma",
       "ambito": "prensa",
       "area": "Otros / Gestión",
@@ -362,16 +382,6 @@
       "enlace": "https://elglobalfarma.com/politica/sanidad-prescripcion-sin-control-medicamentos-internet/",
       "timestamp": 1797929188,
       "fecha": "22/12 09:46"
-    },
-    {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "El caso Hi-Doctor 'abre los ojos' a Sanidad, que plantea una reforma legal para capar estas plataformas",
-      "resumen": "Política y Normativa Lucía de Mingo Mar, 22/12/2026 - 09:31 Poner coto al negocio El Ministerio de Sanidad considera necesario actualizar la normativa ante la aparición de plataformas que ofrecen acceso a recetas privadas mediante…",
-      "enlace": "https://www.diariomedico.com/farmacia/politica/caso-hi-doctor-abre-ojos-sanidad-plantea-reforma-legal-capar-plataformas.html",
-      "timestamp": 1797928318,
-      "fecha": "22/12 09:31"
     },
     {
       "medio": "El Global",
