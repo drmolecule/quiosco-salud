@@ -1,8 +1,18 @@
 {
-  "actualizado": "24/12/2026 14:01",
+  "actualizado": "24/12/2026 19:31",
   "fuentes_ok": 9,
   "total": 65,
   "noticias": [
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Neurología",
+      "titulo": "Niveles elevados de IL-8 en sangre se asocian a un deterioro cognitivo acelerado",
+      "resumen": "Neurología naiarabrocal Jue, 24/12/2026 - 13:10 'Neurology Open Access' La inflamación sistémica podría aportar nuevas claves para comprender la evolución del deterioro cognitivo asociado al envejecimiento. Un estudio observacional…",
+      "enlace": "https://www.diariomedico.com/medicina/neurologia/niveles-elevados-il-8-sangre-asocian-deterioro-cognitivo-acelerado.html",
+      "timestamp": 1798114233,
+      "fecha": "24/12 13:10"
+    },
     {
       "medio": "Diario Médico",
       "ambito": "prensa",
@@ -70,16 +80,6 @@
       "titulo": "¿Por qué aumenta el riesgo de infarto en Nochebuena?",
       "resumen": "Cardiología raquelserrano Jue, 24/12/2026 - 08:00 El día de Año Nuevo se eleva al 20% Las navidades son una época en la que todos buscamos, paz, serenidad, alegría. Pero, precisamente por ser una época de asueto no damos tanta importancia…",
       "enlace": "https://www.diariomedico.com/medicina/cardiologia/aumenta-riesgo-infarto-nochebuena.html",
-      "timestamp": 1798095600,
-      "fecha": "24/12 08:00"
-    },
-    {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Adelgazar a cualquier precio: los riesgos toxicológicos que llegan a las consultas",
-      "resumen": "Medicina Familiar y Comunitaria saradomingo Jue, 24/12/2026 - 08:00 Atención primaria La proliferación de productos adelgazantes es un reto para el médico, especialmente el de Atención Primaria, que está en primera línea asistencial. Su…",
-      "enlace": "https://www.diariomedico.com/medicina/medicina-familiar/adelgazar-precio-riesgos-toxicologicos-llegan-consultas.html",
       "timestamp": 1798095600,
       "fecha": "24/12 08:00"
     },
