@@ -1,8 +1,68 @@
 {
-  "actualizado": "23/12/2026 19:30",
-  "fuentes_ok": 9,
-  "total": 67,
+  "actualizado": "24/12/2026 08:32",
+  "fuentes_ok": 10,
+  "total": 64,
   "noticias": [
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Ni atragantamientos ni intoxicaciones, ¿qué ocupa las Urgencias en Navidad?",
+      "resumen": "Medicina Urgencias naiarabrocal Jue, 24/12/2026 - 08:01 Guardias Los profesionales de Urgencias y Emergencias saben que las Navidades no perdonan . Mientras buena parte de la población se sienta a la mesa para celebrar las fiestas, a…",
+      "enlace": "https://www.diariomedico.com/medicina/medicina-urgencias/atragantamientos-intoxicaciones-ocupa-urgencias-navidad.html",
+      "timestamp": 1798095660,
+      "fecha": "24/12 08:01"
+    },
+    {
+      "medio": "Agencia SINC",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Retiran alimentos por presencia de semillas tóxicas de ‘Abrus precatorius’: ¿qué debemos saber?",
+      "resumen": "La semana pasada, la Agencia Española de Seguridad Alimentaria y Nutrición detectó la presencia de semillas tóxicas de Abrus Precatoius en diferentes productos sazonados y mezclas de pimientas. Su toxicidad es alta en humanos, tanto por…",
+      "enlace": "https://www.agenciasinc.es/Noticias/retiran-alimentos-por-presencia-de-semillas-toxicas-de-abrus-precatorius-que-debemos-saber",
+      "timestamp": 1798095607,
+      "fecha": "24/12 08:00"
+    },
+    {
+      "medio": "Agencia SINC",
+      "ambito": "prensa",
+      "area": "Infecciosas y Vacunas",
+      "titulo": "Así es como los virus basados en IA infectan dispositivos conectados a la red en pocos segundos",
+      "resumen": "Ahora los ciberatacantes pueden usar la IA para crear virus con la capacidad de saltarse las medidas de seguridad de alguna empresa u organismo de forma autónoma. Una investigación, aún pendiente de revisión por pares, presenta un malware…",
+      "enlace": "https://www.agenciasinc.es/Noticias/asi-es-como-los-virus-basados-en-ia-infectan-dispositivos-conectados-a-la-red-en-pocos-segundos",
+      "timestamp": 1798095606,
+      "fecha": "24/12 08:00"
+    },
+    {
+      "medio": "Agencia SINC",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Los pediatras alertan sobre el riesgo de atragantamiento en niños en Navidad",
+      "resumen": "Los expertos advierten de la importancia de vigilar a los niños menores de cuatro años para prevenir atragantamientos. Por ello, aconsejan controlar el consumo de alimentos como los frutos secos, las uvas y los trozos grandes de comida y…",
+      "enlace": "https://www.agenciasinc.es/Noticias/los-pediatras-alertan-sobre-el-riesgo-de-atragantamiento-en-ninos-en-navidad",
+      "timestamp": 1798095606,
+      "fecha": "24/12 08:00"
+    },
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Cardiología",
+      "titulo": "¿Por qué aumenta el riesgo de infarto en Nochebuena?",
+      "resumen": "Cardiología raquelserrano Jue, 24/12/2026 - 08:00 El día de Año Nuevo se eleva al 20% Las navidades son una época en la que todos buscamos, paz, serenidad, alegría. Pero, precisamente por ser una época de asueto no damos tanta importancia…",
+      "enlace": "https://www.diariomedico.com/medicina/cardiologia/aumenta-riesgo-infarto-nochebuena.html",
+      "timestamp": 1798095600,
+      "fecha": "24/12 08:00"
+    },
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Adelgazar a cualquier precio: los riesgos toxicológicos que llegan a las consultas",
+      "resumen": "Medicina Familiar y Comunitaria saradomingo Jue, 24/12/2026 - 08:00 Atención primaria La proliferación de productos adelgazantes es un reto para el médico, especialmente el de Atención Primaria, que está en primera línea asistencial. Su…",
+      "enlace": "https://www.diariomedico.com/medicina/medicina-familiar/adelgazar-precio-riesgos-toxicologicos-llegan-consultas.html",
+      "timestamp": 1798095600,
+      "fecha": "24/12 08:00"
+    },
     {
       "medio": "El Global",
       "ambito": "prensa",
@@ -74,16 +134,6 @@
       "fecha": "23/12 17:01"
     },
     {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "La RANM advierte: un máster no hace a un médico especialista",
-      "resumen": "Profesión Rosalía Sierra Mié, 23/12/2026 - 17:00 Entrevista Un médico puede acumular másteres universitarios, diplomas y cursos de formación sin tener necesariamente el título oficial de especialista en la disciplina que anuncia. La…",
-      "enlace": "https://www.diariomedico.com/medicina/profesion/ranm-advierte-master-medico-especialista.html",
-      "timestamp": 1798041646,
-      "fecha": "23/12 17:00"
-    },
-    {
       "medio": "Agencia SINC",
       "ambito": "prensa",
       "area": "Otros / Gestión",
@@ -144,26 +194,6 @@
       "fecha": "23/12 15:56"
     },
     {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Álvarez de Toledo sustituye a la farmacéutica Armengol al frente del Congreso",
-      "resumen": "Política y Normativa carmentorrente Mié, 23/12/2026 - 15:53 XVI Legislatura Arranca la XVI legislatura con la constitución de las Cortes. Cayetana Álvarez de Toledo (PP) ha sido elegida presidenta del Congreso de los Diputados al recibir…",
-      "enlace": "https://www.diariomedico.com/farmacia/politica/alvarez-toledo-sustituye-farmaceutica-armengol-frente-congreso.html",
-      "timestamp": 1798037590,
-      "fecha": "23/12 15:53"
-    },
-    {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Oncología y Hemato",
-      "titulo": "La FDA autoriza un ensayo con dióxido de cloro en cáncer y da alas a las pseudoterapias",
-      "resumen": "Oncología naiarabrocal Mié, 23/12/2026 - 15:39 Polémica El dióxido de cloro, un potente agente oxidante utilizado como desinfectante y blanqueante y al que durante años se han atribuido propiedades terapéuticas sin aval científico, se va…",
-      "enlace": "https://www.diariomedico.com/medicina/oncologia/fda-autoriza-ensayo-dioxido-cloro-cancer-da-alas-pseudoterapias.html",
-      "timestamp": 1798036778,
-      "fecha": "23/12 15:39"
-    },
-    {
       "medio": "Gaceta Médica",
       "ambito": "prensa",
       "area": "Otros / Gestión",
@@ -192,16 +222,6 @@
       "enlace": "https://diariofarma.com/2026/12/23/baleares-reduce-la-compra-directa-pero-la-airef-ve-margen-para-ganar-eficiencia",
       "timestamp": 1798030320,
       "fecha": "23/12 13:52"
-    },
-    {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "La FDA moderniza el marco normativo de 1987 para agilizar ensayos en humanos",
-      "resumen": "Empresas cristinareal Mié, 23/12/2026 - 13:29 'Operation TrialBlazer', de Trump La agencia reguladora estadounidense FDA ha presentado una doble iniciativa estratégica en el marco de la Operation TrialBlazer , la primera propuesta formal…",
-      "enlace": "https://www.diariomedico.com/medicina/empresas/fda-moderniza-marco-normativo-1987-agilizar-ensayos-humanos.html",
-      "timestamp": 1798028975,
-      "fecha": "23/12 13:29"
     },
     {
       "medio": "Gaceta Médica",
@@ -242,16 +262,6 @@
       "enlace": "https://elglobalfarma.com/politica/comision-europea-primer-informe-evaluacion-clinica-conjunta-aemps-coevaluador/",
       "timestamp": 1798025426,
       "fecha": "23/12 12:30"
-    },
-    {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Infecciosas y Vacunas",
-      "titulo": "El 'Gripómetro' de Sanofi avisa: la vacunación cae ante una gripe aún por despegar",
-      "resumen": "Profesión carmentorrente Mié, 23/12/2026 - 12:15 Primeros datos Los primeros datos del Gripómetro de Sanofi -estudio demográfico que alcanza ya 20 ediciones- son claros: hay un retroceso en la vacunación antigripal , especialmente en el…",
-      "enlace": "https://www.diariomedico.com/farmacia/profesion/gripometro-sanofi-avisa-vacunacion-cae-gripe-despegar.html",
-      "timestamp": 1798024547,
-      "fecha": "23/12 12:15"
     },
     {
       "medio": "Gaceta Médica",
@@ -344,16 +354,6 @@
       "fecha": "23/12 11:00"
     },
     {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Inmunología y Reuma",
-      "titulo": "Los niños que sufrieron maltrato parecen presentar más artritis en la edad adulta",
-      "resumen": "Pediatría raquelserrano Mié, 23/12/2026 - 10:51 'Memoria' en el sistema inmunitario Los resultados de un nuevo estudio observacional llevado a cabo en la Universidad de Toronto, en Ontario, Canadá , y publicado en PLOS One , revelan que…",
-      "enlace": "https://www.diariomedico.com/medicina/pediatria/ninos-sufrieron-maltrato-parecen-presentar-mas-artritis-edad-adulta.html",
-      "timestamp": 1798019478,
-      "fecha": "23/12 10:51"
-    },
-    {
       "medio": "El Global",
       "ambito": "prensa",
       "area": "Otros / Gestión",
@@ -434,16 +434,6 @@
       "fecha": "22/12 11:30"
     },
     {
-      "medio": "Agencia SINC",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Estudiando las pilas, descubren una nueva vía para producir amoniaco de forma sostenible",
-      "resumen": "La identificación de nuevos electrolitos de litio —heredados de la tecnología de baterías— y el ajuste preciso de las condiciones de reacción permiten alcanzar eficiencias cercanas al 100 % en la producción de amoniaco, clave para la…",
-      "enlace": "https://www.agenciasinc.es/Noticias/estudiando-las-pilas-descubren-una-nueva-via-para-producir-amoniaco-de-forma-sostenible",
-      "timestamp": 1797922803,
-      "fecha": "22/12 08:00"
-    },
-    {
       "medio": "ConSalud",
       "ambito": "prensa",
       "area": "Otros / Gestión",
@@ -462,26 +452,6 @@
       "enlace": "https://www.ema.europa.eu/en/news/emer-cooke-emas-executive-director-2026-end-year-message",
       "timestamp": 1797858963,
       "fecha": "21/12 14:16"
-    },
-    {
-      "medio": "Agencia SINC",
-      "ambito": "prensa",
-      "area": "Cardiología",
-      "titulo": "Crean una ‘esponja molecular’ que reduce la inflamación del corazón",
-      "resumen": "Un equipo del Centro Nacional de Investigaciones Cardiovasculares Carlos III ha identificado una molécula que favorece la inflamación cardíaca y han revelado que, al bloquearla, reduce el daño en ratones con miocarditis autoinmune. El…",
-      "enlace": "https://www.agenciasinc.es/Noticias/crean-una-esponja-molecular-que-reduce-la-inflamacion-del-corazon",
-      "timestamp": 1797852604,
-      "fecha": "21/12 12:30"
-    },
-    {
-      "medio": "Agencia SINC",
-      "ambito": "prensa",
-      "area": "Respiratorio",
-      "titulo": "¿Qué se sabe sobre las infecciones de MERS-CoV vistas en China?",
-      "resumen": "El pasado 18 de diciembre, China notificó el contagio de tres personas con coronavirus del síndrome respiratorio de Oriente Medio y el fallecimiento de una de ellas. Por lo general, la infección en humanos con este virus puede ocurrir a…",
-      "enlace": "https://www.agenciasinc.es/Noticias/que-se-sabe-sobre-las-infecciones-de-mers-cov-vistas-en-china",
-      "timestamp": 1797851362,
-      "fecha": "21/12 12:09"
     },
     {
       "medio": "FDA (EE.UU.)",
