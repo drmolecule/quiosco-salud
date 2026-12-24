@@ -1,8 +1,28 @@
 {
-  "actualizado": "24/12/2026 08:32",
-  "fuentes_ok": 10,
-  "total": 64,
+  "actualizado": "24/12/2026 14:01",
+  "fuentes_ok": 9,
+  "total": 65,
   "noticias": [
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "EEUU da luz verde a una reformulación de meloxicam con mejores datos que tramadol",
+      "resumen": "Industria Farmacéutica naiarabrocal Jue, 24/12/2026 - 12:00 De Viatris La agencia reguladora estadounidense FDA ha dado luz verde a un nuevo medicamento para el dolor agudo de moderado a intenso en adultos, incluido el dolor…",
+      "enlace": "https://www.diariomedico.com/farmacia/industria/eeuu-da-luz-verde-reformulacion-meloxicam-mejores-datos-tramadol.html",
+      "timestamp": 1798110059,
+      "fecha": "24/12 12:00"
+    },
+    {
+      "medio": "Diariofarma",
+      "ambito": "prensa",
+      "area": "Cardiología",
+      "titulo": "Andalucía y el Algarve presentan el balance de Numaplus en farmacias comunitarias",
+      "resumen": "El proyecto transfronterizo Numaplus cierra tres años de trabajo en Sevilla con la participación de 120 farmacias andaluzas, para impulsar la detección precoz de fibrilación auricular, las zonas cardioaseguradas y la revisión de medicación.",
+      "enlace": "https://diariofarma.com/2026/12/24/andalucia-y-el-algarve-presentan-el-balance-de-numaplus-en-farmacias-comunitarias",
+      "timestamp": 1798106540,
+      "fecha": "24/12 11:02"
+    },
     {
       "medio": "Diario Médico",
       "ambito": "prensa",
@@ -88,7 +108,7 @@
       "ambito": "prensa",
       "area": "Otros / Gestión",
       "titulo": "Una luz verde encendida en Nochebuena: las farmacias cuidan de todos el 24 de diciembre",
-      "resumen": "n la noche más familiar del año, los farmacéuticos de guardia permanecen al otro lado de la ventanilla sin cita previa. Su labor de proximidad ofrece respaldo sanitario y emocional, además de aliviar la presión en los servicios de…",
+      "resumen": "En la noche más familiar del año, los farmacéuticos de guardia permanecen al otro lado de la ventanilla sin cita previa. Su labor de proximidad ofrece respaldo sanitario y emocional, además de aliviar la presión en los servicios de…",
       "enlace": "https://diariofarma.com/2026/12/23/una-luz-verde-encendida-en-nochebuena-las-farmacias-cuidan-de-todos-el-24-de-diciembre",
       "timestamp": 1798045749,
       "fecha": "23/12 18:09"
@@ -392,16 +412,6 @@
       "enlace": "https://diariofarma.com/2026/12/22/como-reguladores-no-podemos-quedarnos-al-margen-del-reto-de-mejorar-el-acceso",
       "timestamp": 1797961440,
       "fecha": "22/12 18:44"
-    },
-    {
-      "medio": "Diariofarma",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Evaluar medicamentos: quién hace los estudios, quién los revisa y quién responde",
-      "resumen": "Artículo de opinión de Jaume Puig Junoy, Distinguished Professor, UPF-Barcelona School of Management, sobre el sistema de evaluación de tecnologías sanitarias, en el que defiende que una red acreditada de expertos independientes…",
-      "enlace": "https://diariofarma.com/2026/12/22/evaluar-medicamentos-quien-hace-los-estudios-quien-los-revisa-y-quien-responde",
-      "timestamp": 1797960108,
-      "fecha": "22/12 18:21"
     },
     {
       "medio": "Agencia SINC",
