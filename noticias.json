@@ -1,8 +1,38 @@
 {
-  "actualizado": "24/12/2026 19:31",
-  "fuentes_ok": 9,
-  "total": 65,
+  "actualizado": "25/12/2026 08:31",
+  "fuentes_ok": 10,
+  "total": 66,
   "noticias": [
+    {
+      "medio": "Agencia SINC",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Volver a casa por Navidad puede cambiar nuestra forma de comer",
+      "resumen": "Para muchos, las comidas familiares de estas fechas son una fuente de estrés. Los expertos señalan que esto puede alterar el apetito y la saciedad, además de hacer resurgir viejas dinámicas y creencias sobre la imagen que tenemos de…",
+      "enlace": "https://www.agenciasinc.es/Noticias/volver-a-casa-por-navidad-puede-cambiar-nuestra-forma-de-comer",
+      "timestamp": 1798182005,
+      "fecha": "25/12 08:00"
+    },
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Infecciosas y Vacunas",
+      "titulo": "Una legislatura para culminar uno de los grandes éxitos de la sanidad española",
+      "resumen": "Opinión saradomingo Vie, 25/12/2026 - 08:00 Tribuna La legislatura que ahora comienza ofrece a España una oportunidad extraordinaria en el ámbito de la salud pública: culminar la eliminación de la hepatitis C y extender los avances…",
+      "enlace": "https://www.diariomedico.com/medicina/opinion/legislatura-culminar-grandes-exitos-sanidad-espanola.html",
+      "timestamp": 1798182000,
+      "fecha": "25/12 08:00"
+    },
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Papá Noel cuestionado y cucharillas desaparecidas: los estudios navideños más disparatados",
+      "resumen": "Investigación mariasanchezmonge Vie, 25/12/2026 - 08:00 'BMJ Christmas Edition' La edición navideña de The BMJ se ha convertido en una de las tradiciones más originales de la literatura médica. En 1982, los editores decidieron publicar un…",
+      "enlace": "https://www.diariomedico.com/medicina/investigacion/papa-noel-cuestionado-cucharillas-desaparecidas-estudios-navidenos-mas-disparatados.html",
+      "timestamp": 1798182000,
+      "fecha": "25/12 08:00"
+    },
     {
       "medio": "Diario Médico",
       "ambito": "prensa",
@@ -56,16 +86,6 @@
     {
       "medio": "Agencia SINC",
       "ambito": "prensa",
-      "area": "Infecciosas y Vacunas",
-      "titulo": "Así es como los virus basados en IA infectan dispositivos conectados a la red en pocos segundos",
-      "resumen": "Ahora los ciberatacantes pueden usar la IA para crear virus con la capacidad de saltarse las medidas de seguridad de alguna empresa u organismo de forma autónoma. Una investigación, aún pendiente de revisión por pares, presenta un malware…",
-      "enlace": "https://www.agenciasinc.es/Noticias/asi-es-como-los-virus-basados-en-ia-infectan-dispositivos-conectados-a-la-red-en-pocos-segundos",
-      "timestamp": 1798095606,
-      "fecha": "24/12 08:00"
-    },
-    {
-      "medio": "Agencia SINC",
-      "ambito": "prensa",
       "area": "Otros / Gestión",
       "titulo": "Los pediatras alertan sobre el riesgo de atragantamiento en niños en Navidad",
       "resumen": "Los expertos advierten de la importancia de vigilar a los niños menores de cuatro años para prevenir atragantamientos. Por ello, aconsejan controlar el consumo de alimentos como los frutos secos, las uvas y los trozos grandes de comida y…",
@@ -74,13 +94,13 @@
       "fecha": "24/12 08:00"
     },
     {
-      "medio": "Diario Médico",
+      "medio": "Agencia SINC",
       "ambito": "prensa",
-      "area": "Cardiología",
-      "titulo": "¿Por qué aumenta el riesgo de infarto en Nochebuena?",
-      "resumen": "Cardiología raquelserrano Jue, 24/12/2026 - 08:00 El día de Año Nuevo se eleva al 20% Las navidades son una época en la que todos buscamos, paz, serenidad, alegría. Pero, precisamente por ser una época de asueto no damos tanta importancia…",
-      "enlace": "https://www.diariomedico.com/medicina/cardiologia/aumenta-riesgo-infarto-nochebuena.html",
-      "timestamp": 1798095600,
+      "area": "Infecciosas y Vacunas",
+      "titulo": "Así es como los virus basados en IA infectan dispositivos conectados a la red en pocos segundos",
+      "resumen": "Ahora los ciberatacantes pueden usar la IA para crear virus con la capacidad de saltarse las medidas de seguridad de alguna empresa u organismo de forma autónoma. Una investigación, aún pendiente de revisión por pares, presenta un malware…",
+      "enlace": "https://www.agenciasinc.es/Noticias/asi-es-como-los-virus-basados-en-ia-infectan-dispositivos-conectados-a-la-red-en-pocos-segundos",
+      "timestamp": 1798095606,
       "fecha": "24/12 08:00"
     },
     {
@@ -432,16 +452,6 @@
       "enlace": "https://www.agenciasinc.es/Noticias/openai-dice-que-ha-resuelto-parte-de-uno-de-los-problemas-matematicos-mas-importantes-de-la-humanidad",
       "timestamp": 1797937203,
       "fecha": "22/12 12:00"
-    },
-    {
-      "medio": "Agencia SINC",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "El aumento del nivel del mar modificó las estrategias de caza de los últimos grupos cazadores-recolectores del Mediterráneo",
-      "resumen": "Tras el final de la última glaciación, hace unos 9 000 años, el nivel del mar subió y los habitantes de la cuenca mediterránea tuvieron que adaptar qué especies cazaban para subsistir. Así lo revela un estudio en el yacimiento El Collado,…",
-      "enlace": "https://www.agenciasinc.es/Noticias/el-aumento-del-nivel-del-mar-modifico-las-estrategias-de-caza-de-los-ultimos-grupos-cazadores-recolectores-del-mediterraneo",
-      "timestamp": 1797935403,
-      "fecha": "22/12 11:30"
     },
     {
       "medio": "ConSalud",
