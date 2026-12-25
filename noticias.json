@@ -1,8 +1,18 @@
 {
-  "actualizado": "25/12/2026 08:31",
-  "fuentes_ok": 10,
+  "actualizado": "25/12/2026 14:01",
+  "fuentes_ok": 8,
   "total": 66,
   "noticias": [
+    {
+      "medio": "Diariofarma",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Baleares conecta atención primaria y farmacias comunitarias para vigilar la medicación",
+      "resumen": "La Consejería de Salud presenta un proyecto piloto que conecta la atención primaria con diez farmacias comunitarias de Manacor. La iniciativa busca mejorar la gestión de la medicación en pacientes crónicos con diez o más fármacos prescritos",
+      "enlace": "https://diariofarma.com/2026/12/25/baleares-conecta-atencion-primaria-y-farmacias-comunitarias-para-vigilar-la-medicacion",
+      "timestamp": 1798198080,
+      "fecha": "25/12 12:28"
+    },
     {
       "medio": "Agencia SINC",
       "ambito": "prensa",
@@ -422,16 +432,6 @@
       "enlace": "https://elglobalfarma.com/farmacia/colegios-sanitarios-ciudad-real-guia-comun-prevenir-actuar-agresiones/",
       "timestamp": 1798014010,
       "fecha": "23/12 09:20"
-    },
-    {
-      "medio": "Diariofarma",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "“Como reguladores, no podemos quedarnos al margen del reto de mejorar el acceso”",
-      "resumen": "María Jesús Lamas, directora de la Aemps y nominada para dirigir la Agencia Europea de Medicamentos (EMA), explica a Diariofarma cómo quiere afrontar desde su nueva responsabilidad la puesta en marcha de la nueva legislación, el acceso…",
-      "enlace": "https://diariofarma.com/2026/12/22/como-reguladores-no-podemos-quedarnos-al-margen-del-reto-de-mejorar-el-acceso",
-      "timestamp": 1797961440,
-      "fecha": "22/12 18:44"
     },
     {
       "medio": "Agencia SINC",
