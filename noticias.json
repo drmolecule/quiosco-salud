@@ -1,8 +1,18 @@
 {
-  "actualizado": "25/12/2026 14:01",
-  "fuentes_ok": 8,
-  "total": 66,
+  "actualizado": "25/12/2026 19:32",
+  "fuentes_ok": 9,
+  "total": 67,
   "noticias": [
+    {
+      "medio": "ConSalud",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "pacientes | Los adolescentes que más consumen alcohol y cannabis tienen mayor riesgo de sufrir depresión",
+      "resumen": "pacientes: Los adolescentes que más consumen alcohol y cannabis tienen mayor riesgo de sufrir depresión",
+      "enlace": "https://www.consalud.es/pacientes/los-adolescentes-que-mas-consumen-alcohol-y-cannabis-tienen-mayor-riesgo-de-sufrir-depresion.html",
+      "timestamp": 1798210802,
+      "fecha": "25/12 16:00"
+    },
     {
       "medio": "Diariofarma",
       "ambito": "prensa",
