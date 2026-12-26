@@ -1,8 +1,18 @@
 {
-  "actualizado": "26/12/2026 14:02",
+  "actualizado": "26/12/2026 19:31",
   "fuentes_ok": 8,
-  "total": 63,
+  "total": 64,
   "noticias": [
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Neurología",
+      "titulo": "Un atlas del cerebro abre la vía al desarrollo de fármacos contra la obesidad más seguros",
+      "resumen": "Endocrinología naiarabrocal Sáb, 26/12/2026 - 13:27 Universidad de Pensilvania La identificación de las poblaciones de neuronas sobre las que actúan los actuales fármacos contra la obesidad podría orientar el desarrollo de nuevos…",
+      "enlace": "https://www.diariomedico.com/medicina/endocrinologia/atlas-cerebro-abre-desarrollo-farmacos-obesidad-mas-seguros.html",
+      "timestamp": 1798288032,
+      "fecha": "26/12 13:27"
+    },
     {
       "medio": "Gaceta Médica",
       "ambito": "prensa",
