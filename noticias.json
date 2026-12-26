@@ -1,8 +1,38 @@
 {
-  "actualizado": "25/12/2026 19:32",
+  "actualizado": "26/12/2026 08:31",
   "fuentes_ok": 9,
-  "total": 67,
+  "total": 63,
   "noticias": [
+    {
+      "medio": "Agencia SINC",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "No arranques musgo para tu belén: podría guardar ADN de tejones, sapos y aves",
+      "resumen": "Extraer musgo está prohibido en muchas zonas: crece despacio y es clave en el bosque para formar suelo y retener agua. Además, puede guardar ADN de los animales, plantas y microbios de su entorno. Basta con frotarlo con un bastoncillo…",
+      "enlace": "https://www.agenciasinc.es/Noticias/no-arranques-musgo-para-tu-belen-podria-guardar-adn-de-tejones-sapos-y-aves",
+      "timestamp": 1798268405,
+      "fecha": "26/12 08:00"
+    },
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Años memorizando y se te olvida el DNI: errores imperdonables en el examen MIR",
+      "resumen": "MIR Rosalía Sierra Sáb, 26/12/2026 - 08:00 Videoconsejos El director académico de Grupo CTO, Fernando de Teresa , repasa los errores que pueden cometer los aspirantes durante el examen MIR y explica cómo corregir una respuesta mal…",
+      "enlace": "https://www.diariomedico.com/medicina/medico-joven/mir/anos-memorizando-olvida-dni-errores-imperdonables-examen-mir.html",
+      "timestamp": 1798268400,
+      "fecha": "26/12 08:00"
+    },
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Oncología y Hemato",
+      "titulo": "Diez avances médicos que han marcado 2026 y que darán que hablar en 2027",
+      "resumen": "Investigación raquelserrano Sáb, 26/12/2026 - 08:00 Cambio de paradigma Nuevos tratamientos contra el cáncer, fundamentalmente para cáncer de páncreas, terapias génicas, el trepidante crecimiento de la inteligencia artificial (IA) y su…",
+      "enlace": "https://www.diariomedico.com/medicina/investigacion/diez-avances-medicos-han-marcado-2026-daran-hablar-2027.html",
+      "timestamp": 1798268400,
+      "fecha": "26/12 08:00"
+    },
     {
       "medio": "ConSalud",
       "ambito": "prensa",
@@ -34,46 +64,6 @@
       "fecha": "25/12 08:00"
     },
     {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Infecciosas y Vacunas",
-      "titulo": "Una legislatura para culminar uno de los grandes éxitos de la sanidad española",
-      "resumen": "Opinión saradomingo Vie, 25/12/2026 - 08:00 Tribuna La legislatura que ahora comienza ofrece a España una oportunidad extraordinaria en el ámbito de la salud pública: culminar la eliminación de la hepatitis C y extender los avances…",
-      "enlace": "https://www.diariomedico.com/medicina/opinion/legislatura-culminar-grandes-exitos-sanidad-espanola.html",
-      "timestamp": 1798182000,
-      "fecha": "25/12 08:00"
-    },
-    {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Papá Noel cuestionado y cucharillas desaparecidas: los estudios navideños más disparatados",
-      "resumen": "Investigación mariasanchezmonge Vie, 25/12/2026 - 08:00 'BMJ Christmas Edition' La edición navideña de The BMJ se ha convertido en una de las tradiciones más originales de la literatura médica. En 1982, los editores decidieron publicar un…",
-      "enlace": "https://www.diariomedico.com/medicina/investigacion/papa-noel-cuestionado-cucharillas-desaparecidas-estudios-navidenos-mas-disparatados.html",
-      "timestamp": 1798182000,
-      "fecha": "25/12 08:00"
-    },
-    {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Neurología",
-      "titulo": "Niveles elevados de IL-8 en sangre se asocian a un deterioro cognitivo acelerado",
-      "resumen": "Neurología naiarabrocal Jue, 24/12/2026 - 13:10 'Neurology Open Access' La inflamación sistémica podría aportar nuevas claves para comprender la evolución del deterioro cognitivo asociado al envejecimiento. Un estudio observacional…",
-      "enlace": "https://www.diariomedico.com/medicina/neurologia/niveles-elevados-il-8-sangre-asocian-deterioro-cognitivo-acelerado.html",
-      "timestamp": 1798114233,
-      "fecha": "24/12 13:10"
-    },
-    {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "EEUU da luz verde a una reformulación de meloxicam con mejores datos que tramadol",
-      "resumen": "Industria Farmacéutica naiarabrocal Jue, 24/12/2026 - 12:00 De Viatris La agencia reguladora estadounidense FDA ha dado luz verde a un nuevo medicamento para el dolor agudo de moderado a intenso en adultos, incluido el dolor…",
-      "enlace": "https://www.diariomedico.com/farmacia/industria/eeuu-da-luz-verde-reformulacion-meloxicam-mejores-datos-tramadol.html",
-      "timestamp": 1798110059,
-      "fecha": "24/12 12:00"
-    },
-    {
       "medio": "Diariofarma",
       "ambito": "prensa",
       "area": "Cardiología",
@@ -82,16 +72,6 @@
       "enlace": "https://diariofarma.com/2026/12/24/andalucia-y-el-algarve-presentan-el-balance-de-numaplus-en-farmacias-comunitarias",
       "timestamp": 1798106540,
       "fecha": "24/12 11:02"
-    },
-    {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Ni atragantamientos ni intoxicaciones, ¿qué ocupa las Urgencias en Navidad?",
-      "resumen": "Medicina Urgencias naiarabrocal Jue, 24/12/2026 - 08:01 Guardias Los profesionales de Urgencias y Emergencias saben que las Navidades no perdonan . Mientras buena parte de la población se sienta a la mesa para celebrar las fiestas, a…",
-      "enlace": "https://www.diariomedico.com/medicina/medicina-urgencias/atragantamientos-intoxicaciones-ocupa-urgencias-navidad.html",
-      "timestamp": 1798095660,
-      "fecha": "24/12 08:01"
     },
     {
       "medio": "Agencia SINC",
@@ -452,26 +432,6 @@
       "enlace": "https://www.agenciasinc.es/Noticias/descubren-en-ratones-una-mutacion-asociada-al-cancer-de-ovario-y-la-fertilidad",
       "timestamp": 1797940804,
       "fecha": "22/12 13:00"
-    },
-    {
-      "medio": "Agencia SINC",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "OpenAI dice que ha resuelto parte de uno de los problemas matemáticos más importantes de la humanidad",
-      "resumen": "No es la primera vez que la empresa de inteligencia artificial ofrece soluciones a alguno de los 'Problemas del Milenio'. De hecho, el pasado septiembre intentó resolver uno de los retos más importantes de Navier-Stokes, aunque los…",
-      "enlace": "https://www.agenciasinc.es/Noticias/openai-dice-que-ha-resuelto-parte-de-uno-de-los-problemas-matematicos-mas-importantes-de-la-humanidad",
-      "timestamp": 1797937203,
-      "fecha": "22/12 12:00"
-    },
-    {
-      "medio": "ConSalud",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "medicina | José Manuel Porcel (SEMI): “No debemos ignorar la pérdida de atractivo de Medicina Interna en el MIR”",
-      "resumen": "medicina: José Manuel Porcel (SEMI): “No debemos ignorar la pérdida de atractivo de Medicina Interna en el MIR”",
-      "enlace": "https://www.consalud.es/profesionales/medicina/jose-manuel-porcel-semi-no-debemos-ignorar-la-perdida-de-atractivo-de-medicina-interna-en-el-mir.html",
-      "timestamp": 1797888602,
-      "fecha": "21/12 22:30"
     },
     {
       "medio": "EMA",
