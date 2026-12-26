@@ -1,8 +1,38 @@
 {
-  "actualizado": "26/12/2026 08:31",
-  "fuentes_ok": 9,
+  "actualizado": "26/12/2026 14:02",
+  "fuentes_ok": 8,
   "total": 63,
   "noticias": [
+    {
+      "medio": "Gaceta Médica",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "¿Quién enseñará al médico a discrepar de la IA?",
+      "resumen": "La inteligencia artificial puede acelerar el acceso al conocimiento médico, pero ¿qué ocurre cuando sustituye el proceso de razonamiento que permite adquirirlo? La \"cogdication\", o abdicación cognitiva, plantea un nuevo desafío para la…",
+      "enlace": "https://gacetamedica.com/opinion/quien-ensenara-al-medico-a-discrepar-de-la-ia/",
+      "timestamp": 1798283281,
+      "fecha": "26/12 12:08"
+    },
+    {
+      "medio": "Diariofarma",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Confidencialidad de precios: el TS antepone la Ley de Garantías a la de Transparencia",
+      "resumen": "La Sala Tercera desestima los recursos del Consejo de Transparencia y de Civio y fija que la reserva también cubre las condiciones de financiación y cualquier dato que permita deducir información de las compañías.",
+      "enlace": "https://diariofarma.com/2026/12/26/confidencialidad-de-precios-el-ts-antepone-la-ley-de-garantias-a-la-de-transparencia",
+      "timestamp": 1798283221,
+      "fecha": "26/12 12:07"
+    },
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Premio al papel de Enfermería en la monitorización cardiaca remota",
+      "resumen": "Enfermería naiarabrocal Sáb, 26/12/2026 - 12:00 Investigación El seguimiento remoto de pacientes portadores de dispositivos cardiacos implantables, como marcapasos y desfibriladores , permite detectar de forma precoz complicaciones…",
+      "enlace": "https://www.diariomedico.com/enfermeria/premio-papel-enfermeria-monitorizacion-cardiaca-remota.html",
+      "timestamp": 1798282852,
+      "fecha": "26/12 12:00"
+    },
     {
       "medio": "Agencia SINC",
       "ambito": "prensa",
@@ -11,16 +41,6 @@
       "resumen": "Extraer musgo está prohibido en muchas zonas: crece despacio y es clave en el bosque para formar suelo y retener agua. Además, puede guardar ADN de los animales, plantas y microbios de su entorno. Basta con frotarlo con un bastoncillo…",
       "enlace": "https://www.agenciasinc.es/Noticias/no-arranques-musgo-para-tu-belen-podria-guardar-adn-de-tejones-sapos-y-aves",
       "timestamp": 1798268405,
-      "fecha": "26/12 08:00"
-    },
-    {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Años memorizando y se te olvida el DNI: errores imperdonables en el examen MIR",
-      "resumen": "MIR Rosalía Sierra Sáb, 26/12/2026 - 08:00 Videoconsejos El director académico de Grupo CTO, Fernando de Teresa , repasa los errores que pueden cometer los aspirantes durante el examen MIR y explica cómo corregir una respuesta mal…",
-      "enlace": "https://www.diariomedico.com/medicina/medico-joven/mir/anos-memorizando-olvida-dni-errores-imperdonables-examen-mir.html",
-      "timestamp": 1798268400,
       "fecha": "26/12 08:00"
     },
     {
@@ -304,16 +324,6 @@
       "fecha": "23/12 12:30"
     },
     {
-      "medio": "Gaceta Médica",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Pedro J. Tárraga, nuevo académico de número de la Academia Médico-Quirúrgica Española por Medicina de Familia",
-      "resumen": "El vicepresidente segundo de SEMG Castilla-La Mancha tomará posesión el 17 de marzo de 2027, un reconocimiento que refuerza la presencia de la especialidad en las instituciones académicas",
-      "enlace": "https://gacetamedica.com/profesion/pedro-j-tarraga-academico-academia-medico-quirurgica-espanola/",
-      "timestamp": 1798024107,
-      "fecha": "23/12 12:08"
-    },
-    {
       "medio": "El Global",
       "ambito": "prensa",
       "area": "Otros / Gestión",
@@ -362,16 +372,6 @@
       "enlace": "https://elglobalfarma.com/industria/johnson-johnson-fundacion-real-madrid-deteccion-precoz-cancer-prostata/",
       "timestamp": 1798021910,
       "fecha": "23/12 11:31"
-    },
-    {
-      "medio": "Diariofarma",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Lo mejor de 2026, según JAMA: terapias ante la depresión, hiperlipidemia, sepsis y SCC",
-      "resumen": "Cuatro de los nueve estudios más relevantes del año en la selección de la revista científica JAMA se centran en avances farmacológicos, con el resto para otro tipo de intervenciones, el impacto de la inteligencia artificial en la práctica…",
-      "enlace": "https://diariofarma.com/2026/12/23/lo-mejor-de-2026-segun-jama-terapias-contra-la-depresion-la-hiperlipidemia-la-sepsis-y-enfermedad-coronaria-estable",
-      "timestamp": 1798021778,
-      "fecha": "23/12 11:29"
     },
     {
       "medio": "Agencia SINC",
