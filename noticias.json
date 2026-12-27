@@ -1,17 +1,47 @@
 {
-  "actualizado": "26/12/2026 19:31",
-  "fuentes_ok": 8,
-  "total": 64,
+  "actualizado": "27/12/2026 08:31",
+  "fuentes_ok": 9,
+  "total": 65,
   "noticias": [
     {
       "medio": "Diario Médico",
       "ambito": "prensa",
-      "area": "Neurología",
-      "titulo": "Un atlas del cerebro abre la vía al desarrollo de fármacos contra la obesidad más seguros",
-      "resumen": "Endocrinología naiarabrocal Sáb, 26/12/2026 - 13:27 Universidad de Pensilvania La identificación de las poblaciones de neuronas sobre las que actúan los actuales fármacos contra la obesidad podría orientar el desarrollo de nuevos…",
-      "enlace": "https://www.diariomedico.com/medicina/endocrinologia/atlas-cerebro-abre-desarrollo-farmacos-obesidad-mas-seguros.html",
-      "timestamp": 1798288032,
-      "fecha": "26/12 13:27"
+      "area": "Oncología y Hemato",
+      "titulo": "Reconstruir huesos destruidos por el cáncer sin cirugía abierta sí es posible",
+      "resumen": "Oncología-Radioterápica carmenfernandez Dom, 27/12/2026 - 08:00 Innovación Los pacientes con metástasis óseas que sufren una destrucción importante del hueso, dolor intenso y dificultades para caminar, hasta el punto de quedar encamados,…",
+      "enlace": "https://www.diariomedico.com/medicina/oncologia-radioterapica/reconstruir-huesos-destruidos-cancer-cirugia-abierta-posible.html",
+      "timestamp": 1798354800,
+      "fecha": "27/12 08:00"
+    },
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Un nuevo biomarcador en anafilaxia mejora el diagnóstico y abre una nueva vía terapéutica",
+      "resumen": "Alergología raquelserrano Dom, 27/12/2026 - 08:00 Potencial herramienta La anafilaxia es la reacción alérgica más grave y rápida que existe. Se trata de una respuesta sistémica fulminante en la que los vasos sanguíneos pierden su…",
+      "enlace": "https://www.diariomedico.com/medicina/alergologia/nuevo-biomarcador-anafilaxia-mejora-diagnostico-abre-nueva-terapeutica.html",
+      "timestamp": 1798354800,
+      "fecha": "27/12 08:00"
+    },
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Depresión y dolor crónico: por qué es necesario tratar ambas patologías a la vez",
+      "resumen": "Psiquiatría saradomingo Dom, 27/12/2026 - 08:00 Abordaje integral La depresión y el dolor crónico son dos patologías muy prevalentes. Los guarismos del registro que se realizó en 2022 en nuestro país así lo atestiguan. La prevalencia en…",
+      "enlace": "https://www.diariomedico.com/medicina/psiquiatria/depresion-dolor-cronico-necesario-tratar-ambas-patologias-vez.html",
+      "timestamp": 1798354800,
+      "fecha": "27/12 08:00"
+    },
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Los cambios de rutina en Navidad ponen a prueba la adherencia: cómo actuar desde la consulta y la farmacia",
+      "resumen": "Farmacia Comunitaria Lucía de Mingo Dom, 27/12/2026 - 08:00 Coordinación asistencial Los cambios en los horarios, las comidas fuera de casa, los desplazamientos y las celebraciones navideñas pueden comprometer la adherencia a los…",
+      "enlace": "https://www.diariomedico.com/farmacia/comunitaria/cambios-rutina-navidad-ponen-prueba-adherencia-actuar-consulta-farmacia.html",
+      "timestamp": 1798354800,
+      "fecha": "27/12 08:00"
     },
     {
       "medio": "Gaceta Médica",
@@ -34,16 +64,6 @@
       "fecha": "26/12 12:07"
     },
     {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Premio al papel de Enfermería en la monitorización cardiaca remota",
-      "resumen": "Enfermería naiarabrocal Sáb, 26/12/2026 - 12:00 Investigación El seguimiento remoto de pacientes portadores de dispositivos cardiacos implantables, como marcapasos y desfibriladores , permite detectar de forma precoz complicaciones…",
-      "enlace": "https://www.diariomedico.com/enfermeria/premio-papel-enfermeria-monitorizacion-cardiaca-remota.html",
-      "timestamp": 1798282852,
-      "fecha": "26/12 12:00"
-    },
-    {
       "medio": "Agencia SINC",
       "ambito": "prensa",
       "area": "Otros / Gestión",
@@ -51,16 +71,6 @@
       "resumen": "Extraer musgo está prohibido en muchas zonas: crece despacio y es clave en el bosque para formar suelo y retener agua. Además, puede guardar ADN de los animales, plantas y microbios de su entorno. Basta con frotarlo con un bastoncillo…",
       "enlace": "https://www.agenciasinc.es/Noticias/no-arranques-musgo-para-tu-belen-podria-guardar-adn-de-tejones-sapos-y-aves",
       "timestamp": 1798268405,
-      "fecha": "26/12 08:00"
-    },
-    {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Oncología y Hemato",
-      "titulo": "Diez avances médicos que han marcado 2026 y que darán que hablar en 2027",
-      "resumen": "Investigación raquelserrano Sáb, 26/12/2026 - 08:00 Cambio de paradigma Nuevos tratamientos contra el cáncer, fundamentalmente para cáncer de páncreas, terapias génicas, el trepidante crecimiento de la inteligencia artificial (IA) y su…",
-      "enlace": "https://www.diariomedico.com/medicina/investigacion/diez-avances-medicos-han-marcado-2026-daran-hablar-2027.html",
-      "timestamp": 1798268400,
       "fecha": "26/12 08:00"
     },
     {
