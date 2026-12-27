@@ -1,8 +1,48 @@
 {
-  "actualizado": "27/12/2026 14:00",
-  "fuentes_ok": 9,
-  "total": 66,
+  "actualizado": "27/12/2026 19:31",
+  "fuentes_ok": 8,
+  "total": 67,
   "noticias": [
+    {
+      "medio": "Diariofarma",
+      "ambito": "prensa",
+      "area": "Endocrino y Metab.",
+      "titulo": "Las farmacias rurales de Madrid se incorporan al control de la diabetes con pruebas trimestrales",
+      "resumen": "El nuevo convenio entre la Comunidad de Madrid y el Colegio Oficial de Farmacéuticos de Madrid incorpora el control de la diabetes en farmacias rurales de menos de 2.500 habitantes junto con la medición de tensión arterial y los SPD.",
+      "enlace": "https://diariofarma.com/2026/12/27/las-farmacias-rurales-de-madrid-se-incorporan-al-control-de-la-diabetes-con-pruebas-trimestrales",
+      "timestamp": 1798382720,
+      "fecha": "27/12 15:45"
+    },
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Vómitos, palidez, y aparente inmovilidad tras el uso de vapeadores de tiendas CBD",
+      "resumen": "Medicina Preventiva y Salud Pública naiarabrocal Dom, 27/12/2026 - 14:56 Alerta sanitaria El Ministerio de Sanidad ha ordenado inmovilizar unos cigarrillos electrónicos de la marca Rolzz 10-0H de los puntos de venta, distribuidores,…",
+      "enlace": "https://www.diariomedico.com/medicina/medicina-preventiva/vomitos-palidez-aparente-inmovilidad-vapeadores-tiendas-cbd.html",
+      "timestamp": 1798379776,
+      "fecha": "27/12 14:56"
+    },
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Pfizer se alía con la china HitGen para abordar dianas inalcanzables con pegamentos moleculares e IA",
+      "resumen": "Empresas cristinareal Dom, 27/12/2026 - 13:47 Recodificando la maquinaria celular La multinacional estadounidense Pfizer ha alcanzado un acuerdo estratégico con la biotecnológica china HitGen para la colaboración en investigación y…",
+      "enlace": "https://www.diariomedico.com/medicina/empresas/pfizer-alia-china-hitgen-abordar-dianas-inalcanzables-pegamentos-moleculares-e-ia.html",
+      "timestamp": 1798375674,
+      "fecha": "27/12 13:47"
+    },
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Neurología",
+      "titulo": "Una IA mejora la resolución de la resonancia cerebral reduciendo las distorsiones",
+      "resumen": "Radiodiagnóstico naiarabrocal Dom, 27/12/2026 - 11:34 Universidad Politécnica de Valencia Un equipo de investigación de la Universidad Politécnica de Valencia (UPV) ha desarrollado una nueva herramienta de inteligencia artificial (IA) que…",
+      "enlace": "https://www.diariomedico.com/medicina/radiodiagnostico/ia-mejora-resolucion-resonancia-cerebral-reduciendo-distorsiones.html",
+      "timestamp": 1798367659,
+      "fecha": "27/12 11:34"
+    },
     {
       "medio": "Diario Médico",
       "ambito": "prensa",
@@ -12,16 +52,6 @@
       "enlace": "https://www.diariomedico.com/medicina/neurologia/cuba-autoriza-eritropoyetina-administracion-intranasal-alzheimer.html",
       "timestamp": 1798358264,
       "fecha": "27/12 08:57"
-    },
-    {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Oncología y Hemato",
-      "titulo": "Reconstruir huesos destruidos por el cáncer sin cirugía abierta sí es posible",
-      "resumen": "Oncología-Radioterápica carmenfernandez Dom, 27/12/2026 - 08:00 Innovación Los pacientes con metástasis óseas que sufren una destrucción importante del hueso, dolor intenso y dificultades para caminar, hasta el punto de quedar encamados,…",
-      "enlace": "https://www.diariomedico.com/medicina/oncologia-radioterapica/reconstruir-huesos-destruidos-cancer-cirugia-abierta-posible.html",
-      "timestamp": 1798354800,
-      "fecha": "27/12 08:00"
     },
     {
       "medio": "Diario Médico",
@@ -40,16 +70,6 @@
       "titulo": "Depresión y dolor crónico: por qué es necesario tratar ambas patologías a la vez",
       "resumen": "Psiquiatría saradomingo Dom, 27/12/2026 - 08:00 Abordaje integral La depresión y el dolor crónico son dos patologías muy prevalentes. Los guarismos del registro que se realizó en 2022 en nuestro país así lo atestiguan. La prevalencia en…",
       "enlace": "https://www.diariomedico.com/medicina/psiquiatria/depresion-dolor-cronico-necesario-tratar-ambas-patologias-vez.html",
-      "timestamp": 1798354800,
-      "fecha": "27/12 08:00"
-    },
-    {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Los cambios de rutina en Navidad ponen a prueba la adherencia: cómo actuar desde la consulta y la farmacia",
-      "resumen": "Farmacia Comunitaria Lucía de Mingo Dom, 27/12/2026 - 08:00 Coordinación asistencial Los cambios en los horarios, las comidas fuera de casa, los desplazamientos y las celebraciones navideñas pueden comprometer la adherencia a los…",
-      "enlace": "https://www.diariomedico.com/farmacia/comunitaria/cambios-rutina-navidad-ponen-prueba-adherencia-actuar-consulta-farmacia.html",
       "timestamp": 1798354800,
       "fecha": "27/12 08:00"
     },
@@ -382,16 +402,6 @@
       "enlace": "https://diariofarma.com/2026/12/23/la-oms-ratifica-el-antigeno-lp-8-1-frente-a-las-variantes-actuales-del-covid",
       "timestamp": 1798022718,
       "fecha": "23/12 11:45"
-    },
-    {
-      "medio": "Diariofarma",
-      "ambito": "prensa",
-      "area": "Oncología y Hemato",
-      "titulo": "Una nueva estrategia dirige el compuesto RT53 a las células del cáncer de próstata",
-      "resumen": "La investigación, publicada en ‘Nature Communications’, acopla una molécula guía al inhibidor de proteínas BET RT53 para liberarlo solo en el interior de las células tumorales de próstata. El avance reduce los efectos secundarios…",
-      "enlace": "https://diariofarma.com/2026/12/23/una-nueva-estrategia-guia-el-compuesto-rt53-directo-a-las-celulas-del-cancer-de-prostata",
-      "timestamp": 1798022381,
-      "fecha": "23/12 11:39"
     },
     {
       "medio": "El Global",
