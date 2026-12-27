@@ -1,8 +1,18 @@
 {
-  "actualizado": "27/12/2026 08:31",
+  "actualizado": "27/12/2026 14:00",
   "fuentes_ok": 9,
-  "total": 65,
+  "total": 66,
   "noticias": [
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Neurología",
+      "titulo": "Cuba autoriza una eritropoyetina de administración intranasal para alzhéimer",
+      "resumen": "Neurología naiarabrocal Dom, 27/12/2026 - 08:57 Intranasal La autoridad reguladora de medicamentos de Cuba, el Centro para el Control Estatal de Medicamentos, Equipos y Dispositivos Médicos (CECMED), ha concedido la autorización…",
+      "enlace": "https://www.diariomedico.com/medicina/neurologia/cuba-autoriza-eritropoyetina-administracion-intranasal-alzheimer.html",
+      "timestamp": 1798358264,
+      "fecha": "27/12 08:57"
+    },
     {
       "medio": "Diario Médico",
       "ambito": "prensa",
