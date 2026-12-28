@@ -1,8 +1,18 @@
 {
-  "actualizado": "27/12/2026 19:31",
-  "fuentes_ok": 8,
-  "total": 67,
+  "actualizado": "28/12/2026 08:32",
+  "fuentes_ok": 9,
+  "total": 65,
   "noticias": [
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Misterio: ¿por qué y para qué el ADN tiene formas alternativas a la doble hélice?",
+      "resumen": "Genética carmenfernandez Lun, 28/12/2026 - 08:00 Investigación La doble hélice es la estructura más conocida del ADN , pero no la única. Esta molécula puede adoptar otras formas lo que representa, por ahora, todo un misterio : ¿por qué y…",
+      "enlace": "https://www.diariomedico.com/medicina/genetica/misterio-adn-formas-alternativas-doble-helice.html",
+      "timestamp": 1798441200,
+      "fecha": "28/12 08:00"
+    },
     {
       "medio": "Diariofarma",
       "ambito": "prensa",
@@ -42,36 +52,6 @@
       "enlace": "https://www.diariomedico.com/medicina/radiodiagnostico/ia-mejora-resolucion-resonancia-cerebral-reduciendo-distorsiones.html",
       "timestamp": 1798367659,
       "fecha": "27/12 11:34"
-    },
-    {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Neurología",
-      "titulo": "Cuba autoriza una eritropoyetina de administración intranasal para alzhéimer",
-      "resumen": "Neurología naiarabrocal Dom, 27/12/2026 - 08:57 Intranasal La autoridad reguladora de medicamentos de Cuba, el Centro para el Control Estatal de Medicamentos, Equipos y Dispositivos Médicos (CECMED), ha concedido la autorización…",
-      "enlace": "https://www.diariomedico.com/medicina/neurologia/cuba-autoriza-eritropoyetina-administracion-intranasal-alzheimer.html",
-      "timestamp": 1798358264,
-      "fecha": "27/12 08:57"
-    },
-    {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Un nuevo biomarcador en anafilaxia mejora el diagnóstico y abre una nueva vía terapéutica",
-      "resumen": "Alergología raquelserrano Dom, 27/12/2026 - 08:00 Potencial herramienta La anafilaxia es la reacción alérgica más grave y rápida que existe. Se trata de una respuesta sistémica fulminante en la que los vasos sanguíneos pierden su…",
-      "enlace": "https://www.diariomedico.com/medicina/alergologia/nuevo-biomarcador-anafilaxia-mejora-diagnostico-abre-nueva-terapeutica.html",
-      "timestamp": 1798354800,
-      "fecha": "27/12 08:00"
-    },
-    {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Depresión y dolor crónico: por qué es necesario tratar ambas patologías a la vez",
-      "resumen": "Psiquiatría saradomingo Dom, 27/12/2026 - 08:00 Abordaje integral La depresión y el dolor crónico son dos patologías muy prevalentes. Los guarismos del registro que se realizó en 2022 en nuestro país así lo atestiguan. La prevalencia en…",
-      "enlace": "https://www.diariomedico.com/medicina/psiquiatria/depresion-dolor-cronico-necesario-tratar-ambas-patologias-vez.html",
-      "timestamp": 1798354800,
-      "fecha": "27/12 08:00"
     },
     {
       "medio": "Gaceta Médica",
