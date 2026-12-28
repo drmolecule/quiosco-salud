@@ -1,8 +1,158 @@
 {
-  "actualizado": "28/12/2026 08:32",
+  "actualizado": "28/12/2026 14:00",
   "fuentes_ok": 9,
-  "total": 65,
+  "total": 64,
   "noticias": [
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Oncología y Hemato",
+      "titulo": "La CAR-T liso-cel supera el 50% de supervivencia libre de progresión a 5 años",
+      "resumen": "Hematología y Hemoterapia mariasanchezmonge Lun, 28/12/2026 - 13:16 ASH 2026 Los resultados a cinco años del estudio pivotal de fase 3 Transform , que evalúa Breyanzi (lisocabtagén maraleucel/liso-cel, de Bristol Myers Squibb) como…",
+      "enlace": "https://www.diariomedico.com/medicina/hematologia/car-t-liso-cel-supera-50-supervivencia-libre-progresion-5-anos.html",
+      "timestamp": 1798460167,
+      "fecha": "28/12 13:16"
+    },
+    {
+      "medio": "Agencia SINC",
+      "ambito": "prensa",
+      "area": "Respiratorio",
+      "titulo": "Los casos de gripe se duplicaron en la semana antes de Navidad",
+      "resumen": "El Sistema de Vigilancia de Infección Respiratoria Aguda (SiVIRA) advierte de un aumento de la incidencia de las infecciones respiratorias agudas en la última semana y, sobre todo, de un incremento de los casos de gripe.",
+      "enlace": "https://www.agenciasinc.es/Noticias/los-casos-de-gripe-se-duplicaron-en-la-semana-antes-de-navidad",
+      "timestamp": 1798458603,
+      "fecha": "28/12 12:50"
+    },
+    {
+      "medio": "Gaceta Médica",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Felipe VI abre la ronda de consultas con la sanidad en manos del futuro nuevo Gobierno",
+      "resumen": "El monarca culminará este martes las audiencias con los representantes de Vox, PSOE y PP, mientras los socialistas reclaman transparencia en las negociaciones para la formación del próximo Gobierno, cuyos compromisos sanitarios están aún…",
+      "enlace": "https://gacetamedica.com/politica/felipe-vi-ronda-consultas-sanidad-investidura/",
+      "timestamp": 1798456987,
+      "fecha": "28/12 12:23"
+    },
+    {
+      "medio": "Agencia SINC",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "El genoma del muérdago logra un récord Guinness",
+      "resumen": "Una de las plantas más queridas de la Navidad ha conseguido un récord Guinness por tener el genoma más grande secuenciado y ensamblado a escala cromosómica de todos los organismos estudiados hasta la fecha. Con más de 60 metros de ADN en…",
+      "enlace": "https://www.agenciasinc.es/Noticias/el-genoma-del-muerdago-logra-un-record-guinness",
+      "timestamp": 1798455603,
+      "fecha": "28/12 12:00"
+    },
+    {
+      "medio": "Diariofarma",
+      "ambito": "prensa",
+      "area": "Cardiología",
+      "titulo": "Más de 90 farmacias rurales de Granada contarán con desfibriladores externos DEA",
+      "resumen": "La Diputación de Granada y el Colegio Oficial de Farmacéuticos impulsan ‘Pueblos con Corazón’ para instalar desfibriladores externos automatizados en más de 90 farmacias rurales de 92 localidades con una inversión de 146.289 euros.",
+      "enlace": "https://diariofarma.com/2026/12/28/mas-de-90-farmacias-rurales-de-granada-contaran-con-desfibriladores-externos-dea",
+      "timestamp": 1798453800,
+      "fecha": "28/12 11:30"
+    },
+    {
+      "medio": "Diariofarma",
+      "ambito": "prensa",
+      "area": "Oncología y Hemato",
+      "titulo": "FARO una iniciativa para conectar hospitales y generar evidencia real en oncología, sin mover datos",
+      "resumen": "Ganador del Foro de Innovación de la SEFH, el proyecto FARO transforma los registros aislados de Farmacia Hospitalaria en evidencia clínica compartida. La herramienta ejecuta los análisis en cada hospital bajo un modelo federado y con un…",
+      "enlace": "https://diariofarma.com/2026/12/28/faro-una-iniciativa-para-conectar-hospitalesy-generar-evidencia-real-en-oncologia-sin-mover-datos",
+      "timestamp": 1798452685,
+      "fecha": "28/12 11:11"
+    },
+    {
+      "medio": "Agencia SINC",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "La República Democrática del Congo supera los 7 000 muertos por ébola",
+      "resumen": "El país africano supera los 13 946 casos de esta enfermedad zoonótica en un contexto de conflicto armado que dificulta las labores sanitarias. Según apunta la OMS, se han reportado 138 ataques contra los servicios de atención sanitaria…",
+      "enlace": "https://www.agenciasinc.es/Noticias/la-republica-democratica-del-congo-supera-los-7-000-muertos-por-ebola",
+      "timestamp": 1798452096,
+      "fecha": "28/12 11:01"
+    },
+    {
+      "medio": "Gaceta Médica",
+      "ambito": "prensa",
+      "area": "Infecciosas y Vacunas",
+      "titulo": "La OMS insta a cerrar las negociaciones del Acuerdo sobre Pandemias antes de mayo de 2027",
+      "resumen": "Tedros Adhanom Ghebreyesus reclama transformar los compromisos internacionales en capacidades sanitarias efectivas, mientras que Maria Van Kerkhove advierte de la \"amnesia colectiva\" tras la COVID-19 y de la reducción del margen…",
+      "enlace": "https://gacetamedica.com/politica/oms-acuerdo-pandemias-negociaciones-mayo-2027/",
+      "timestamp": 1798451529,
+      "fecha": "28/12 10:52"
+    },
+    {
+      "medio": "El Global",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Cogabdication: ¿somos mejores ejecutivos o simplemente lo parecemos?",
+      "resumen": "La IA puede incrementar las capacidades de un profesional y también enmascarar sus carencias. La posibilidad de que un ejecutivo renuncie al ejercicio de su propio criterio y, simultáneamente, mejore la percepción que su organización…",
+      "enlace": "https://elglobalfarma.com/opinion/editorial/carta-del-editor/cogabdication-somos-mejores-ejecutivos-o-simplemente-lo-parecemos-2/",
+      "timestamp": 1798450757,
+      "fecha": "28/12 10:39"
+    },
+    {
+      "medio": "Gaceta Médica",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Estatuto Marco: del hito de 2003 al colapso del Anteproyecto",
+      "resumen": "Tres años de negociaciones en vía muerta: radiografía del colapso institucional entre el Ministerio, las autonomías y los médicos",
+      "enlace": "https://gacetamedica.com/profesion/estatuto-marco-hito-2003-colapso-anteproyecto/",
+      "timestamp": 1798448677,
+      "fecha": "28/12 10:04"
+    },
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "AstraZeneca pagará 440 millones de dólares a SpliSense por sus terapias de ARN inhalado",
+      "resumen": "Empresas cristinareal Lun, 28/12/2026 - 09:52 Licencia exclusiva La compañía biotecnológica israelí SpliSense ha firmado un acuerdo de licencia exclusiva a escala mundial con la multinacional británica AstraZeneca para el desarrollo de un…",
+      "enlace": "https://www.diariomedico.com/medicina/empresas/astrazeneca-pagara-440-millones-dolares-splisense-terapias-arn-inhalado.html",
+      "timestamp": 1798447937,
+      "fecha": "28/12 09:52"
+    },
+    {
+      "medio": "El Global",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "La integración asistencial, uno de los grandes retos pendientes de la farmacia comunitaria",
+      "resumen": "Elena Jiménez, secretaria general de FEFE, defiende en El GlobalFarma una mayor coordinación con atención primaria y reivindica el potencial sanitario de la red de oficinas de farmacia",
+      "enlace": "https://elglobalfarma.com/farmacia/integracion-asistencial-grandes-retos-pendientes-farmacia-comunitaria/",
+      "timestamp": 1798446474,
+      "fecha": "28/12 09:27"
+    },
+    {
+      "medio": "El Global",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "«La comodidad no puede prevalecer sobre los criterios clínicos»: la farmacia planta cara a las plataformas online sin garantías",
+      "resumen": "El CGCOF reclama reforzar la legislación para frenar la intermediación comercial en la dispensación y respalda las actuaciones de Sanidad ante unas plataformas que, advierte, \"los medicamentos no son meras mercancías\"",
+      "enlace": "https://elglobalfarma.com/farmacia/farmacia-plataformas-online-sin-garantias/",
+      "timestamp": 1798446473,
+      "fecha": "28/12 09:27"
+    },
+    {
+      "medio": "Gaceta Médica",
+      "ambito": "prensa",
+      "area": "Infecciosas y Vacunas",
+      "titulo": "De la COVID-19 a la Agencia de Salud Pública: ¿cuánto ha avanzado España en preparación ante emergencias sanitarias?",
+      "resumen": "La aprobación del Estatuto de la Agencia de Salud Pública y del Plan Estatal de Preparación y Respuesta marca el cierre de una legislatura en la que buena parte de los avances normativos queda pendiente de su implantación efectiva",
+      "enlace": "https://gacetamedica.com/politica/espana-avances-preparacion-respuesta-pandemias-emergencias-sanitarias/",
+      "timestamp": 1798446434,
+      "fecha": "28/12 09:27"
+    },
+    {
+      "medio": "Gaceta Médica",
+      "ambito": "prensa",
+      "area": "Infecciosas y Vacunas",
+      "titulo": "La gripe gana terreno con la llegada del invierno: cómo prevenir los contagios y proteger a las personas más vulnerables",
+      "resumen": "La vacunación, la ventilación de los espacios cerrados y la higiene de manos son algunas de las principales medidas para reducir la transmisión durante las reuniones navideñas",
+      "enlace": "https://gacetamedica.com/investigacion/gripe-gana-terreno-llegada-invierno-como-prevenir-contagios-proteger-vulnerables/",
+      "timestamp": 1798446429,
+      "fecha": "28/12 09:27"
+    },
     {
       "medio": "Diario Médico",
       "ambito": "prensa",
@@ -34,26 +184,6 @@
       "fecha": "27/12 14:56"
     },
     {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Pfizer se alía con la china HitGen para abordar dianas inalcanzables con pegamentos moleculares e IA",
-      "resumen": "Empresas cristinareal Dom, 27/12/2026 - 13:47 Recodificando la maquinaria celular La multinacional estadounidense Pfizer ha alcanzado un acuerdo estratégico con la biotecnológica china HitGen para la colaboración en investigación y…",
-      "enlace": "https://www.diariomedico.com/medicina/empresas/pfizer-alia-china-hitgen-abordar-dianas-inalcanzables-pegamentos-moleculares-e-ia.html",
-      "timestamp": 1798375674,
-      "fecha": "27/12 13:47"
-    },
-    {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Neurología",
-      "titulo": "Una IA mejora la resolución de la resonancia cerebral reduciendo las distorsiones",
-      "resumen": "Radiodiagnóstico naiarabrocal Dom, 27/12/2026 - 11:34 Universidad Politécnica de Valencia Un equipo de investigación de la Universidad Politécnica de Valencia (UPV) ha desarrollado una nueva herramienta de inteligencia artificial (IA) que…",
-      "enlace": "https://www.diariomedico.com/medicina/radiodiagnostico/ia-mejora-resolucion-resonancia-cerebral-reduciendo-distorsiones.html",
-      "timestamp": 1798367659,
-      "fecha": "27/12 11:34"
-    },
-    {
       "medio": "Gaceta Médica",
       "ambito": "prensa",
       "area": "Otros / Gestión",
@@ -82,16 +212,6 @@
       "enlace": "https://www.agenciasinc.es/Noticias/no-arranques-musgo-para-tu-belen-podria-guardar-adn-de-tejones-sapos-y-aves",
       "timestamp": 1798268405,
       "fecha": "26/12 08:00"
-    },
-    {
-      "medio": "ConSalud",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "pacientes | Los adolescentes que más consumen alcohol y cannabis tienen mayor riesgo de sufrir depresión",
-      "resumen": "pacientes: Los adolescentes que más consumen alcohol y cannabis tienen mayor riesgo de sufrir depresión",
-      "enlace": "https://www.consalud.es/pacientes/los-adolescentes-que-mas-consumen-alcohol-y-cannabis-tienen-mayor-riesgo-de-sufrir-depresion.html",
-      "timestamp": 1798210802,
-      "fecha": "25/12 16:00"
     },
     {
       "medio": "Diariofarma",
@@ -126,11 +246,11 @@
     {
       "medio": "Agencia SINC",
       "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Retiran alimentos por presencia de semillas tóxicas de ‘Abrus precatorius’: ¿qué debemos saber?",
-      "resumen": "La semana pasada, la Agencia Española de Seguridad Alimentaria y Nutrición detectó la presencia de semillas tóxicas de Abrus Precatoius en diferentes productos sazonados y mezclas de pimientas. Su toxicidad es alta en humanos, tanto por…",
-      "enlace": "https://www.agenciasinc.es/Noticias/retiran-alimentos-por-presencia-de-semillas-toxicas-de-abrus-precatorius-que-debemos-saber",
-      "timestamp": 1798095607,
+      "area": "Infecciosas y Vacunas",
+      "titulo": "Así es como los virus basados en IA infectan dispositivos conectados a la red en pocos segundos",
+      "resumen": "Ahora los ciberatacantes pueden usar la IA para crear virus con la capacidad de saltarse las medidas de seguridad de alguna empresa u organismo de forma autónoma. Una investigación, aún pendiente de revisión por pares, presenta un malware…",
+      "enlace": "https://www.agenciasinc.es/Noticias/asi-es-como-los-virus-basados-en-ia-infectan-dispositivos-conectados-a-la-red-en-pocos-segundos",
+      "timestamp": 1798095606,
       "fecha": "24/12 08:00"
     },
     {
@@ -140,16 +260,6 @@
       "titulo": "Los pediatras alertan sobre el riesgo de atragantamiento en niños en Navidad",
       "resumen": "Los expertos advierten de la importancia de vigilar a los niños menores de cuatro años para prevenir atragantamientos. Por ello, aconsejan controlar el consumo de alimentos como los frutos secos, las uvas y los trozos grandes de comida y…",
       "enlace": "https://www.agenciasinc.es/Noticias/los-pediatras-alertan-sobre-el-riesgo-de-atragantamiento-en-ninos-en-navidad",
-      "timestamp": 1798095606,
-      "fecha": "24/12 08:00"
-    },
-    {
-      "medio": "Agencia SINC",
-      "ambito": "prensa",
-      "area": "Infecciosas y Vacunas",
-      "titulo": "Así es como los virus basados en IA infectan dispositivos conectados a la red en pocos segundos",
-      "resumen": "Ahora los ciberatacantes pueden usar la IA para crear virus con la capacidad de saltarse las medidas de seguridad de alguna empresa u organismo de forma autónoma. Una investigación, aún pendiente de revisión por pares, presenta un malware…",
-      "enlace": "https://www.agenciasinc.es/Noticias/asi-es-como-los-virus-basados-en-ia-infectan-dispositivos-conectados-a-la-red-en-pocos-segundos",
       "timestamp": 1798095606,
       "fecha": "24/12 08:00"
     },
@@ -274,36 +384,6 @@
       "fecha": "23/12 16:26"
     },
     {
-      "medio": "Gaceta Médica",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "La sanidad se queda en segundo plano en una jornada muy institucional en Congreso y Senado",
-      "resumen": "Tanto en la Cámara Alta como en la Baja, los discursos de sus presidentes no han tenido referencias específicas a la sanidad",
-      "enlace": "https://gacetamedica.com/politica/sanidad-segundo-plano-jornada-institucional-congreso-senado/",
-      "timestamp": 1798037789,
-      "fecha": "23/12 15:56"
-    },
-    {
-      "medio": "Gaceta Médica",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Esta es la representación de la sanidad en las Mesas del Congreso y el Senado",
-      "resumen": "Farmacéuticos, médicos y profesionales de Enfermería están presentes en las nuevas Cortes Generales, con Armengol y Montero en las vicepresidencias de las Mesas del Congreso y el Senado, respectivamente",
-      "enlace": "https://gacetamedica.com/politica/representacion-sanidad-mesas-congreso-senado/",
-      "timestamp": 1798036296,
-      "fecha": "23/12 15:31"
-    },
-    {
-      "medio": "Gaceta Médica",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Comienza la XVI Legislatura y arranca la cuenta atrás para desvelar la incógnita de quién estará al frente de Sanidad",
-      "resumen": "Se oficializan los nombramientos de Pedro Rollán y Cayetana Álvarez de Toledo al frente de Senado y Congreso, respectivamente, y quedan constituidas las mesas de ambas cámaras",
-      "enlace": "https://gacetamedica.com/politica/comienza-xvi-legislatura-cuenta-atras-desvelar-incognita-sanidad/",
-      "timestamp": 1798032677,
-      "fecha": "23/12 14:31"
-    },
-    {
       "medio": "Diariofarma",
       "ambito": "prensa",
       "area": "Otros / Gestión",
@@ -312,26 +392,6 @@
       "enlace": "https://diariofarma.com/2026/12/23/baleares-reduce-la-compra-directa-pero-la-airef-ve-margen-para-ganar-eficiencia",
       "timestamp": 1798030320,
       "fecha": "23/12 13:52"
-    },
-    {
-      "medio": "Gaceta Médica",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "El PP reclama transparencia presupuestaria con el gasto sanitario hasta 2030 en el horizonte",
-      "resumen": "El Gobierno en funciones se compromete a remitir información adicional sobre los asuntos más urgentes, mientras el PP advierte de que, sin claridad presupuestaria, entenderá que la voluntad de acometer un traspaso ejemplar \"no es real\"",
-      "enlace": "https://gacetamedica.com/politica/pp-transparencia-presupuestaria-gasto-sanitario-2030-horizonte/",
-      "timestamp": 1798026665,
-      "fecha": "23/12 12:51"
-    },
-    {
-      "medio": "Gaceta Médica",
-      "ambito": "prensa",
-      "area": "Infecciosas y Vacunas",
-      "titulo": "La gripe gana terreno en Madrid: los casos se disparan en una semana",
-      "resumen": "La región suma más de 2.000 nuevos casos en siete días y registra un aumento de la incidencia en Atención Primaria y hospitales, en línea con la tendencia ascendente del síndrome gripal en España",
-      "enlace": "https://gacetamedica.com/investigacion/gripe-madrid-casos-disparan-semana/",
-      "timestamp": 1798026610,
-      "fecha": "23/12 12:50"
     },
     {
       "medio": "Diariofarma",
@@ -364,36 +424,6 @@
       "fecha": "23/12 11:57"
     },
     {
-      "medio": "Diariofarma",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Los colegios sanitarios de Ciudad Real unen fuerzas frente a las agresiones",
-      "resumen": "Los colegios de Médicos, Enfermería, Farmacéuticos y Veterinarios de Ciudad Real presentan la 'Guía de prevención y actuación ante agresiones en el ámbito sanitario'. El documento unifica pautas de seguridad y protección jurídica para los…",
-      "enlace": "https://diariofarma.com/2026/12/23/los-colegios-sanitarios-de-ciudad-real-unen-fuerzas-frente-a-las-agresiones",
-      "timestamp": 1798023284,
-      "fecha": "23/12 11:54"
-    },
-    {
-      "medio": "Diariofarma",
-      "ambito": "prensa",
-      "area": "Infecciosas y Vacunas",
-      "titulo": "La OMS ratifica el antígeno LP.8.1 frente a las variantes actuales del Covid",
-      "resumen": "Tras su última consulta, el grupo asesor de la Organización Mundial de la Salud ratificó el empleo del antígeno monovalente LP.8.1 en las vacunas contra el Covid y señala que también pueden utilizarse otros como XFG y NB.1.8.1",
-      "enlace": "https://diariofarma.com/2026/12/23/la-oms-ratifica-el-antigeno-lp-8-1-frente-a-las-variantes-actuales-del-covid",
-      "timestamp": 1798022718,
-      "fecha": "23/12 11:45"
-    },
-    {
-      "medio": "El Global",
-      "ambito": "prensa",
-      "area": "Oncología y Hemato",
-      "titulo": "Johnson & Johnson y la Fundación Real Madrid dan un nuevo paso al frente por la detección precoz del cáncer de próstata",
-      "resumen": "Por octavo año consecutivo, ambas entidades renuevan su alianza para avanzar en el cuidado de la salud masculina y en la promoción del envejecimiento activo",
-      "enlace": "https://elglobalfarma.com/industria/johnson-johnson-fundacion-real-madrid-deteccion-precoz-cancer-prostata/",
-      "timestamp": 1798021910,
-      "fecha": "23/12 11:31"
-    },
-    {
       "medio": "Agencia SINC",
       "ambito": "prensa",
       "area": "Otros / Gestión",
@@ -412,46 +442,6 @@
       "enlace": "https://www.agenciasinc.es/Noticias/por-que-es-necesaria-mas-informacion-sobre-el-consumo-de-pescado-en-embarazadas",
       "timestamp": 1798020005,
       "fecha": "23/12 11:00"
-    },
-    {
-      "medio": "El Global",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Bexsero (GSK), autorizada por la Comisión Europea para una dosis única de refuerzo contra la meningitis B",
-      "resumen": "En 2024, se notificaron alrededor de 400 casos de EMI entre personas de 15 a 24 años en Europa, siendo el MenB la causa principal",
-      "enlace": "https://elglobalfarma.com/industria/bexsero-gsk-comision-europea-dosis-unica-refuerzo-meningitis-b/",
-      "timestamp": 1798016647,
-      "fecha": "23/12 10:04"
-    },
-    {
-      "medio": "Agencia SINC",
-      "ambito": "prensa",
-      "area": "Neurología",
-      "titulo": "Una proteína conecta la actividad de las neuronas y la expresión de genes para activarlas",
-      "resumen": "Una investigación revela que una proteína apenas estudiada hasta el momento es capaz de unirse a miles de puntos del ADN de las neuronas del hipocampo en el cerebro. Según los resultados, está involucrada en regular los genes que las…",
-      "enlace": "https://www.agenciasinc.es/Noticias/una-proteina-conecta-la-actividad-de-las-neuronas-y-la-expresion-de-genes-para-activarlas",
-      "timestamp": 1798014684,
-      "fecha": "23/12 09:31"
-    },
-    {
-      "medio": "El Global",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Los colegios sanitarios de Ciudad Real presentan una guía común para prevenir y actuar ante las agresiones",
-      "resumen": "El documento reúne pautas de prevención, protección jurídica y actuación para médicos, enfermeros, farmacéuticos y veterinarios, tanto en el ámbito público como en el privado",
-      "enlace": "https://elglobalfarma.com/farmacia/colegios-sanitarios-ciudad-real-guia-comun-prevenir-actuar-agresiones/",
-      "timestamp": 1798014010,
-      "fecha": "23/12 09:20"
-    },
-    {
-      "medio": "Agencia SINC",
-      "ambito": "prensa",
-      "area": "Oncología y Hemato",
-      "titulo": "Descubren en ratones una mutación asociada al cáncer de ovario y la fertilidad",
-      "resumen": "Un nuevo estudio muestra en roedores que la activación de una proteína altera el funcionamiento del ovario, lo que favorece la aparición de varios tipos de tumores y modifica la identidad de determinadas células ováricas a través de…",
-      "enlace": "https://www.agenciasinc.es/Noticias/descubren-en-ratones-una-mutacion-asociada-al-cancer-de-ovario-y-la-fertilidad",
-      "timestamp": 1797940804,
-      "fecha": "22/12 13:00"
     },
     {
       "medio": "EMA",
