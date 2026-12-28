@@ -1,8 +1,68 @@
 {
-  "actualizado": "28/12/2026 14:00",
+  "actualizado": "28/12/2026 19:32",
   "fuentes_ok": 9,
-  "total": 64,
+  "total": 65,
   "noticias": [
+    {
+      "medio": "Gaceta Médica",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Trump sitúa la sanidad entre las prioridades de los próximos dos años tras atacar Cuba y confía en alcanzar acuerdos",
+      "resumen": "El presidente de Estados Unidos reivindica su política de reducción del precio de los medicamentos y apunta a la posibilidad de avanzar en Medicare y Medicaid durante su comparecencia tras el ataque militar contra Cuba",
+      "enlace": "https://gacetamedica.com/politica/trump-sanidad-medicare-medicaid-acuerdos-democratas/",
+      "timestamp": 1798474998,
+      "fecha": "28/12 17:23"
+    },
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Neurología",
+      "titulo": "Un nuevo test en sangre, que detecta cambios precoces, contribuiría a ralentizar el alzhéimer",
+      "resumen": "Neurología raquelserrano Lun, 28/12/2026 - 17:03 Aprobado por la FDA Un estudio que acaba de publicarse en JAMA Neurology ha evaluado rigurosamente el rendimiento diagnóstico de la prueba sanguínea PrecivityAD2 , que recibió la aprobación…",
+      "enlace": "https://www.diariomedico.com/medicina/neurologia/nuevo-test-sangre-detecta-cambios-precoces-contribuiria-ralentizar-alzheimer.html",
+      "timestamp": 1798473830,
+      "fecha": "28/12 17:03"
+    },
+    {
+      "medio": "El Global",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Hefame transforma el 93% de su flota en vehículos ecológicos",
+      "resumen": "La cooperativa renueva su certificado de flota ecológica tras incorporar 38 nuevos vehículos híbridos y alcanzar los 162 automóviles de bajas emisiones",
+      "enlace": "https://elglobalfarma.com/farmacia/hefame-flota-ecologica-vehiculos-sostenibles-2026/",
+      "timestamp": 1798473151,
+      "fecha": "28/12 16:52"
+    },
+    {
+      "medio": "Gaceta Médica",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "SATSE denuncia ante la Inspección de Trabajo la saturación de las Urgencias en Madrid",
+      "resumen": "El sindicato llama a las enfermeras a no doblar turnos y denuncia que apenas se ha cubierto el 60% de las contrataciones previstas en el Plan de Invierno",
+      "enlace": "https://gacetamedica.com/profesion/satse-denuncia-inspeccion-trabajo-saturacion-urgencias-madrid/",
+      "timestamp": 1798471466,
+      "fecha": "28/12 16:24"
+    },
+    {
+      "medio": "ConSalud",
+      "ambito": "prensa",
+      "area": "Infecciosas y Vacunas",
+      "titulo": "industria | Investigadores piden una gestión selectiva de la resistencia a los antibióticos en el medio ambiente",
+      "resumen": "industria: Investigadores piden una gestión selectiva de la resistencia a los antibióticos en el medio ambiente",
+      "enlace": "https://www.consalud.es/industria/investigadores-piden-una-gestion-selectiva-de-la-resistencia-a-los-antibioticos-en-el-medio-ambiente.html",
+      "timestamp": 1798464602,
+      "fecha": "28/12 14:30"
+    },
+    {
+      "medio": "Gaceta Médica",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Coronavirus MERS: la OMS pone el foco en su expansión geográfica tras los tres casos de China",
+      "resumen": "El grupo de expertos del organismo analiza la circulación del linaje B5 en Asia Central y reclama reforzar la vigilancia epidemiológica y genómica ante las incógnitas sobre el origen de las infecciones",
+      "enlace": "https://gacetamedica.com/investigacion/oms-coronavirus-mers-expansion-asia-central-china/",
+      "timestamp": 1798463519,
+      "fecha": "28/12 14:11"
+    },
     {
       "medio": "Diario Médico",
       "ambito": "prensa",
@@ -18,7 +78,7 @@
       "ambito": "prensa",
       "area": "Respiratorio",
       "titulo": "Los casos de gripe se duplicaron en la semana antes de Navidad",
-      "resumen": "El Sistema de Vigilancia de Infección Respiratoria Aguda (SiVIRA) advierte de un aumento de la incidencia de las infecciones respiratorias agudas en la última semana y, sobre todo, de un incremento de los casos de gripe.",
+      "resumen": "El Sistema de Vigilancia de Infección Respiratoria Aguda (SiVIRA) advierte de un aumento de la incidencia de las infecciones respiratorias agudas en la última semana y, sobre todo, de un incremento de los casos de gripe. El pico de…",
       "enlace": "https://www.agenciasinc.es/Noticias/los-casos-de-gripe-se-duplicaron-en-la-semana-antes-de-navidad",
       "timestamp": 1798458603,
       "fecha": "28/12 12:50"
@@ -174,16 +234,6 @@
       "fecha": "27/12 15:45"
     },
     {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Vómitos, palidez, y aparente inmovilidad tras el uso de vapeadores de tiendas CBD",
-      "resumen": "Medicina Preventiva y Salud Pública naiarabrocal Dom, 27/12/2026 - 14:56 Alerta sanitaria El Ministerio de Sanidad ha ordenado inmovilizar unos cigarrillos electrónicos de la marca Rolzz 10-0H de los puntos de venta, distribuidores,…",
-      "enlace": "https://www.diariomedico.com/medicina/medicina-preventiva/vomitos-palidez-aparente-inmovilidad-vapeadores-tiendas-cbd.html",
-      "timestamp": 1798379776,
-      "fecha": "27/12 14:56"
-    },
-    {
       "medio": "Gaceta Médica",
       "ambito": "prensa",
       "area": "Otros / Gestión",
@@ -314,26 +364,6 @@
       "fecha": "23/12 17:43"
     },
     {
-      "medio": "Gaceta Médica",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Mara Dierssen Sotos, nueva directora científica del IDIVAL",
-      "resumen": "El patronato del Instituto de Investigación Valdecilla ha valorado la idoneidad de la candidatura de Dierssen, que sustituirá al inmunólogo Marcos López Hoyos, que cesó en octubre para facilitar un relevo ordenado y planificado",
-      "enlace": "https://gacetamedica.com/investigacion/mara-dierssen-sotos-directora-cientifica-idival/",
-      "timestamp": 1798042186,
-      "fecha": "23/12 17:09"
-    },
-    {
-      "medio": "Gaceta Médica",
-      "ambito": "prensa",
-      "area": "Oncología y Hemato",
-      "titulo": "Sin perder de vista la «diana»: nuevos datos sobre la conservación del antígeno BCMA en mieloma múltiple",
-      "resumen": "Contar con terapias eficaces, como el ADC que mantiene la diana BCMA y el sistema inmune competente, permite un mayor abanico de opciones posteriores",
-      "enlace": "https://gacetamedica.com/investigacion/diana-nuevos-datos-conservacion-antigeno-bcma-mieloma-multiple/",
-      "timestamp": 1798041712,
-      "fecha": "23/12 17:01"
-    },
-    {
       "medio": "Agencia SINC",
       "ambito": "prensa",
       "area": "Otros / Gestión",
@@ -352,16 +382,6 @@
       "enlace": "https://elglobalfarma.com/farmacia/convenio-farmacia-hoja-ruta-firma/",
       "timestamp": 1798041191,
       "fecha": "23/12 16:53"
-    },
-    {
-      "medio": "Gaceta Médica",
-      "ambito": "prensa",
-      "area": "Infecciosas y Vacunas",
-      "titulo": "La gripe supera el umbral epidémico en España en plena semana previa a Navidad",
-      "resumen": "El último informe SiVIRA eleva la tasa de síndrome gripal a 61,9 casos por cada 100.000 habitantes, frente a los 33,9 de la semana anterior, aunque la intensidad se mantiene baja",
-      "enlace": "https://gacetamedica.com/investigacion/gripe-supera-umbral-epidemico-espana-navidad/",
-      "timestamp": 1798041115,
-      "fecha": "23/12 16:51"
     },
     {
       "medio": "El Global",
@@ -412,16 +432,6 @@
       "enlace": "https://elglobalfarma.com/politica/comision-europea-primer-informe-evaluacion-clinica-conjunta-aemps-coevaluador/",
       "timestamp": 1798025426,
       "fecha": "23/12 12:30"
-    },
-    {
-      "medio": "El Global",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "El dolor de garganta y el flurbiprofeno, una afección frecuente que pone de relieve la importancia de elegir el tratamiento adecuado",
-      "resumen": "El consejo farmacéutico y soluciones como Strefen, con flurbiprofeno, que actúa localmente sobre la inflamación, cobran especial relevancia",
-      "enlace": "https://elglobalfarma.com/farmacia/autocuidado/dolor-garganta-flurbiprofeno-afeccion-frecuente-tratamiento-adecuado/",
-      "timestamp": 1798023454,
-      "fecha": "23/12 11:57"
     },
     {
       "medio": "Agencia SINC",
