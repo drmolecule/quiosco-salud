@@ -1,8 +1,178 @@
 {
-  "actualizado": "29/12/2026 08:30",
-  "fuentes_ok": 9,
-  "total": 66,
+  "actualizado": "29/12/2026 14:02",
+  "fuentes_ok": 8,
+  "total": 56,
   "noticias": [
+    {
+      "medio": "Gaceta Médica",
+      "ambito": "prensa",
+      "area": "Infecciosas y Vacunas",
+      "titulo": "El Consejo de Gobierno nombra a Eva Martínez Ochoa gerente del Servicio Riojano de Salud",
+      "resumen": "Martínez Ochoa continuará al frente de la Dirección General de Salud Pública, Consumo y Cuidados para reforzar la coordinación entre la prevención y la asistencia sanitaria, con la vacunación y la detección precoz de enfermedades como…",
+      "enlace": "https://gacetamedica.com/politica/eva-martinez-ochoa-nueva-gerente-seris/",
+      "timestamp": 1798546326,
+      "fecha": "29/12 13:12"
+    },
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Oncología y Hemato",
+      "titulo": "España ensayará una terapia celular frente a la enfermedad de injerto contra receptor",
+      "resumen": "Hematología y Hemoterapia naiarabrocal Mar, 29/12/2026 - 12:52 Autorizado por la Aemps La Agencia Española de Medicamentos y Productos Sanitarios (Aemps) ha autorizado el inicio de un ensayo clínico en cinco hospitales españoles para…",
+      "enlace": "https://www.diariomedico.com/medicina/hematologia/espana-ensayara-terapia-celular-frente-enfermedad-injerto-receptor.html",
+      "timestamp": 1798545142,
+      "fecha": "29/12 12:52"
+    },
+    {
+      "medio": "Gaceta Médica",
+      "ambito": "prensa",
+      "area": "Neurología",
+      "titulo": "El Hospital Doctor Peset participa en un ensayo internacional que busca retrasar el alzhéimer en personas con síndrome de Down",
+      "resumen": "La investigación evalúa la seguridad y los efectos de mivelsiran, un medicamento experimental que busca reducir la producción de una proteína relacionada con el desarrollo de la enfermedad",
+      "enlace": "https://gacetamedica.com/investigacion/hospital-doctor-peset-ensayo-alzheimer-sindrome-down-mivelsiran/",
+      "timestamp": 1798544480,
+      "fecha": "29/12 12:41"
+    },
+    {
+      "medio": "Diariofarma",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Sefap pide al nuevo Gobierno homogenizar las funciones del FAP en todas las CC.AA.",
+      "resumen": "Mercedes Pereira Pía, Sefap traslada al próximo Ejecutivo sus demandas para la legislatura: un papel claro del FAP en todo el territorio, comunicación fluida entre farmacia hospitalaria, primaria y comunitaria, y una formación específica.",
+      "enlace": "https://diariofarma.com/2026/12/29/sefap-pide-al-nuevo-gobierno-homogenizar-las-funciones-del-fap-en-todas-las-cc-aa",
+      "timestamp": 1798544370,
+      "fecha": "29/12 12:39"
+    },
+    {
+      "medio": "Gaceta Médica",
+      "ambito": "prensa",
+      "area": "Infecciosas y Vacunas",
+      "titulo": "La Xunta de Galicia amplía hasta el 24 de enero la campaña de vacunación frente a la gripe y a la COVID-19",
+      "resumen": "Cualquier persona puede acceder a la inmunización, manteniendo la prioridad de los grupos diana establecidos en la campaña",
+      "enlace": "https://gacetamedica.com/politica/galicia-amplia-campana-vacunacion-gripe-covid-enero/",
+      "timestamp": 1798544009,
+      "fecha": "29/12 12:33"
+    },
+    {
+      "medio": "Gaceta Médica",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Castilla y León amplía el complemento de atención continuada en sábados a todo el personal de atención hospitalaria",
+      "resumen": "La Junta ha acordado modificar el Decreto 61/2005 sobre jornada laboral y horario en los centros e instituciones sanitarias de la Gerencia Regional de Salud",
+      "enlace": "https://gacetamedica.com/politica/castilla-leon-amplia-complemento-atencion-continuada-sabados/",
+      "timestamp": 1798543660,
+      "fecha": "29/12 12:27"
+    },
+    {
+      "medio": "Diariofarma",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Aragón despliega el escriba médico con IA en 150 consultas de primaria y hospitales",
+      "resumen": "Tras una experiencia piloto en 2025, el Servicio Aragonés de Salud extiende el escriba médico con inteligencia artificial a 150 consultas de Alcañiz, Calatayud y Zaragoza. El sistema procesa la conversación sin guardar grabaciones de voz…",
+      "enlace": "https://diariofarma.com/2026/12/29/aragon-despliega-el-escriba-medico-con-ia-en-150-consultas-de-primaria-y-hospitales",
+      "timestamp": 1798541061,
+      "fecha": "29/12 11:44"
+    },
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Inmunología y Reuma",
+      "titulo": "La UE aprueba obinutuzumab, primera terapia anti-CD20 para lupus eritematoso sistémico",
+      "resumen": "Industria Farmacéutica naiarabrocal Mar, 29/12/2026 - 11:38 De Roche El arsenal de medicamentos autorizados en la Unión Europea para el lupus eritematoso sistémico (LES) acaba de incorporar una nueva terapia. Roche anuncia que la Comisión…",
+      "enlace": "https://www.diariomedico.com/farmacia/industria/ue-aprueba-obinutuzumab-primera-terapia-anti-cd20-lupus-eritematoso-sistemico.html",
+      "timestamp": 1798540694,
+      "fecha": "29/12 11:38"
+    },
+    {
+      "medio": "Diariofarma",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "China también tiene desafíos que afrontar en su papel generador de innovación",
+      "resumen": "Cuando hablamos de los desafíos que genera la complejidad e incertidumbre geopolítica solemos pensar en el marco de nuestros mercados, pero con un volumen de I+D interno que supera la capacidad de retorno del mercado nacional, China…",
+      "enlace": "https://diariofarma.com/2026/12/29/china-tambien-tiene-desafios-que-afrontar-en-su-papel-generador-de-innovacion",
+      "timestamp": 1798540522,
+      "fecha": "29/12 11:35"
+    },
+    {
+      "medio": "Diariofarma",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "El año 2026 transforma la farmacia con la reforma europea y el adiós al cupón precinto",
+      "resumen": "El sector farmacéutico despide 2026 tras la aprobación de la reforma legislativa europea y el inicio del fin del cupón precinto en España. La farmacia comunitaria alcanzó 214 servicios concertados mientras la nueva Ley del Medicamento…",
+      "enlace": "https://diariofarma.com/2026/12/29/el-ano-2026-transforma-la-farmacia-con-la-reforma-europea-y-el-adios-al-cupon-precinto",
+      "timestamp": 1798540385,
+      "fecha": "29/12 11:33"
+    },
+    {
+      "medio": "Gaceta Médica",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "El Consejo General de Enfermería demanda la presencia de enfermeras en todos los campos de fútbol profesional",
+      "resumen": "En el fútbol español, la presencia de enfermeras es obligatoria en los dispositivos sanitarios de los estadios, para atender a los espectadores. Sin embargo, los reglamentos deportivos no exigen una enfermera en el banquillo",
+      "enlace": "https://gacetamedica.com/profesion/enfermeria-reclama-rfef-presencia-enfermeras-futbol/",
+      "timestamp": 1798540210,
+      "fecha": "29/12 11:30"
+    },
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "AstraZeneca cancela el desarrollo de volrustomig, una promesa de 5.000 millones",
+      "resumen": "Empresas cristinareal Mar, 29/12/2026 - 10:41 En fase III La multinacional británica AstraZeneca ha anunciado la interrupción definitiva del desarrollo clínico de volrustomig, su anticuerpo biespecífico diseñado para bloquear de forma…",
+      "enlace": "https://www.diariomedico.com/medicina/empresas/astrazeneca-cancela-desarrollo-volrustomig-promesa-5000-millones.html",
+      "timestamp": 1798537313,
+      "fecha": "29/12 10:41"
+    },
+    {
+      "medio": "Agencia SINC",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Observan por primera vez cómo se desbloquea una maquinaria esencial para las células",
+      "resumen": "La ARN polimerasa III es una enzima que participa en la lectura de la información genética almacenada en el ADN. Aunque ya se sabía que era capaz de superar por sí misma los bloqueos durante la transcripción, un nuevo estudio revela cómo…",
+      "enlace": "https://www.agenciasinc.es/Noticias/observan-por-primera-vez-como-se-desbloquea-una-maquinaria-esencial-para-las-celulas",
+      "timestamp": 1798536002,
+      "fecha": "29/12 10:20"
+    },
+    {
+      "medio": "Gaceta Médica",
+      "ambito": "prensa",
+      "area": "Infecciosas y Vacunas",
+      "titulo": "Vacunarse a cualquier edad: los expertos desmontan los mitos y recuerdan por qué es clave para la salud",
+      "resumen": "La gripe provoca cada temporada en España 29.000 hospitalizaciones, 2.200 ingresos en UCI y alrededor de 1.600 muertes, según el Libro Blanco de la Gripe en España 2026-2027: Recomendaciones, evidencias y retos",
+      "enlace": "https://gacetamedica.com/investigacion/cinco-mitos-vacunacion-gripe/",
+      "timestamp": 1798535429,
+      "fecha": "29/12 10:10"
+    },
+    {
+      "medio": "Agencia SINC",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Combinan dos técnicas para comprender cómo vibran los átomos en los materiales",
+      "resumen": "Una investigación con colaboración española ha unido la microscopía de efecto túnel con la espectroscopía Raman, y ha conseguido estudiar las interacciones molécula-superficie gracias a la luz. Los resultados permitirán ajustar las…",
+      "enlace": "https://www.agenciasinc.es/Noticias/combinan-dos-tecnicas-para-comprender-como-vibran-los-atomos-en-los-materiales",
+      "timestamp": 1798534695,
+      "fecha": "29/12 09:58"
+    },
+    {
+      "medio": "Gaceta Médica",
+      "ambito": "prensa",
+      "area": "Infecciosas y Vacunas",
+      "titulo": "Los virus que han marcado este 2026: del MERS al ébola Bundibugyo o el Nipah",
+      "resumen": "El ébola, el virus Nipah, el coronavirus Mers, el sarampión y la gripe aviar han concentrado buena parte de la vigilancia epidemiológica",
+      "enlace": "https://gacetamedica.com/investigacion/virus-marcado-2026-ebola-bundibugyo-virus-nipah-sarampion-mpox-gripe-aviar/",
+      "timestamp": 1798533113,
+      "fecha": "29/12 09:31"
+    },
+    {
+      "medio": "Gaceta Médica",
+      "ambito": "prensa",
+      "area": "Respiratorio",
+      "titulo": "Así se vive el repunte de la gripe en Atención Primaria: «La capacidad de respuesta no es ilimitada»",
+      "resumen": "El coordinador del Grupo de Trabajo de Respiratorio de SEMERGEN, Leovigildo Ginel, advierte de las repercusiones del aumento de la demanda asistencial sobre la actividad programada de los centros de salud, mientras la incidencia estimada…",
+      "enlace": "https://gacetamedica.com/profesion/repunte-gripe-atencion-primaria/",
+      "timestamp": 1798532503,
+      "fecha": "29/12 09:21"
+    },
     {
       "medio": "Diario Médico",
       "ambito": "prensa",
@@ -22,16 +192,6 @@
       "enlace": "https://www.agenciasinc.es/Noticias/asi-colonizaron-las-tortugas-bobas-las-playas-espanolas-impulsadas-por-el-cambio-climatico",
       "timestamp": 1798488004,
       "fecha": "28/12 21:00"
-    },
-    {
-      "medio": "El Global",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Los informes de financiación de fármacos de la CIPM publicados en 2026",
-      "resumen": "En 2026, Sanidad ha publicado un total de 36 nuevos informes: consulta aquí la lista completa",
-      "enlace": "https://elglobalfarma.com/politica/informes-financiacion-farmacos-cipm-2026/",
-      "timestamp": 1798485219,
-      "fecha": "28/12 20:13"
     },
     {
       "medio": "Gaceta Médica",
@@ -54,16 +214,6 @@
       "fecha": "28/12 17:03"
     },
     {
-      "medio": "El Global",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Hefame transforma el 93% de su flota en vehículos ecológicos",
-      "resumen": "La cooperativa renueva su certificado de flota ecológica tras incorporar 38 nuevos vehículos híbridos y alcanzar los 162 automóviles de bajas emisiones",
-      "enlace": "https://elglobalfarma.com/farmacia/hefame-flota-ecologica-vehiculos-sostenibles-2026/",
-      "timestamp": 1798473151,
-      "fecha": "28/12 16:52"
-    },
-    {
       "medio": "Gaceta Médica",
       "ambito": "prensa",
       "area": "Otros / Gestión",
@@ -84,26 +234,6 @@
       "fecha": "28/12 14:30"
     },
     {
-      "medio": "Gaceta Médica",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Coronavirus MERS: la OMS pone el foco en su expansión geográfica tras los tres casos de China",
-      "resumen": "El grupo de expertos del organismo analiza la circulación del linaje B5 en Asia Central y reclama reforzar la vigilancia epidemiológica y genómica ante las incógnitas sobre el origen de las infecciones",
-      "enlace": "https://gacetamedica.com/investigacion/oms-coronavirus-mers-expansion-asia-central-china/",
-      "timestamp": 1798463519,
-      "fecha": "28/12 14:11"
-    },
-    {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Oncología y Hemato",
-      "titulo": "La CAR-T liso-cel supera el 50% de supervivencia libre de progresión a 5 años",
-      "resumen": "Hematología y Hemoterapia mariasanchezmonge Lun, 28/12/2026 - 13:16 ASH 2026 Los resultados a cinco años del estudio pivotal de fase 3 Transform , que evalúa Breyanzi (lisocabtagén maraleucel/liso-cel, de Bristol Myers Squibb) como…",
-      "enlace": "https://www.diariomedico.com/medicina/hematologia/car-t-liso-cel-supera-50-supervivencia-libre-progresion-5-anos.html",
-      "timestamp": 1798460167,
-      "fecha": "28/12 13:16"
-    },
-    {
       "medio": "Agencia SINC",
       "ambito": "prensa",
       "area": "Respiratorio",
@@ -112,16 +242,6 @@
       "enlace": "https://www.agenciasinc.es/Noticias/los-casos-de-gripe-se-duplicaron-en-la-semana-antes-de-navidad",
       "timestamp": 1798458603,
       "fecha": "28/12 12:50"
-    },
-    {
-      "medio": "Gaceta Médica",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Felipe VI abre la ronda de consultas con la sanidad en manos del futuro nuevo Gobierno",
-      "resumen": "El monarca culminará este martes las audiencias con los representantes de Vox, PSOE y PP, mientras los socialistas reclaman transparencia en las negociaciones para la formación del próximo Gobierno, cuyos compromisos sanitarios están aún…",
-      "enlace": "https://gacetamedica.com/politica/felipe-vi-ronda-consultas-sanidad-investidura/",
-      "timestamp": 1798456987,
-      "fecha": "28/12 12:23"
     },
     {
       "medio": "Agencia SINC",
@@ -164,96 +284,6 @@
       "fecha": "28/12 11:01"
     },
     {
-      "medio": "Gaceta Médica",
-      "ambito": "prensa",
-      "area": "Infecciosas y Vacunas",
-      "titulo": "La OMS insta a cerrar las negociaciones del Acuerdo sobre Pandemias antes de mayo de 2027",
-      "resumen": "Tedros Adhanom Ghebreyesus reclama transformar los compromisos internacionales en capacidades sanitarias efectivas, mientras que Maria Van Kerkhove advierte de la \"amnesia colectiva\" tras la COVID-19 y de la reducción del margen…",
-      "enlace": "https://gacetamedica.com/politica/oms-acuerdo-pandemias-negociaciones-mayo-2027/",
-      "timestamp": 1798451529,
-      "fecha": "28/12 10:52"
-    },
-    {
-      "medio": "El Global",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Cogabdication: ¿somos mejores ejecutivos o simplemente lo parecemos?",
-      "resumen": "La IA puede incrementar las capacidades de un profesional y también enmascarar sus carencias. La posibilidad de que un ejecutivo renuncie al ejercicio de su propio criterio y, simultáneamente, mejore la percepción que su organización…",
-      "enlace": "https://elglobalfarma.com/opinion/editorial/carta-del-editor/cogabdication-somos-mejores-ejecutivos-o-simplemente-lo-parecemos-2/",
-      "timestamp": 1798450757,
-      "fecha": "28/12 10:39"
-    },
-    {
-      "medio": "Gaceta Médica",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Estatuto Marco: del hito de 2003 al colapso del Anteproyecto",
-      "resumen": "Tres años de negociaciones en vía muerta: radiografía del colapso institucional entre el Ministerio, las autonomías y los médicos",
-      "enlace": "https://gacetamedica.com/profesion/estatuto-marco-hito-2003-colapso-anteproyecto/",
-      "timestamp": 1798448677,
-      "fecha": "28/12 10:04"
-    },
-    {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "AstraZeneca pagará 440 millones de dólares a SpliSense por sus terapias de ARN inhalado",
-      "resumen": "Empresas cristinareal Lun, 28/12/2026 - 09:52 Licencia exclusiva La compañía biotecnológica israelí SpliSense ha firmado un acuerdo de licencia exclusiva a escala mundial con la multinacional británica AstraZeneca para el desarrollo de un…",
-      "enlace": "https://www.diariomedico.com/medicina/empresas/astrazeneca-pagara-440-millones-dolares-splisense-terapias-arn-inhalado.html",
-      "timestamp": 1798447937,
-      "fecha": "28/12 09:52"
-    },
-    {
-      "medio": "El Global",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "La integración asistencial, uno de los grandes retos pendientes de la farmacia comunitaria",
-      "resumen": "Elena Jiménez, secretaria general de FEFE, defiende en El GlobalFarma una mayor coordinación con atención primaria y reivindica el potencial sanitario de la red de oficinas de farmacia",
-      "enlace": "https://elglobalfarma.com/farmacia/integracion-asistencial-grandes-retos-pendientes-farmacia-comunitaria/",
-      "timestamp": 1798446474,
-      "fecha": "28/12 09:27"
-    },
-    {
-      "medio": "El Global",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "«La comodidad no puede prevalecer sobre los criterios clínicos»: la farmacia planta cara a las plataformas online sin garantías",
-      "resumen": "El CGCOF reclama reforzar la legislación para frenar la intermediación comercial en la dispensación y respalda las actuaciones de Sanidad ante unas plataformas que, advierte, \"los medicamentos no son meras mercancías\"",
-      "enlace": "https://elglobalfarma.com/farmacia/farmacia-plataformas-online-sin-garantias/",
-      "timestamp": 1798446473,
-      "fecha": "28/12 09:27"
-    },
-    {
-      "medio": "Gaceta Médica",
-      "ambito": "prensa",
-      "area": "Infecciosas y Vacunas",
-      "titulo": "De la COVID-19 a la Agencia de Salud Pública: ¿cuánto ha avanzado España en preparación ante emergencias sanitarias?",
-      "resumen": "La aprobación del Estatuto de la Agencia de Salud Pública y del Plan Estatal de Preparación y Respuesta marca el cierre de una legislatura en la que buena parte de los avances normativos queda pendiente de su implantación efectiva",
-      "enlace": "https://gacetamedica.com/politica/espana-avances-preparacion-respuesta-pandemias-emergencias-sanitarias/",
-      "timestamp": 1798446434,
-      "fecha": "28/12 09:27"
-    },
-    {
-      "medio": "Gaceta Médica",
-      "ambito": "prensa",
-      "area": "Infecciosas y Vacunas",
-      "titulo": "La gripe gana terreno con la llegada del invierno: cómo prevenir los contagios y proteger a las personas más vulnerables",
-      "resumen": "La vacunación, la ventilación de los espacios cerrados y la higiene de manos son algunas de las principales medidas para reducir la transmisión durante las reuniones navideñas",
-      "enlace": "https://gacetamedica.com/investigacion/gripe-gana-terreno-llegada-invierno-como-prevenir-contagios-proteger-vulnerables/",
-      "timestamp": 1798446429,
-      "fecha": "28/12 09:27"
-    },
-    {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Misterio: ¿por qué y para qué el ADN tiene formas alternativas a la doble hélice?",
-      "resumen": "Genética carmenfernandez Lun, 28/12/2026 - 08:00 Investigación La doble hélice es la estructura más conocida del ADN , pero no la única. Esta molécula puede adoptar otras formas lo que representa, por ahora, todo un misterio : ¿por qué y…",
-      "enlace": "https://www.diariomedico.com/medicina/genetica/misterio-adn-formas-alternativas-doble-helice.html",
-      "timestamp": 1798441200,
-      "fecha": "28/12 08:00"
-    },
-    {
       "medio": "Diariofarma",
       "ambito": "prensa",
       "area": "Endocrino y Metab.",
@@ -262,16 +292,6 @@
       "enlace": "https://diariofarma.com/2026/12/27/las-farmacias-rurales-de-madrid-se-incorporan-al-control-de-la-diabetes-con-pruebas-trimestrales",
       "timestamp": 1798382720,
       "fecha": "27/12 15:45"
-    },
-    {
-      "medio": "Gaceta Médica",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "¿Quién enseñará al médico a discrepar de la IA?",
-      "resumen": "La inteligencia artificial puede acelerar el acceso al conocimiento médico, pero ¿qué ocurre cuando sustituye el proceso de razonamiento que permite adquirirlo? La \"cogdication\", o abdicación cognitiva, plantea un nuevo desafío para la…",
-      "enlace": "https://gacetamedica.com/opinion/quien-ensenara-al-medico-a-discrepar-de-la-ia/",
-      "timestamp": 1798283281,
-      "fecha": "26/12 12:08"
     },
     {
       "medio": "Diariofarma",
@@ -342,126 +362,6 @@
       "enlace": "https://www.agenciasinc.es/Noticias/los-pediatras-alertan-sobre-el-riesgo-de-atragantamiento-en-ninos-en-navidad",
       "timestamp": 1798095606,
       "fecha": "24/12 08:00"
-    },
-    {
-      "medio": "El Global",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Las claves de la primera gran reforma de la regulación de ensayos clínicos de la FDA en casi 40 años",
-      "resumen": "La iniciativa busca reducir las cargas administrativas, actualizar las responsabilidades de promotores e investigadores y adaptar los requisitos a las características actuales de la investigación clínica",
-      "enlace": "https://elglobalfarma.com/industria/claves-gran-reforma-regulacion-ensayos-clinicos-fda-40-anos/",
-      "timestamp": 1798046466,
-      "fecha": "23/12 18:21"
-    },
-    {
-      "medio": "El Global",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "La AESGP pide simplificar la normativa europea de productos sanitarios en las negociaciones para reformar el MDR",
-      "resumen": "La patronal europea del autocuidado considera que las posiciones del Parlamento Europeo y el Consejo constituyen una base para mejorar el marco regulatorio, pero reclama mayor previsibilidad",
-      "enlace": "https://elglobalfarma.com/farmacia/autocuidado/aesgp-simplificar-normativa-europea-productos-sanitarios-negociaciones-mdr/",
-      "timestamp": 1798045973,
-      "fecha": "23/12 18:12"
-    },
-    {
-      "medio": "Diariofarma",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Una luz verde encendida en Nochebuena: las farmacias cuidan de todos el 24 de diciembre",
-      "resumen": "En la noche más familiar del año, los farmacéuticos de guardia permanecen al otro lado de la ventanilla sin cita previa. Su labor de proximidad ofrece respaldo sanitario y emocional, además de aliviar la presión en los servicios de…",
-      "enlace": "https://diariofarma.com/2026/12/23/una-luz-verde-encendida-en-nochebuena-las-farmacias-cuidan-de-todos-el-24-de-diciembre",
-      "timestamp": 1798045749,
-      "fecha": "23/12 18:09"
-    },
-    {
-      "medio": "Gaceta Médica",
-      "ambito": "prensa",
-      "area": "Respiratorio",
-      "titulo": "La Comunidad Valenciana incide en la importancia de la vacunación frente a la gripe, COVID-19 y el VRS para prevenir las infecciones respiratorias",
-      "resumen": "La secretaria autonómica de Sanidad recuerda “la importancia de estar vacunado para evitar enfermar y para proteger la salud de las personas de nuestro entorno social y familiar”",
-      "enlace": "https://gacetamedica.com/politica/comunidad-valenciana-vacunacion-gripe-covid-19-vrs-infecciones-respiratorias/",
-      "timestamp": 1798044775,
-      "fecha": "23/12 17:52"
-    },
-    {
-      "medio": "Diariofarma",
-      "ambito": "prensa",
-      "area": "Infecciosas y Vacunas",
-      "titulo": "Los primeros datos del ‘Gripometro’ sitúan la vacunación frente a la gripe lejos del objetivo OMS",
-      "resumen": "La cobertura de vacunación antigripal en mayores de 65 años se sitúa en el 53%, tres puntos menos que hace un año, con la mayoría de las comunidades lejos del objetivo del 75% fijado por la OMS.",
-      "enlace": "https://diariofarma.com/2026/12/23/los-primeros-datos-del-gripometro-situan-la-vacunacion-frente-a-la-gripe-lejos-del-objetivo-oms",
-      "timestamp": 1798044235,
-      "fecha": "23/12 17:43"
-    },
-    {
-      "medio": "Agencia SINC",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "La IA distorsiona la literatura científica: más de 128 000 citas inventadas en un año",
-      "resumen": "Un análisis de 2,5 millones de artículos publicados entre 2020 y 2025 revela que los errores generados por modelos de lenguaje no solo contaminan la bibliografía académica, sino que acreditan de forma desproporcionada a investigadores…",
-      "enlace": "https://www.agenciasinc.es/Noticias/la-ia-distorsiona-la-literatura-cientifica-mas-de-128-000-citas-inventadas-en-un-ano",
-      "timestamp": 1798041605,
-      "fecha": "23/12 17:00"
-    },
-    {
-      "medio": "El Global",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Convenio de farmacia: la hoja de ruta tras la firma",
-      "resumen": "La patronal y los sindicatos firmaron el 22 de diciembre el XXVI Convenio Colectivo Estatal de Oficinas de Farmacia, que pone fin a más de dos años de negociaciones y encara ahora su tramitación administrativa antes de su publicación en…",
-      "enlace": "https://elglobalfarma.com/farmacia/convenio-farmacia-hoja-ruta-firma/",
-      "timestamp": 1798041191,
-      "fecha": "23/12 16:53"
-    },
-    {
-      "medio": "El Global",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Lo que debes saber sobre el arranque de la XVI Legislatura en el Congreso y el Senado",
-      "resumen": "Desde la presencia de la farmacéutica Francina Armengol en la Mesa del Congreso hasta la reelección de Pedro Rollán como presidente del Senado y su compromiso con la preparación y respuesta ante emergencias sanitarias",
-      "enlace": "https://elglobalfarma.com/politica/arranque-xvi-legislatura-congreso-senado/",
-      "timestamp": 1798041028,
-      "fecha": "23/12 16:50"
-    },
-    {
-      "medio": "El Global",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Andalucía contará con más de 500 farmacias de guardia durante la Nochebuena",
-      "resumen": "El Consejo Andaluz de Colegios Oficiales de Farmacéuticos (CACOF) pone en valor el compromiso asistencial de la farmacia comunitaria, especialmente en fechas tan señaladas como las fiestas navideñas",
-      "enlace": "https://elglobalfarma.com/farmacia/andalucia-farmacias-guardia-nochebuena/",
-      "timestamp": 1798039586,
-      "fecha": "23/12 16:26"
-    },
-    {
-      "medio": "Diariofarma",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Baleares reduce la compra directa, pero la AIReF ve margen para ganar eficiencia",
-      "resumen": "La Autoridad Fiscal constata que el servicio balear de salud ha avanzado hacia un modelo más centralizado y planificado desde 2014, aunque su normativa interna no refleja el funcionamiento actual del sistema.",
-      "enlace": "https://diariofarma.com/2026/12/23/baleares-reduce-la-compra-directa-pero-la-airef-ve-margen-para-ganar-eficiencia",
-      "timestamp": 1798030320,
-      "fecha": "23/12 13:52"
-    },
-    {
-      "medio": "Diariofarma",
-      "ambito": "prensa",
-      "area": "Oncología y Hemato",
-      "titulo": "La Comisión Europea publica el primer informe JCA con la Aemps como coevaluadora",
-      "resumen": "El documento analiza ensartinib para cáncer de pulmón no microcítico y se enmarca en los nueve informes emitidos",
-      "enlace": "https://diariofarma.com/2026/12/23/la-comision-europea-publica-el-primer-informe-jca-con-la-aemps-como-coevaluadora",
-      "timestamp": 1798025955,
-      "fecha": "23/12 12:39"
-    },
-    {
-      "medio": "Agencia SINC",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "SpaceX recupera por primera vez las dos partes de su megacohete Starship",
-      "resumen": "La empresa estadounidense hace historia al recuperar por primera vez las dos partes de su megacohete Starship, un paso clave para reutilizar el vehículo y abaratar los lanzamientos espaciales. Durante este último vuelo, la nave desplegó…",
-      "enlace": "https://www.agenciasinc.es/Noticias/spacex-recupera-por-primera-vez-las-dos-partes-de-su-megacohete-starship",
-      "timestamp": 1798021528,
-      "fecha": "23/12 11:25"
     },
     {
       "medio": "EMA",
