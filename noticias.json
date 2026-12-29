@@ -1,8 +1,88 @@
 {
-  "actualizado": "29/12/2026 14:02",
-  "fuentes_ok": 8,
-  "total": 56,
+  "actualizado": "29/12/2026 19:32",
+  "fuentes_ok": 10,
+  "total": 65,
   "noticias": [
+    {
+      "medio": "Gaceta Médica",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Trump firma una ley para ampliar el acceso de los veteranos estadounidenses a la asistencia sanitaria",
+      "resumen": "La normativa recoge más de 60 prioridades, entre las que figuran la modernización de las infraestructuras sanitarias y la regulación de los criterios de acceso a la asistencia fuera de la red del Departamento de Asuntos de los Veteranos",
+      "enlace": "https://gacetamedica.com/politica/trump-ley-asistencia-sanitaria-veteranos-estados-unidos/",
+      "timestamp": 1798563108,
+      "fecha": "29/12 17:51"
+    },
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Neurología",
+      "titulo": "La menopausia temprana podría reforzar el vínculo entre genética y alzhéimer",
+      "resumen": "Ginecología y Obstetricia mariasanchezmonge Mar, 29/12/2026 - 17:05 Estudio publicado en 'JAMA' La relación entre menopausia precoz y riesgo de alzhéimer se afianza. La prueba más reciente llega de la mano de un estudio publicado hoy en…",
+      "enlace": "https://www.diariomedico.com/medicina/ginecologia/menopausia-temprana-podria-reforzar-vinculo-genetica-alzheimer.html",
+      "timestamp": 1798560341,
+      "fecha": "29/12 17:05"
+    },
+    {
+      "medio": "Gaceta Médica",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "El Rey pide a Feijóo que forme Gobierno con la agenda sanitaria aún por definir",
+      "resumen": "La investidura se celebrará los días 12 y 13 de enero con el respaldo de Vox, mientras PSOE y Frente Amplio alertan sobre la financiación y la universalidad de la sanidad pública",
+      "enlace": "https://gacetamedica.com/politica/rey-feijoo-formar-gobierno-investidura-agenda-sanitaria/",
+      "timestamp": 1798557579,
+      "fecha": "29/12 16:19"
+    },
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "El TC avala el derecho a conocer y rebatir las pruebas en ingresos forzosos por trastorno mental",
+      "resumen": "Política y Normativa cristinaff@uni… Mar, 29/12/2026 - 16:12 Sentencia Una persona ingresada contra su voluntad por un trastorno mental tiene derecho a saber en qué pruebas se basa esa medida y a rebatirlas ante el juez. Así lo establece…",
+      "enlace": "https://www.diariomedico.com/medicina/politica/tc-avala-derecho-conocer-rebatir-pruebas-ingresos-forzosos-trastorno-mental.html",
+      "timestamp": 1798557166,
+      "fecha": "29/12 16:12"
+    },
+    {
+      "medio": "El Global",
+      "ambito": "prensa",
+      "area": "Enf. Raras",
+      "titulo": "Estos son los 46 medicamentos financiados por la CIPM en 2026",
+      "resumen": "Entre el total de terapias a las que la CIPM dio luz verde, se incluyen 12 medicamentos huérfanos",
+      "enlace": "https://elglobalfarma.com/politica/medicamentos-financiados-cipm-2026/",
+      "timestamp": 1798555572,
+      "fecha": "29/12 15:46"
+    },
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Eva Martínez Ochoa, nueva gerente del Servicio Riojano de Salud",
+      "resumen": "Política y Normativa cristinaff@uni… Mar, 29/12/2026 - 15:30 Consejo de Gobierno El Consejo de Gobierno de La Rioja ha nombrado a la directora general de Salud Pública, Consumo y Cuidados, Eva Martínez Ochoa , gerente del Servicio Riojano…",
+      "enlace": "https://www.diariomedico.com/medicina/politica/eva-martinez-ochoa-nueva-gerente-servicio-riojano-salud.html",
+      "timestamp": 1798554606,
+      "fecha": "29/12 15:30"
+    },
+    {
+      "medio": "El Global",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Valencia autoriza un contrato de suministro de medicamentos para los centros de la sanidad valenciana",
+      "resumen": "Se trata de un contrato basado en el acuerdo marco de medicamentos epoetinas, gestionado por el Instituto de Gestión Sanitaria (INGESA) para varias comunidades autónomas al que está adherida la Conselleria de Sanidad",
+      "enlace": "https://elglobalfarma.com/politica/consell-contrato-suministro-epoetinas-ingesa/",
+      "timestamp": 1798550441,
+      "fecha": "29/12 14:20"
+    },
+    {
+      "medio": "El Global",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "La Comunidad Valenciana aprueba ayudas por más de 44 millones de euros para compensar el copago farmacéutico",
+      "resumen": "Las subvenciones para 2027 se dirigen a pensionistas, personas con discapacidad, menores de edad, personas en situación de desempleo y familias monoparentales",
+      "enlace": "https://elglobalfarma.com/politica/comunidad-valenciana-ayudas-tratamientos-medicos-2027/",
+      "timestamp": 1798549313,
+      "fecha": "29/12 14:01"
+    },
     {
       "medio": "Gaceta Médica",
       "ambito": "prensa",
@@ -38,7 +118,7 @@
       "ambito": "prensa",
       "area": "Otros / Gestión",
       "titulo": "Sefap pide al nuevo Gobierno homogenizar las funciones del FAP en todas las CC.AA.",
-      "resumen": "Mercedes Pereira Pía, Sefap traslada al próximo Ejecutivo sus demandas para la legislatura: un papel claro del FAP en todo el territorio, comunicación fluida entre farmacia hospitalaria, primaria y comunitaria, y una formación específica.",
+      "resumen": "La presidenta de la sociedad científica, Mercedes Pereira Pía, traslada al próximo Ejecutivo sus demandas para la legislatura: un papel claro del FAP en todo el territorio, comunicación fluida entre farmacia hospitalaria, primaria y…",
       "enlace": "https://diariofarma.com/2026/12/29/sefap-pide-al-nuevo-gobierno-homogenizar-las-funciones-del-fap-en-todas-las-cc-aa",
       "timestamp": 1798544370,
       "fecha": "29/12 12:39"
@@ -74,13 +154,13 @@
       "fecha": "29/12 11:44"
     },
     {
-      "medio": "Diario Médico",
+      "medio": "El Global",
       "ambito": "prensa",
-      "area": "Inmunología y Reuma",
-      "titulo": "La UE aprueba obinutuzumab, primera terapia anti-CD20 para lupus eritematoso sistémico",
-      "resumen": "Industria Farmacéutica naiarabrocal Mar, 29/12/2026 - 11:38 De Roche El arsenal de medicamentos autorizados en la Unión Europea para el lupus eritematoso sistémico (LES) acaba de incorporar una nueva terapia. Roche anuncia que la Comisión…",
-      "enlace": "https://www.diariomedico.com/farmacia/industria/ue-aprueba-obinutuzumab-primera-terapia-anti-cd20-lupus-eritematoso-sistemico.html",
-      "timestamp": 1798540694,
+      "area": "Otros / Gestión",
+      "titulo": "El relevo en Moncloa y el futuro de la financiación sanitaria europea: qué está en juego en los próximos presupuestos de la UE",
+      "resumen": "El Consejo Europeo retomará en enero la negociación del Marco Financiero Plurianual 2028-2034, con una propuesta que reduce en un 13% la dotación conjunta prevista para salud, biotecnología, agricultura y bioeconomía respecto al…",
+      "enlace": "https://elglobalfarma.com/politica/financiacion-sanitaria-europea-presupuestos-ue-2028-2034/",
+      "timestamp": 1798540683,
       "fecha": "29/12 11:38"
     },
     {
@@ -114,16 +194,6 @@
       "fecha": "29/12 11:30"
     },
     {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "AstraZeneca cancela el desarrollo de volrustomig, una promesa de 5.000 millones",
-      "resumen": "Empresas cristinareal Mar, 29/12/2026 - 10:41 En fase III La multinacional británica AstraZeneca ha anunciado la interrupción definitiva del desarrollo clínico de volrustomig, su anticuerpo biespecífico diseñado para bloquear de forma…",
-      "enlace": "https://www.diariomedico.com/medicina/empresas/astrazeneca-cancela-desarrollo-volrustomig-promesa-5000-millones.html",
-      "timestamp": 1798537313,
-      "fecha": "29/12 10:41"
-    },
-    {
       "medio": "Agencia SINC",
       "ambito": "prensa",
       "area": "Otros / Gestión",
@@ -154,6 +224,16 @@
       "fecha": "29/12 09:58"
     },
     {
+      "medio": "El Global",
+      "ambito": "prensa",
+      "area": "Enf. Raras",
+      "titulo": "Sanidad financia un 33% menos de medicamentos huérfanos en 2026",
+      "resumen": "Entre el total de terapias a las que la CIPM ha dado luz verde en el año, se incluyen doce medicamentos huérfanos, seis menos que en 2025",
+      "enlace": "https://elglobalfarma.com/politica/sanidad-financia-menos-medicamentos-huerfanos-2026-2/",
+      "timestamp": 1798533188,
+      "fecha": "29/12 09:33"
+    },
+    {
       "medio": "Gaceta Médica",
       "ambito": "prensa",
       "area": "Infecciosas y Vacunas",
@@ -162,6 +242,16 @@
       "enlace": "https://gacetamedica.com/investigacion/virus-marcado-2026-ebola-bundibugyo-virus-nipah-sarampion-mpox-gripe-aviar/",
       "timestamp": 1798533113,
       "fecha": "29/12 09:31"
+    },
+    {
+      "medio": "El Global",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Farmacia comunitaria: los proyectos que amplían su papel asistencial y social durante el 2026",
+      "resumen": "El CGCOF y los colegios provinciales impulsan en 2026 nuevos proyectos de farmacia comunitaria centrados en la prevención, la educación sanitaria y la atención a colectivos vulnerables",
+      "enlace": "https://elglobalfarma.com/farmacia/farmacia-comunitaria-los-proyectos-que-amplian-su-papel-asistencial-y-social-durante-el-2026/",
+      "timestamp": 1798532884,
+      "fecha": "29/12 09:28"
     },
     {
       "medio": "Gaceta Médica",
@@ -174,16 +264,6 @@
       "fecha": "29/12 09:21"
     },
     {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Del Estatuto Marco a la Universalidad: el cajón lleno de asuntos que hereda el próximo ministro de Sanidad",
-      "resumen": "Política y Normativa cristinaff@uni… Mar, 29/12/2026 - 07:57 Traspaso de poder Las Cortes de esta nueva legislatura ya se han constituido. El siguiente paso será la sesión de investidura del nuevo presidente del Gobierno, Alberto Núñez…",
-      "enlace": "https://www.diariomedico.com/medicina/politica/estatuto-marco-universalidad-cajon-lleno-asuntos-hereda-proximo-ministro-sanidad.html",
-      "timestamp": 1798527420,
-      "fecha": "29/12 07:57"
-    },
-    {
       "medio": "Agencia SINC",
       "ambito": "prensa",
       "area": "Otros / Gestión",
@@ -194,34 +274,24 @@
       "fecha": "28/12 21:00"
     },
     {
-      "medio": "Gaceta Médica",
+      "medio": "El Global",
       "ambito": "prensa",
       "area": "Otros / Gestión",
-      "titulo": "Trump sitúa la sanidad entre las prioridades de los próximos dos años tras atacar Cuba y confía en alcanzar acuerdos",
-      "resumen": "El presidente de Estados Unidos reivindica su política de reducción del precio de los medicamentos y apunta a la posibilidad de avanzar en Medicare y Medicaid durante su comparecencia tras el ataque militar contra Cuba",
-      "enlace": "https://gacetamedica.com/politica/trump-sanidad-medicare-medicaid-acuerdos-democratas/",
-      "timestamp": 1798474998,
-      "fecha": "28/12 17:23"
+      "titulo": "Los informes de financiación de fármacos de la CIPM publicados en 2026",
+      "resumen": "En 2026, Sanidad ha publicado un total de 36 nuevos informes: consulta aquí la lista completa",
+      "enlace": "https://elglobalfarma.com/politica/informes-financiacion-farmacos-cipm-2026/",
+      "timestamp": 1798485219,
+      "fecha": "28/12 20:13"
     },
     {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Neurología",
-      "titulo": "Un nuevo test en sangre, que detecta cambios precoces, contribuiría a ralentizar el alzhéimer",
-      "resumen": "Neurología raquelserrano Lun, 28/12/2026 - 17:03 Aprobado por la FDA Un estudio que acaba de publicarse en JAMA Neurology ha evaluado rigurosamente el rendimiento diagnóstico de la prueba sanguínea PrecivityAD2 , que recibió la aprobación…",
-      "enlace": "https://www.diariomedico.com/medicina/neurologia/nuevo-test-sangre-detecta-cambios-precoces-contribuiria-ralentizar-alzheimer.html",
-      "timestamp": 1798473830,
-      "fecha": "28/12 17:03"
-    },
-    {
-      "medio": "Gaceta Médica",
+      "medio": "El Global",
       "ambito": "prensa",
       "area": "Otros / Gestión",
-      "titulo": "SATSE denuncia ante la Inspección de Trabajo la saturación de las Urgencias en Madrid",
-      "resumen": "El sindicato llama a las enfermeras a no doblar turnos y denuncia que apenas se ha cubierto el 60% de las contrataciones previstas en el Plan de Invierno",
-      "enlace": "https://gacetamedica.com/profesion/satse-denuncia-inspeccion-trabajo-saturacion-urgencias-madrid/",
-      "timestamp": 1798471466,
-      "fecha": "28/12 16:24"
+      "titulo": "Hefame transforma el 93% de su flota en vehículos ecológicos",
+      "resumen": "La cooperativa renueva su certificado de flota ecológica tras incorporar 38 nuevos vehículos híbridos y alcanzar los 162 automóviles de bajas emisiones",
+      "enlace": "https://elglobalfarma.com/farmacia/hefame-flota-ecologica-vehiculos-sostenibles-2026/",
+      "timestamp": 1798473151,
+      "fecha": "28/12 16:52"
     },
     {
       "medio": "ConSalud",
@@ -282,6 +352,26 @@
       "enlace": "https://www.agenciasinc.es/Noticias/la-republica-democratica-del-congo-supera-los-7-000-muertos-por-ebola",
       "timestamp": 1798452096,
       "fecha": "28/12 11:01"
+    },
+    {
+      "medio": "El Global",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Cogabdication: ¿somos mejores ejecutivos o simplemente lo parecemos?",
+      "resumen": "La IA puede incrementar las capacidades de un profesional y también enmascarar sus carencias. La posibilidad de que un ejecutivo renuncie al ejercicio de su propio criterio y, simultáneamente, mejore la percepción que su organización…",
+      "enlace": "https://elglobalfarma.com/opinion/editorial/carta-del-editor/cogabdication-somos-mejores-ejecutivos-o-simplemente-lo-parecemos-2/",
+      "timestamp": 1798450757,
+      "fecha": "28/12 10:39"
+    },
+    {
+      "medio": "El Global",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "La integración asistencial, uno de los grandes retos pendientes de la farmacia comunitaria",
+      "resumen": "Elena Jiménez, secretaria general de FEFE, defiende en El GlobalFarma una mayor coordinación con atención primaria y reivindica el potencial sanitario de la red de oficinas de farmacia",
+      "enlace": "https://elglobalfarma.com/farmacia/integracion-asistencial-grandes-retos-pendientes-farmacia-comunitaria/",
+      "timestamp": 1798446474,
+      "fecha": "28/12 09:27"
     },
     {
       "medio": "Diariofarma",
