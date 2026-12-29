@@ -1,8 +1,38 @@
 {
-  "actualizado": "28/12/2026 19:32",
+  "actualizado": "29/12/2026 08:30",
   "fuentes_ok": 9,
-  "total": 65,
+  "total": 66,
   "noticias": [
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Del Estatuto Marco a la Universalidad: el cajón lleno de asuntos que hereda el próximo ministro de Sanidad",
+      "resumen": "Política y Normativa cristinaff@uni… Mar, 29/12/2026 - 07:57 Traspaso de poder Las Cortes de esta nueva legislatura ya se han constituido. El siguiente paso será la sesión de investidura del nuevo presidente del Gobierno, Alberto Núñez…",
+      "enlace": "https://www.diariomedico.com/medicina/politica/estatuto-marco-universalidad-cajon-lleno-asuntos-hereda-proximo-ministro-sanidad.html",
+      "timestamp": 1798527420,
+      "fecha": "29/12 07:57"
+    },
+    {
+      "medio": "Agencia SINC",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Así colonizaron las tortugas bobas las playas españolas: impulsadas por el cambio climático",
+      "resumen": "Un análisis genómico de 23 años demuestra que esta especie, tradicionalmente fiel a sus playas natales, está estableciendo con rapidez una nueva población reproductora en las costas españolas gracias al aumento de las temperaturas y al…",
+      "enlace": "https://www.agenciasinc.es/Noticias/asi-colonizaron-las-tortugas-bobas-las-playas-espanolas-impulsadas-por-el-cambio-climatico",
+      "timestamp": 1798488004,
+      "fecha": "28/12 21:00"
+    },
+    {
+      "medio": "El Global",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Los informes de financiación de fármacos de la CIPM publicados en 2026",
+      "resumen": "En 2026, Sanidad ha publicado un total de 36 nuevos informes: consulta aquí la lista completa",
+      "enlace": "https://elglobalfarma.com/politica/informes-financiacion-farmacos-cipm-2026/",
+      "timestamp": 1798485219,
+      "fecha": "28/12 20:13"
+    },
     {
       "medio": "Gaceta Médica",
       "ambito": "prensa",
@@ -424,16 +454,6 @@
       "fecha": "23/12 12:39"
     },
     {
-      "medio": "El Global",
-      "ambito": "prensa",
-      "area": "Oncología y Hemato",
-      "titulo": "La Comisión Europea publica el primer informe de evaluación clínica conjunta en el que la AEMPS ha participado como coevaluador",
-      "resumen": "La agencia refuerza su papel europeo en la evaluación de tecnologías sanitarias al participar en esta evaluación para el tratamiento dirigido a pacientes adultos con cáncer de pulmón no microcítico",
-      "enlace": "https://elglobalfarma.com/politica/comision-europea-primer-informe-evaluacion-clinica-conjunta-aemps-coevaluador/",
-      "timestamp": 1798025426,
-      "fecha": "23/12 12:30"
-    },
-    {
       "medio": "Agencia SINC",
       "ambito": "prensa",
       "area": "Otros / Gestión",
@@ -442,16 +462,6 @@
       "enlace": "https://www.agenciasinc.es/Noticias/spacex-recupera-por-primera-vez-las-dos-partes-de-su-megacohete-starship",
       "timestamp": 1798021528,
       "fecha": "23/12 11:25"
-    },
-    {
-      "medio": "Agencia SINC",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Por qué es necesaria más información sobre el consumo de pescado en embarazadas",
-      "resumen": "Un estudio destaca la necesidad de actualizar y armonizar las guías para los profesionales sanitarios y ofrecer materiales claros y accesibles para un consumo de pescado seguro durante el embarazo. En general, las recomendaciones…",
-      "enlace": "https://www.agenciasinc.es/Noticias/por-que-es-necesaria-mas-informacion-sobre-el-consumo-de-pescado-en-embarazadas",
-      "timestamp": 1798020005,
-      "fecha": "23/12 11:00"
     },
     {
       "medio": "EMA",
