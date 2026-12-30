@@ -1,8 +1,178 @@
 {
-  "actualizado": "30/12/2026 08:31",
+  "actualizado": "30/12/2026 14:01",
   "fuentes_ok": 10,
-  "total": 65,
+  "total": 66,
   "noticias": [
+    {
+      "medio": "El Global",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Los medicamentos examinados por la AEMPS en los IPT de 2026",
+      "resumen": "La Agencia Española de Medicamentos y Productos Sanitarios (AEMPS) publica un total de 81 nuevos Informes de Posicionamiento Terapéutico (IPT)",
+      "enlace": "https://elglobalfarma.com/politica/medicamentos-examinados-aemps-ipt-2026/",
+      "timestamp": 1798634343,
+      "fecha": "30/12 13:39"
+    },
+    {
+      "medio": "Gaceta Médica",
+      "ambito": "prensa",
+      "area": "Cardiología",
+      "titulo": "Un estudio del IACS asocia la infección por VIH con una aparición prematura de patologías crónicas",
+      "resumen": "Un análisis del grupo EpiChron a más de 24.500 pacientes en Aragón muestra un aumento significativo de problemas de salud mental y afecciones cardiovasculares",
+      "enlace": "https://gacetamedica.com/investigacion/iacs-asocia-vih-aparicion-prematura-patologias-cronicas/",
+      "timestamp": 1798633316,
+      "fecha": "30/12 13:21"
+    },
+    {
+      "medio": "Gaceta Médica",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Así es como el Virgen del Rocío realiza 7.400 estudios anuales para asegurar la compatibilidad en los trasplantes",
+      "resumen": "La Unidad de Histocompatibilidad del hospital sevillano opera las 24 horas del día para reducir el riesgo de rechazo y mejorar la supervivencia de los injertos en más de 400 intervenciones al año",
+      "enlace": "https://gacetamedica.com/profesion/virgen-del-rocio-7400-estudios-asegurar-compatibilidad-trasplantes/",
+      "timestamp": 1798631544,
+      "fecha": "30/12 12:52"
+    },
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "La otra cara de las gafas Meta: riesgo de sobrecalentamiento y lesiones en la piel",
+      "resumen": "Política y Normativa Lucía de Mingo Mié, 30/12/2026 - 12:35 Alerta La Agencia Española de Medicamentos y Productos Sanitarios (Aemps) ha tenido conocimiento, a través del fabricante Meta Platforms Technolologies LLC, EE.UU., de un…",
+      "enlace": "https://www.diariomedico.com/farmacia/politica/cara-gafas-meta-riesgo-sobrecalentamiento-lesiones-piel.html",
+      "timestamp": 1798630520,
+      "fecha": "30/12 12:35"
+    },
+    {
+      "medio": "El Global",
+      "ambito": "prensa",
+      "area": "Infecciosas y Vacunas",
+      "titulo": "El consumo de antibióticos aumenta un 4% y revela diferencias de más del triple entre nueve CC.AA.",
+      "resumen": "El mapa sobre el uso de antimicrobianos en la Atención Primaria, elaborado por el IACS y la AEMPS, expone un modesto avance hacia fármacos de espectro reducido y señala que la variabilidad entre zonas de salud responde a prácticas…",
+      "enlace": "https://elglobalfarma.com/farmacia/consumo-antibioticos-aumenta-diferencias-triple-comunidades-autonomas/",
+      "timestamp": 1798630265,
+      "fecha": "30/12 12:31"
+    },
+    {
+      "medio": "Diariofarma",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "La farmacia asistencial en 2026: más servicios en el medio rural y atención a vulnerables",
+      "resumen": "Las farmacias españolas prestan ya servicios asistenciales a través de 214 iniciativas, un 21% más que en 2024, según el mapa actualizado por el Consejo General.",
+      "enlace": "https://diariofarma.com/2026/12/30/la-farmacia-asistencial-en-2026-mas-servicios-en-el-medio-rural-adherencia-y-atencion-a-vulnerables",
+      "timestamp": 1798629950,
+      "fecha": "30/12 12:25"
+    },
+    {
+      "medio": "Diariofarma",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Eva Martínez sustituye a Luis Ángel González al frente del Servicio Riojano de Salud",
+      "resumen": "La nueva responsable mantendrá sus funciones en Salud Pública para reforzar la prevención y la asistencia sanitaria.",
+      "enlace": "https://diariofarma.com/2026/12/30/eva-martinez-sustituye-a-luis-angel-gonzalez-al-frente-del-servicio-riojano-de-salud",
+      "timestamp": 1798628693,
+      "fecha": "30/12 12:04"
+    },
+    {
+      "medio": "Gaceta Médica",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Sanidad inicia la audiencia pública del RD que reordena los Diplomas de Acreditación y las Áreas de Capacitación Específica",
+      "resumen": "El Ministerio unifica los criterios del SNS para la formación continuada y la especializada, fijando el carácter no habilitante de los diplomas e introduciendo la vía integrada en la residencia",
+      "enlace": "https://gacetamedica.com/profesion/rd-reordena-diplomas-acreditacion-areas-capacitacion-especifica-audiencia-publica/",
+      "timestamp": 1798627555,
+      "fecha": "30/12 11:45"
+    },
+    {
+      "medio": "Agencia SINC",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Hallan un sistema formado por dos supertierras que orbitan una estrella adolescente",
+      "resumen": "Gracias al satélite TESSA y telescopios en la Tierra, un equipo científico ha encontrado dos planetas con radios 1,3 y 1,7 veces mayores que el terrestre, que orbitan la estrella TOI-2079, una enana roja situada a unos 120 años luz.",
+      "enlace": "https://www.agenciasinc.es/Noticias/hallan-un-sistema-formado-por-dos-supertierras-que-orbitan-una-estrella-adolescente",
+      "timestamp": 1798626162,
+      "fecha": "30/12 11:22"
+    },
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Cardiología",
+      "titulo": "Identifican una conexión entre sistema inmunitario y enfermedad cardiovascular",
+      "resumen": "Investigación raquelserrano Mié, 30/12/2026 - 11:00 Más allá de los factores de riesgo clásicos Un equipo investigador de la Universidad de Oviedo ha identificado una posible conexión entre el sistema inmunitario y la enfermedad…",
+      "enlace": "https://www.diariomedico.com/medicina/investigacion/identifican-conexion-sistema-inmunitario-enfermedad-cardiovascular.html",
+      "timestamp": 1798624800,
+      "fecha": "30/12 11:00"
+    },
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Oncología y Hemato",
+      "titulo": "Una terapia CAR T consigue buenos resultados en el 70% de los pacientes con mieloma infundidos",
+      "resumen": "Hematología y Hemoterapia saradomingo Mié, 30/12/2026 - 10:56 Terapias avanzadas El mieloma múltiple se ha considerado durante años una enfermedad incurable pero en las dos últimas décadas se han producido avances muy significativos en el…",
+      "enlace": "https://www.diariomedico.com/medicina/hematologia/terapia-car-t-buenos-resultados-70-pacientes-mieloma-infundidos.html",
+      "timestamp": 1798624589,
+      "fecha": "30/12 10:56"
+    },
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "1 de cada 4 demandas en Atención Primaria es administrativa: Sanidad quiere que se resuelvan sin pasar por consulta",
+      "resumen": "Medicina Familiar y Comunitaria Lucía de Mingo Mié, 30/12/2026 - 10:42 Informe El Ministerio de Sanidad plantea consolidar la figura del administrativo en salud en los equipos de Atención Primaria para facilitar las gestiones a la…",
+      "enlace": "https://www.diariomedico.com/medicina/medicina-familiar/1-4-demandas-atencion-primaria-administrativa-sanidad-quiere-resuelvan-pasar-consulta.html",
+      "timestamp": 1798623748,
+      "fecha": "30/12 10:42"
+    },
+    {
+      "medio": "Gaceta Médica",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "La Comunidad Valenciana aplica un nuevo decreto de selección de personal estatutario y aprueba programas de productividad",
+      "resumen": "La Conselleria de Sanidad introduce nombramientos de tres años para fijar a los nuevos especialistas, establece concursos de traslados al menos cada dos años e incorpora módulos de refuerzo para apoyar la implantación de la Historia…",
+      "enlace": "https://gacetamedica.com/profesion/comunidad-valenciana-seleccion-personal-estatutario-programas-productividad/",
+      "timestamp": 1798623093,
+      "fecha": "30/12 10:31"
+    },
+    {
+      "medio": "Agencia SINC",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Los procesos naturales que amortiguan el impacto humano en el planeta empiezan a fallar",
+      "resumen": "Investigadores del Museo Nacional de Ciencias Naturales advierten que los mecanismos de la naturaleza encargados de absorber los excesos de carbono, nitrógeno y fósforo generados por las actividades humanas están deteriorándose.",
+      "enlace": "https://www.agenciasinc.es/Noticias/los-procesos-naturales-que-amortiguan-el-impacto-humano-en-el-planeta-empiezan-a-fallar",
+      "timestamp": 1798621202,
+      "fecha": "30/12 10:00"
+    },
+    {
+      "medio": "Gaceta Médica",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "MIR 2027: la quiniela de especialidades, regiones y hospitales más cotizados ante una oferta récord de 9.676 plazas",
+      "resumen": "Con 23.490 médicos admitidos y una ratio de 2,42 candidatos por vacante, el examen del 23 de enero encarece el acceso a las especialidades y feudos hospitalarios más cotizados, mientras Madrid, Andalucía y Cataluña aglutinan casi la mitad…",
+      "enlace": "https://gacetamedica.com/profesion/mir-2027-especialidades-regiones-hospitales-cotizados-oferta-record-plazas/",
+      "timestamp": 1798619488,
+      "fecha": "30/12 09:31"
+    },
+    {
+      "medio": "El Global",
+      "ambito": "prensa",
+      "area": "Oncología y Hemato",
+      "titulo": "Oncología sigue en cabeza como el área con más IPT elaborados por la AEMPS en 2026",
+      "resumen": "Oncología ha liderado con 44 informes, que representan el 53,1% del total de IPT publicados",
+      "enlace": "https://elglobalfarma.com/politica/oncologia-cabeza-area-ipt-aemps-2026/",
+      "timestamp": 1798618073,
+      "fecha": "30/12 09:07"
+    },
+    {
+      "medio": "Gaceta Médica",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Los deberes que los médicos ponen al nuevo Ministerio de Sanidad",
+      "resumen": "Los sindicatos médicos exigen un Estatuto propio, la jornada de 35 horas, la abolición de las guardias de 24 horas y la categoría A1 Plus como condiciones \"irrenunciables\" ante la nueva etapa ministerial",
+      "enlace": "https://gacetamedica.com/profesion/estatuto-marco-deberes-medicos-nuevo-ministerio-sanidad/",
+      "timestamp": 1798617638,
+      "fecha": "30/12 09:00"
+    },
     {
       "medio": "Agencia SINC",
       "ambito": "prensa",
@@ -18,7 +188,7 @@
       "ambito": "prensa",
       "area": "Otros / Gestión",
       "titulo": "Esta proteína aporta a los linfocitos la fuerza que necesitan para responder a infecciones",
-      "resumen": "Un estudio español expone que una proteína bastante escasa es crucial para que el sistema inmunitario pueda hacer frente a las infecciones. Los autores concluyen que la molécula hace a los linfocitos T más sensibles a las fuerzas…",
+      "resumen": "Un estudio español expone que una proteína bastante escasa es crucial para que el sistema inmunitario pueda hacer frente a las infecciones. Los autores concluyen que la molécula hace a los linfocitos T más sensibles a las fuerzas mecánicas.",
       "enlace": "https://www.agenciasinc.es/Noticias/esta-proteina-aporta-a-los-linfocitos-la-fuerza-que-necesitan-para-responder-a-infecciones",
       "timestamp": 1798614005,
       "fecha": "30/12 08:00"
@@ -30,16 +200,6 @@
       "titulo": "\"Me dije, después de cinco años, he aprendido lo que es la política y vuelvo a mi plaza de médico\"",
       "resumen": "Política y Normativa soledadvalle Mié, 30/12/2026 - 08:00 Entrevista con vídeo a Julio Zarco Antes de ser nombrado director general en la Consejería de Sanidad de la Comunidad de Madrid, en 2014, Julio Zarco (Madrid, 63 años) estaba…",
       "enlace": "https://www.diariomedico.com/medicina/politica/dije-despues-cinco-anos-he-aprendido-politica-vuelvo-plaza-medico.html",
-      "timestamp": 1798614000,
-      "fecha": "30/12 08:00"
-    },
-    {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Más de 85.000 millones en juego: el mapa completo de las fusiones y compras biofarmacéuticas del año",
-      "resumen": "Empresas cristinareal Mié, 30/12/2026 - 08:00 Operaciones estratégicas en 2026 El ejercicio 2026 ha sido un año de intensa actividad corporativa y reestructuración estratégica en la industria biofarmacéutica global. Durante los primeros…",
-      "enlace": "https://www.diariomedico.com/medicina/empresas/mas-85000-millones-juego-mapa-completo-fusiones-compras-biofarmaceuticas-ano.html",
       "timestamp": 1798614000,
       "fecha": "30/12 08:00"
     },
@@ -84,16 +244,6 @@
       "fecha": "29/12 17:51"
     },
     {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Neurología",
-      "titulo": "La menopausia temprana podría reforzar el vínculo entre genética y alzhéimer",
-      "resumen": "Ginecología y Obstetricia mariasanchezmonge Mar, 29/12/2026 - 17:05 Estudio publicado en 'JAMA' La relación entre menopausia precoz y riesgo de alzhéimer se afianza. La prueba más reciente llega de la mano de un estudio publicado hoy en…",
-      "enlace": "https://www.diariomedico.com/medicina/ginecologia/menopausia-temprana-podria-reforzar-vinculo-genetica-alzheimer.html",
-      "timestamp": 1798560341,
-      "fecha": "29/12 17:05"
-    },
-    {
       "medio": "Gaceta Médica",
       "ambito": "prensa",
       "area": "Otros / Gestión",
@@ -102,16 +252,6 @@
       "enlace": "https://gacetamedica.com/politica/rey-feijoo-formar-gobierno-investidura-agenda-sanitaria/",
       "timestamp": 1798557579,
       "fecha": "29/12 16:19"
-    },
-    {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "El TC avala el derecho a conocer y rebatir las pruebas en ingresos forzosos por trastorno mental",
-      "resumen": "Política y Normativa cristinaff@uni… Mar, 29/12/2026 - 16:12 Sentencia Una persona ingresada contra su voluntad por un trastorno mental tiene derecho a saber en qué pruebas se basa esa medida y a rebatirlas ante el juez. Así lo establece…",
-      "enlace": "https://www.diariomedico.com/medicina/politica/tc-avala-derecho-conocer-rebatir-pruebas-ingresos-forzosos-trastorno-mental.html",
-      "timestamp": 1798557166,
-      "fecha": "29/12 16:12"
     },
     {
       "medio": "El Global",
@@ -174,26 +314,6 @@
       "fecha": "29/12 12:39"
     },
     {
-      "medio": "Gaceta Médica",
-      "ambito": "prensa",
-      "area": "Infecciosas y Vacunas",
-      "titulo": "La Xunta de Galicia amplía hasta el 24 de enero la campaña de vacunación frente a la gripe y a la COVID-19",
-      "resumen": "Cualquier persona puede acceder a la inmunización, manteniendo la prioridad de los grupos diana establecidos en la campaña",
-      "enlace": "https://gacetamedica.com/politica/galicia-amplia-campana-vacunacion-gripe-covid-enero/",
-      "timestamp": 1798544009,
-      "fecha": "29/12 12:33"
-    },
-    {
-      "medio": "Gaceta Médica",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Castilla y León amplía el complemento de atención continuada en sábados a todo el personal de atención hospitalaria",
-      "resumen": "La Junta ha acordado modificar el Decreto 61/2005 sobre jornada laboral y horario en los centros e instituciones sanitarias de la Gerencia Regional de Salud",
-      "enlace": "https://gacetamedica.com/politica/castilla-leon-amplia-complemento-atencion-continuada-sabados/",
-      "timestamp": 1798543660,
-      "fecha": "29/12 12:27"
-    },
-    {
       "medio": "Diariofarma",
       "ambito": "prensa",
       "area": "Otros / Gestión",
@@ -234,16 +354,6 @@
       "fecha": "29/12 11:33"
     },
     {
-      "medio": "Gaceta Médica",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "El Consejo General de Enfermería demanda la presencia de enfermeras en todos los campos de fútbol profesional",
-      "resumen": "En el fútbol español, la presencia de enfermeras es obligatoria en los dispositivos sanitarios de los estadios, para atender a los espectadores. Sin embargo, los reglamentos deportivos no exigen una enfermera en el banquillo",
-      "enlace": "https://gacetamedica.com/profesion/enfermeria-reclama-rfef-presencia-enfermeras-futbol/",
-      "timestamp": 1798540210,
-      "fecha": "29/12 11:30"
-    },
-    {
       "medio": "Agencia SINC",
       "ambito": "prensa",
       "area": "Otros / Gestión",
@@ -254,21 +364,11 @@
       "fecha": "29/12 10:20"
     },
     {
-      "medio": "Gaceta Médica",
-      "ambito": "prensa",
-      "area": "Infecciosas y Vacunas",
-      "titulo": "Vacunarse a cualquier edad: los expertos desmontan los mitos y recuerdan por qué es clave para la salud",
-      "resumen": "La gripe provoca cada temporada en España 29.000 hospitalizaciones, 2.200 ingresos en UCI y alrededor de 1.600 muertes, según el Libro Blanco de la Gripe en España 2026-2027: Recomendaciones, evidencias y retos",
-      "enlace": "https://gacetamedica.com/investigacion/cinco-mitos-vacunacion-gripe/",
-      "timestamp": 1798535429,
-      "fecha": "29/12 10:10"
-    },
-    {
       "medio": "Agencia SINC",
       "ambito": "prensa",
       "area": "Otros / Gestión",
       "titulo": "Combinan dos técnicas para comprender cómo vibran los átomos en los materiales",
-      "resumen": "Una investigación con colaboración española ha unido la microscopía de efecto túnel con la espectroscopía Raman, y ha conseguido estudiar las interacciones molécula-superficie gracias a la luz.",
+      "resumen": "Una investigación con colaboración española ha unido la microscopía de efecto túnel con la espectroscopía Raman, y ha conseguido estudiar las interacciones molécula-superficie gracias a la luz. Los resultados abren el camino para ajustar…",
       "enlace": "https://www.agenciasinc.es/Noticias/combinan-dos-tecnicas-para-comprender-como-vibran-los-atomos-en-los-materiales",
       "timestamp": 1798534695,
       "fecha": "29/12 09:58"
@@ -284,16 +384,6 @@
       "fecha": "29/12 09:33"
     },
     {
-      "medio": "Gaceta Médica",
-      "ambito": "prensa",
-      "area": "Infecciosas y Vacunas",
-      "titulo": "Los virus que han marcado este 2026: del MERS al ébola Bundibugyo o el Nipah",
-      "resumen": "El ébola, el virus Nipah, el coronavirus Mers, el sarampión y la gripe aviar han concentrado buena parte de la vigilancia epidemiológica",
-      "enlace": "https://gacetamedica.com/investigacion/virus-marcado-2026-ebola-bundibugyo-virus-nipah-sarampion-mpox-gripe-aviar/",
-      "timestamp": 1798533113,
-      "fecha": "29/12 09:31"
-    },
-    {
       "medio": "El Global",
       "ambito": "prensa",
       "area": "Otros / Gestión",
@@ -302,16 +392,6 @@
       "enlace": "https://elglobalfarma.com/farmacia/farmacia-comunitaria-los-proyectos-que-amplian-su-papel-asistencial-y-social-durante-el-2026/",
       "timestamp": 1798532884,
       "fecha": "29/12 09:28"
-    },
-    {
-      "medio": "Gaceta Médica",
-      "ambito": "prensa",
-      "area": "Respiratorio",
-      "titulo": "Así se vive el repunte de la gripe en Atención Primaria: «La capacidad de respuesta no es ilimitada»",
-      "resumen": "El coordinador del Grupo de Trabajo de Respiratorio de SEMERGEN, Leovigildo Ginel, advierte de las repercusiones del aumento de la demanda asistencial sobre la actividad programada de los centros de salud, mientras la incidencia estimada…",
-      "enlace": "https://gacetamedica.com/profesion/repunte-gripe-atencion-primaria/",
-      "timestamp": 1798532503,
-      "fecha": "29/12 09:21"
     },
     {
       "medio": "Agencia SINC",
@@ -332,16 +412,6 @@
       "enlace": "https://elglobalfarma.com/politica/informes-financiacion-farmacos-cipm-2026/",
       "timestamp": 1798485219,
       "fecha": "28/12 20:13"
-    },
-    {
-      "medio": "El Global",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Hefame transforma el 93% de su flota en vehículos ecológicos",
-      "resumen": "La cooperativa renueva su certificado de flota ecológica tras incorporar 38 nuevos vehículos híbridos y alcanzar los 162 automóviles de bajas emisiones",
-      "enlace": "https://elglobalfarma.com/farmacia/hefame-flota-ecologica-vehiculos-sostenibles-2026/",
-      "timestamp": 1798473151,
-      "fecha": "28/12 16:52"
     },
     {
       "medio": "ConSalud",
@@ -384,16 +454,6 @@
       "fecha": "28/12 11:30"
     },
     {
-      "medio": "Diariofarma",
-      "ambito": "prensa",
-      "area": "Oncología y Hemato",
-      "titulo": "FARO una iniciativa para conectar hospitales y generar evidencia real en oncología, sin mover datos",
-      "resumen": "Ganador del Foro de Innovación de la SEFH, el proyecto FARO transforma los registros aislados de Farmacia Hospitalaria en evidencia clínica compartida. La herramienta ejecuta los análisis en cada hospital bajo un modelo federado y con un…",
-      "enlace": "https://diariofarma.com/2026/12/28/faro-una-iniciativa-para-conectar-hospitalesy-generar-evidencia-real-en-oncologia-sin-mover-datos",
-      "timestamp": 1798452685,
-      "fecha": "28/12 11:11"
-    },
-    {
       "medio": "Agencia SINC",
       "ambito": "prensa",
       "area": "Otros / Gestión",
@@ -402,56 +462,6 @@
       "enlace": "https://www.agenciasinc.es/Noticias/la-republica-democratica-del-congo-supera-los-7-000-muertos-por-ebola",
       "timestamp": 1798452096,
       "fecha": "28/12 11:01"
-    },
-    {
-      "medio": "El Global",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Cogabdication: ¿somos mejores ejecutivos o simplemente lo parecemos?",
-      "resumen": "La IA puede incrementar las capacidades de un profesional y también enmascarar sus carencias. La posibilidad de que un ejecutivo renuncie al ejercicio de su propio criterio y, simultáneamente, mejore la percepción que su organización…",
-      "enlace": "https://elglobalfarma.com/opinion/editorial/carta-del-editor/cogabdication-somos-mejores-ejecutivos-o-simplemente-lo-parecemos-2/",
-      "timestamp": 1798450757,
-      "fecha": "28/12 10:39"
-    },
-    {
-      "medio": "El Global",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "La integración asistencial, uno de los grandes retos pendientes de la farmacia comunitaria",
-      "resumen": "Elena Jiménez, secretaria general de FEFE, defiende en El GlobalFarma una mayor coordinación con atención primaria y reivindica el potencial sanitario de la red de oficinas de farmacia",
-      "enlace": "https://elglobalfarma.com/farmacia/integracion-asistencial-grandes-retos-pendientes-farmacia-comunitaria/",
-      "timestamp": 1798446474,
-      "fecha": "28/12 09:27"
-    },
-    {
-      "medio": "Diariofarma",
-      "ambito": "prensa",
-      "area": "Endocrino y Metab.",
-      "titulo": "Las farmacias rurales de Madrid se incorporan al control de la diabetes con pruebas trimestrales",
-      "resumen": "El nuevo convenio entre la Comunidad de Madrid y el Colegio Oficial de Farmacéuticos de Madrid incorpora el control de la diabetes en farmacias rurales de menos de 2.500 habitantes junto con la medición de tensión arterial y los SPD.",
-      "enlace": "https://diariofarma.com/2026/12/27/las-farmacias-rurales-de-madrid-se-incorporan-al-control-de-la-diabetes-con-pruebas-trimestrales",
-      "timestamp": 1798382720,
-      "fecha": "27/12 15:45"
-    },
-    {
-      "medio": "Agencia SINC",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "No arranques musgo para tu belén: podría guardar ADN de tejones, sapos y aves",
-      "resumen": "Extraer musgo está prohibido en muchas zonas: crece despacio y es clave en el bosque para formar suelo y retener agua. Además, puede guardar ADN de los animales, plantas y microbios de su entorno. Basta con frotarlo con un bastoncillo…",
-      "enlace": "https://www.agenciasinc.es/Noticias/no-arranques-musgo-para-tu-belen-podria-guardar-adn-de-tejones-sapos-y-aves",
-      "timestamp": 1798268405,
-      "fecha": "26/12 08:00"
-    },
-    {
-      "medio": "Agencia SINC",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Volver a casa por Navidad puede cambiar nuestra forma de comer",
-      "resumen": "Para muchos, las comidas familiares de estas fechas son una fuente de estrés. Los expertos señalan que esto puede alterar el apetito y la saciedad, además de hacer resurgir viejas dinámicas y creencias sobre la imagen que tenemos de…",
-      "enlace": "https://www.agenciasinc.es/Noticias/volver-a-casa-por-navidad-puede-cambiar-nuestra-forma-de-comer",
-      "timestamp": 1798182005,
-      "fecha": "25/12 08:00"
     },
     {
       "medio": "EMA",
