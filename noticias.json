@@ -1,8 +1,78 @@
 {
-  "actualizado": "29/12/2026 19:32",
+  "actualizado": "30/12/2026 08:31",
   "fuentes_ok": 10,
   "total": 65,
   "noticias": [
+    {
+      "medio": "Agencia SINC",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Aumentan las notificaciones de efectos adversos de medicamentos en Navidad",
+      "resumen": "Un estudio advierte sobre el impacto de la Navidad en la seguridad de los medicamentos y en la notificación de sus efectos adversos. Entre los acontecimientos más destacados se encuentran los trastornos psiquiátricos, las infecciones y…",
+      "enlace": "https://www.agenciasinc.es/Noticias/aumentan-las-notificaciones-de-efectos-adversos-de-medicamentos-en-navidad",
+      "timestamp": 1798614006,
+      "fecha": "30/12 08:00"
+    },
+    {
+      "medio": "Agencia SINC",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Esta proteína aporta a los linfocitos la fuerza que necesitan para responder a infecciones",
+      "resumen": "Un estudio español expone que una proteína bastante escasa es crucial para que el sistema inmunitario pueda hacer frente a las infecciones. Los autores concluyen que la molécula hace a los linfocitos T más sensibles a las fuerzas…",
+      "enlace": "https://www.agenciasinc.es/Noticias/esta-proteina-aporta-a-los-linfocitos-la-fuerza-que-necesitan-para-responder-a-infecciones",
+      "timestamp": 1798614005,
+      "fecha": "30/12 08:00"
+    },
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "\"Me dije, después de cinco años, he aprendido lo que es la política y vuelvo a mi plaza de médico\"",
+      "resumen": "Política y Normativa soledadvalle Mié, 30/12/2026 - 08:00 Entrevista con vídeo a Julio Zarco Antes de ser nombrado director general en la Consejería de Sanidad de la Comunidad de Madrid, en 2014, Julio Zarco (Madrid, 63 años) estaba…",
+      "enlace": "https://www.diariomedico.com/medicina/politica/dije-despues-cinco-anos-he-aprendido-politica-vuelvo-plaza-medico.html",
+      "timestamp": 1798614000,
+      "fecha": "30/12 08:00"
+    },
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Más de 85.000 millones en juego: el mapa completo de las fusiones y compras biofarmacéuticas del año",
+      "resumen": "Empresas cristinareal Mié, 30/12/2026 - 08:00 Operaciones estratégicas en 2026 El ejercicio 2026 ha sido un año de intensa actividad corporativa y reestructuración estratégica en la industria biofarmacéutica global. Durante los primeros…",
+      "enlace": "https://www.diariomedico.com/medicina/empresas/mas-85000-millones-juego-mapa-completo-fusiones-compras-biofarmaceuticas-ano.html",
+      "timestamp": 1798614000,
+      "fecha": "30/12 08:00"
+    },
+    {
+      "medio": "Diariofarma",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "C. Valenciana destina más de 44 millones al copago farmacéutico y ortoprotésico en 2027",
+      "resumen": "Pensionistas y personas en desempleo concentran la mayor parte de la dotación aprobada el 29/12/2026 por el Consell.",
+      "enlace": "https://diariofarma.com/2026/12/29/c-valenciana-aprueba-mas-de-44-millones-para-el-copago-farmaceutico-y-ortoprotesico-en-2027",
+      "timestamp": 1798578366,
+      "fecha": "29/12 22:06"
+    },
+    {
+      "medio": "Diariofarma",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "El nuevo reglamento europeo de fármacos críticos exigirá criterios de resiliencia en compras",
+      "resumen": "El Diario Oficial de la Unión Europea publicó el Reglamento Medicamentos Críticos, que ese aplicará desde el 19 de enero con requisitos obligatorios de resiliencia en compras públicas y ayudas a la fabricación.",
+      "enlace": "https://diariofarma.com/2026/12/29/el-nuevo-reglamento-europeo-de-farmacos-criticos-exigira-criterios-de-resiliencia-en-compras",
+      "timestamp": 1798577970,
+      "fecha": "29/12 21:59"
+    },
+    {
+      "medio": "Diariofarma",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "La Aemps lanza una web sobre los kits de autotoma de muestras",
+      "resumen": "La Agencia ofrece información práctica sobre estos kits para la recogida de muestras biológicas, cómo deben utilizarse y qué precauciones hay que tener en cuenta",
+      "enlace": "https://diariofarma.com/2026/12/29/la-aemps-lanza-una-una-web-sobre-los-kits-de-autotoma-de-muestras",
+      "timestamp": 1798569843,
+      "fecha": "29/12 19:44"
+    },
     {
       "medio": "Gaceta Médica",
       "ambito": "prensa",
@@ -54,16 +124,6 @@
       "fecha": "29/12 15:46"
     },
     {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Eva Martínez Ochoa, nueva gerente del Servicio Riojano de Salud",
-      "resumen": "Política y Normativa cristinaff@uni… Mar, 29/12/2026 - 15:30 Consejo de Gobierno El Consejo de Gobierno de La Rioja ha nombrado a la directora general de Salud Pública, Consumo y Cuidados, Eva Martínez Ochoa , gerente del Servicio Riojano…",
-      "enlace": "https://www.diariomedico.com/medicina/politica/eva-martinez-ochoa-nueva-gerente-servicio-riojano-salud.html",
-      "timestamp": 1798554606,
-      "fecha": "29/12 15:30"
-    },
-    {
       "medio": "El Global",
       "ambito": "prensa",
       "area": "Otros / Gestión",
@@ -92,16 +152,6 @@
       "enlace": "https://gacetamedica.com/politica/eva-martinez-ochoa-nueva-gerente-seris/",
       "timestamp": 1798546326,
       "fecha": "29/12 13:12"
-    },
-    {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Oncología y Hemato",
-      "titulo": "España ensayará una terapia celular frente a la enfermedad de injerto contra receptor",
-      "resumen": "Hematología y Hemoterapia naiarabrocal Mar, 29/12/2026 - 12:52 Autorizado por la Aemps La Agencia Española de Medicamentos y Productos Sanitarios (Aemps) ha autorizado el inicio de un ensayo clínico en cinco hospitales españoles para…",
-      "enlace": "https://www.diariomedico.com/medicina/hematologia/espana-ensayara-terapia-celular-frente-enfermedad-injerto-receptor.html",
-      "timestamp": 1798545142,
-      "fecha": "29/12 12:52"
     },
     {
       "medio": "Gaceta Médica",
@@ -218,7 +268,7 @@
       "ambito": "prensa",
       "area": "Otros / Gestión",
       "titulo": "Combinan dos técnicas para comprender cómo vibran los átomos en los materiales",
-      "resumen": "Una investigación con colaboración española ha unido la microscopía de efecto túnel con la espectroscopía Raman, y ha conseguido estudiar las interacciones molécula-superficie gracias a la luz. Los resultados permitirán ajustar las…",
+      "resumen": "Una investigación con colaboración española ha unido la microscopía de efecto túnel con la espectroscopía Raman, y ha conseguido estudiar las interacciones molécula-superficie gracias a la luz.",
       "enlace": "https://www.agenciasinc.es/Noticias/combinan-dos-tecnicas-para-comprender-como-vibran-los-atomos-en-los-materiales",
       "timestamp": 1798534695,
       "fecha": "29/12 09:58"
@@ -384,16 +434,6 @@
       "fecha": "27/12 15:45"
     },
     {
-      "medio": "Diariofarma",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Confidencialidad de precios: el TS antepone la Ley de Garantías a la de Transparencia",
-      "resumen": "La Sala Tercera desestima los recursos del Consejo de Transparencia y de Civio y fija que la reserva también cubre las condiciones de financiación y cualquier dato que permita deducir información de las compañías.",
-      "enlace": "https://diariofarma.com/2026/12/26/confidencialidad-de-precios-el-ts-antepone-la-ley-de-garantias-a-la-de-transparencia",
-      "timestamp": 1798283221,
-      "fecha": "26/12 12:07"
-    },
-    {
       "medio": "Agencia SINC",
       "ambito": "prensa",
       "area": "Otros / Gestión",
@@ -404,16 +444,6 @@
       "fecha": "26/12 08:00"
     },
     {
-      "medio": "Diariofarma",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Baleares conecta atención primaria y farmacias comunitarias para vigilar la medicación",
-      "resumen": "La Consejería de Salud presenta un proyecto piloto que conecta la atención primaria con diez farmacias comunitarias de Manacor. La iniciativa busca mejorar la gestión de la medicación en pacientes crónicos con diez o más fármacos prescritos",
-      "enlace": "https://diariofarma.com/2026/12/25/baleares-conecta-atencion-primaria-y-farmacias-comunitarias-para-vigilar-la-medicacion",
-      "timestamp": 1798198080,
-      "fecha": "25/12 12:28"
-    },
-    {
       "medio": "Agencia SINC",
       "ambito": "prensa",
       "area": "Otros / Gestión",
@@ -422,36 +452,6 @@
       "enlace": "https://www.agenciasinc.es/Noticias/volver-a-casa-por-navidad-puede-cambiar-nuestra-forma-de-comer",
       "timestamp": 1798182005,
       "fecha": "25/12 08:00"
-    },
-    {
-      "medio": "Diariofarma",
-      "ambito": "prensa",
-      "area": "Cardiología",
-      "titulo": "Andalucía y el Algarve presentan el balance de Numaplus en farmacias comunitarias",
-      "resumen": "El proyecto transfronterizo Numaplus cierra tres años de trabajo en Sevilla con la participación de 120 farmacias andaluzas, para impulsar la detección precoz de fibrilación auricular, las zonas cardioaseguradas y la revisión de medicación.",
-      "enlace": "https://diariofarma.com/2026/12/24/andalucia-y-el-algarve-presentan-el-balance-de-numaplus-en-farmacias-comunitarias",
-      "timestamp": 1798106540,
-      "fecha": "24/12 11:02"
-    },
-    {
-      "medio": "Agencia SINC",
-      "ambito": "prensa",
-      "area": "Infecciosas y Vacunas",
-      "titulo": "Así es como los virus basados en IA infectan dispositivos conectados a la red en pocos segundos",
-      "resumen": "Ahora los ciberatacantes pueden usar la IA para crear virus con la capacidad de saltarse las medidas de seguridad de alguna empresa u organismo de forma autónoma. Una investigación, aún pendiente de revisión por pares, presenta un malware…",
-      "enlace": "https://www.agenciasinc.es/Noticias/asi-es-como-los-virus-basados-en-ia-infectan-dispositivos-conectados-a-la-red-en-pocos-segundos",
-      "timestamp": 1798095606,
-      "fecha": "24/12 08:00"
-    },
-    {
-      "medio": "Agencia SINC",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Los pediatras alertan sobre el riesgo de atragantamiento en niños en Navidad",
-      "resumen": "Los expertos advierten de la importancia de vigilar a los niños menores de cuatro años para prevenir atragantamientos. Por ello, aconsejan controlar el consumo de alimentos como los frutos secos, las uvas y los trozos grandes de comida y…",
-      "enlace": "https://www.agenciasinc.es/Noticias/los-pediatras-alertan-sobre-el-riesgo-de-atragantamiento-en-ninos-en-navidad",
-      "timestamp": 1798095606,
-      "fecha": "24/12 08:00"
     },
     {
       "medio": "EMA",
