@@ -1,8 +1,108 @@
 {
-  "actualizado": "30/12/2026 14:01",
+  "actualizado": "30/12/2026 19:30",
   "fuentes_ok": 10,
-  "total": 66,
+  "total": 65,
   "noticias": [
+    {
+      "medio": "Diariofarma",
+      "ambito": "prensa",
+      "area": "Infecciosas y Vacunas",
+      "titulo": "La escalada gripal impulsa los ingresos por infección grave al final de diciembre",
+      "resumen": "La gripe se consolida como el principal motor epidémico en la semana 52 de 2026 al elevar su positividad al 39,4 % en Atención Primaria y al 34,5 % en hospitales, mientras la covid-19 y las infecciones globales en consultas moderan su…",
+      "enlace": "https://diariofarma.com/2026/12/30/la-escalada-gripal-impulsa-los-ingresos-por-infeccion-grave-al-final-de-diciembre",
+      "timestamp": 1798653382,
+      "fecha": "30/12 18:56"
+    },
+    {
+      "medio": "Gaceta Médica",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "El SAS convoca el proceso excepcional de encuadre del nuevo modelo de Carrera Profesional",
+      "resumen": "El procedimiento, voluntario y de una única edición, permitirá al personal sanitario y de gestión y servicios incorporarse al sistema o promocionar de nivel sin el requisito de cinco años de permanencia previa",
+      "enlace": "https://gacetamedica.com/profesion/andalucia-proceso-excepcional-encuadre-nuevo-modelo-carrera-profesional/",
+      "timestamp": 1798652380,
+      "fecha": "30/12 18:39"
+    },
+    {
+      "medio": "Diariofarma",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "C. Valenciana: Los PAC dispensarán medicación en pueblos cuya farmacia quede exenta de guardia",
+      "resumen": "Los pacientes de municipios rurales cuya única farmacia quede exenta de guardias recibirán desde enero la medicación urgente directamente en el centro de atención continuada",
+      "enlace": "https://diariofarma.com/2026/12/30/c-valenciana-los-pac-dispensaran-medicacion-urgente-en-pueblos-cuya-farmacia-quede-exenta-de-guardia",
+      "timestamp": 1798651396,
+      "fecha": "30/12 18:23"
+    },
+    {
+      "medio": "Gaceta Médica",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Los XXI Premios Científicos de AMA reconocen la coordinación entre médicos y farmacéuticos",
+      "resumen": "El jurado ha concedido por unanimidad el accésit a la doctora en Farmacia Paula Payá Peñalver por el trabajo 'Crónicos en red', un modelo de multidisciplinar que mejora la atención al paciente crónico",
+      "enlace": "https://gacetamedica.com/profesion/ama-premios-cientificos-coordinacion-medicos-farmaceuticos/",
+      "timestamp": 1798650854,
+      "fecha": "30/12 18:14"
+    },
+    {
+      "medio": "El Global",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "La CIPM ya tiene calendario para 2027: consulta aquí la fecha de las reuniones",
+      "resumen": "El Ministerio de Sanidad desglosa las 11 convocatorias ordinarias del órgano encargado de la financiación pública de medicamentos",
+      "enlace": "https://elglobalfarma.com/industria/cipm-calendario-2027-consulta-fecha-reuniones/",
+      "timestamp": 1798649617,
+      "fecha": "30/12 17:53"
+    },
+    {
+      "medio": "Gaceta Médica",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Las medidas de Sanidad para blindarse contra el MERS: inteligencia epidemiológica, alerta precoz y aislamiento de alto nivel",
+      "resumen": "El Ministerio de Sanidad evalúa como \"bajo\" el riesgo para España tras confirmarse tres casos de origen local en la ciudad de Urumqi (China), aunque mantiene activas las herramientas de vigilancia e infraestructuras de aislamiento de alto…",
+      "enlace": "https://gacetamedica.com/investigacion/mers-medidas-sanidad-blindarse/",
+      "timestamp": 1798647989,
+      "fecha": "30/12 17:26"
+    },
+    {
+      "medio": "El Global",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Los hitos que han marcado la transformación de la Farmacia este 2026",
+      "resumen": "De la reforma legislativa a la Inteligencia Artificial: las claves de un año de consolidación asistencial y digital en la farmacia española",
+      "enlace": "https://elglobalfarma.com/farmacia/hitos-marcado-transformacion-farmacia-2026/",
+      "timestamp": 1798646764,
+      "fecha": "30/12 17:06"
+    },
+    {
+      "medio": "Diariofarma",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Europa baja el peso administrativo en cosméticos y redefine los plazos de transición",
+      "resumen": "La Aemps informa de la publicación del Reglamento (UE) 2026/2655, que modifica la normativa de cosméticos para reducir la carga administrativa de las empresas. La norma redefine las excepciones para sustancias peligrosas y fija nuevos…",
+      "enlace": "https://diariofarma.com/2026/12/30/bruselas-reduce-la-carga-administrativa-en-cosmeticos-y-redefine-los-plazos-de-transicion",
+      "timestamp": 1798645982,
+      "fecha": "30/12 16:53"
+    },
+    {
+      "medio": "Gaceta Médica",
+      "ambito": "prensa",
+      "area": "Infecciosas y Vacunas",
+      "titulo": "La gripe se acelera en el cierre de 2026 y dispara las hospitalizaciones pese al descenso global de infecciones",
+      "resumen": "El último informe del SiVIRA de este año, correspondiente a la semana 52, refleja una positividad por gripe del 39,4% en Atención Primaria y un incremento de las hospitalizaciones por infección grave hasta los 29,3 casos por 100.000…",
+      "enlace": "https://gacetamedica.com/investigacion/gripe-acelera-cierre-2026-dispara-hospitalizaciones/",
+      "timestamp": 1798643085,
+      "fecha": "30/12 16:04"
+    },
+    {
+      "medio": "Gaceta Médica",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Sanidad busca consolidar al personal administrativo en Primaria para reducir la carga burocrática de las consultas",
+      "resumen": "Un informe de Sanidad revela que una de cada cuatro solicitudes en los centros de salud es puramente burocrática y plantea resolverlas en mostrador para agilizar la atención médica",
+      "enlace": "https://gacetamedica.com/profesion/sanidad-consolidar-administrativo-primaria-reducir-carga-burocratica/",
+      "timestamp": 1798636416,
+      "fecha": "30/12 14:13"
+    },
     {
       "medio": "El Global",
       "ambito": "prensa",
@@ -68,7 +168,7 @@
       "ambito": "prensa",
       "area": "Otros / Gestión",
       "titulo": "Eva Martínez sustituye a Luis Ángel González al frente del Servicio Riojano de Salud",
-      "resumen": "La nueva responsable mantendrá sus funciones en Salud Pública para reforzar la prevención y la asistencia sanitaria.",
+      "resumen": "La nueva responsable del Seris riojano era hasta ahora directora general de Salud Pública",
       "enlace": "https://diariofarma.com/2026/12/30/eva-martinez-sustituye-a-luis-angel-gonzalez-al-frente-del-servicio-riojano-de-salud",
       "timestamp": 1798628693,
       "fecha": "30/12 12:04"
@@ -164,16 +264,6 @@
       "fecha": "30/12 09:07"
     },
     {
-      "medio": "Gaceta Médica",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Los deberes que los médicos ponen al nuevo Ministerio de Sanidad",
-      "resumen": "Los sindicatos médicos exigen un Estatuto propio, la jornada de 35 horas, la abolición de las guardias de 24 horas y la categoría A1 Plus como condiciones \"irrenunciables\" ante la nueva etapa ministerial",
-      "enlace": "https://gacetamedica.com/profesion/estatuto-marco-deberes-medicos-nuevo-ministerio-sanidad/",
-      "timestamp": 1798617638,
-      "fecha": "30/12 09:00"
-    },
-    {
       "medio": "Agencia SINC",
       "ambito": "prensa",
       "area": "Otros / Gestión",
@@ -234,26 +324,6 @@
       "fecha": "29/12 19:44"
     },
     {
-      "medio": "Gaceta Médica",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Trump firma una ley para ampliar el acceso de los veteranos estadounidenses a la asistencia sanitaria",
-      "resumen": "La normativa recoge más de 60 prioridades, entre las que figuran la modernización de las infraestructuras sanitarias y la regulación de los criterios de acceso a la asistencia fuera de la red del Departamento de Asuntos de los Veteranos",
-      "enlace": "https://gacetamedica.com/politica/trump-ley-asistencia-sanitaria-veteranos-estados-unidos/",
-      "timestamp": 1798563108,
-      "fecha": "29/12 17:51"
-    },
-    {
-      "medio": "Gaceta Médica",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "El Rey pide a Feijóo que forme Gobierno con la agenda sanitaria aún por definir",
-      "resumen": "La investidura se celebrará los días 12 y 13 de enero con el respaldo de Vox, mientras PSOE y Frente Amplio alertan sobre la financiación y la universalidad de la sanidad pública",
-      "enlace": "https://gacetamedica.com/politica/rey-feijoo-formar-gobierno-investidura-agenda-sanitaria/",
-      "timestamp": 1798557579,
-      "fecha": "29/12 16:19"
-    },
-    {
       "medio": "El Global",
       "ambito": "prensa",
       "area": "Enf. Raras",
@@ -282,26 +352,6 @@
       "enlace": "https://elglobalfarma.com/politica/comunidad-valenciana-ayudas-tratamientos-medicos-2027/",
       "timestamp": 1798549313,
       "fecha": "29/12 14:01"
-    },
-    {
-      "medio": "Gaceta Médica",
-      "ambito": "prensa",
-      "area": "Infecciosas y Vacunas",
-      "titulo": "El Consejo de Gobierno nombra a Eva Martínez Ochoa gerente del Servicio Riojano de Salud",
-      "resumen": "Martínez Ochoa continuará al frente de la Dirección General de Salud Pública, Consumo y Cuidados para reforzar la coordinación entre la prevención y la asistencia sanitaria, con la vacunación y la detección precoz de enfermedades como…",
-      "enlace": "https://gacetamedica.com/politica/eva-martinez-ochoa-nueva-gerente-seris/",
-      "timestamp": 1798546326,
-      "fecha": "29/12 13:12"
-    },
-    {
-      "medio": "Gaceta Médica",
-      "ambito": "prensa",
-      "area": "Neurología",
-      "titulo": "El Hospital Doctor Peset participa en un ensayo internacional que busca retrasar el alzhéimer en personas con síndrome de Down",
-      "resumen": "La investigación evalúa la seguridad y los efectos de mivelsiran, un medicamento experimental que busca reducir la producción de una proteína relacionada con el desarrollo de la enfermedad",
-      "enlace": "https://gacetamedica.com/investigacion/hospital-doctor-peset-ensayo-alzheimer-sindrome-down-mivelsiran/",
-      "timestamp": 1798544480,
-      "fecha": "29/12 12:41"
     },
     {
       "medio": "Diariofarma",
@@ -334,26 +384,6 @@
       "fecha": "29/12 11:38"
     },
     {
-      "medio": "Diariofarma",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "China también tiene desafíos que afrontar en su papel generador de innovación",
-      "resumen": "Cuando hablamos de los desafíos que genera la complejidad e incertidumbre geopolítica solemos pensar en el marco de nuestros mercados, pero con un volumen de I+D interno que supera la capacidad de retorno del mercado nacional, China…",
-      "enlace": "https://diariofarma.com/2026/12/29/china-tambien-tiene-desafios-que-afrontar-en-su-papel-generador-de-innovacion",
-      "timestamp": 1798540522,
-      "fecha": "29/12 11:35"
-    },
-    {
-      "medio": "Diariofarma",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "El año 2026 transforma la farmacia con la reforma europea y el adiós al cupón precinto",
-      "resumen": "El sector farmacéutico despide 2026 tras la aprobación de la reforma legislativa europea y el inicio del fin del cupón precinto en España. La farmacia comunitaria alcanzó 214 servicios concertados mientras la nueva Ley del Medicamento…",
-      "enlace": "https://diariofarma.com/2026/12/29/el-ano-2026-transforma-la-farmacia-con-la-reforma-europea-y-el-adios-al-cupon-precinto",
-      "timestamp": 1798540385,
-      "fecha": "29/12 11:33"
-    },
-    {
       "medio": "Agencia SINC",
       "ambito": "prensa",
       "area": "Otros / Gestión",
@@ -384,16 +414,6 @@
       "fecha": "29/12 09:33"
     },
     {
-      "medio": "El Global",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Farmacia comunitaria: los proyectos que amplían su papel asistencial y social durante el 2026",
-      "resumen": "El CGCOF y los colegios provinciales impulsan en 2026 nuevos proyectos de farmacia comunitaria centrados en la prevención, la educación sanitaria y la atención a colectivos vulnerables",
-      "enlace": "https://elglobalfarma.com/farmacia/farmacia-comunitaria-los-proyectos-que-amplian-su-papel-asistencial-y-social-durante-el-2026/",
-      "timestamp": 1798532884,
-      "fecha": "29/12 09:28"
-    },
-    {
       "medio": "Agencia SINC",
       "ambito": "prensa",
       "area": "Otros / Gestión",
@@ -402,26 +422,6 @@
       "enlace": "https://www.agenciasinc.es/Noticias/asi-colonizaron-las-tortugas-bobas-las-playas-espanolas-impulsadas-por-el-cambio-climatico",
       "timestamp": 1798488004,
       "fecha": "28/12 21:00"
-    },
-    {
-      "medio": "El Global",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Los informes de financiación de fármacos de la CIPM publicados en 2026",
-      "resumen": "En 2026, Sanidad ha publicado un total de 36 nuevos informes: consulta aquí la lista completa",
-      "enlace": "https://elglobalfarma.com/politica/informes-financiacion-farmacos-cipm-2026/",
-      "timestamp": 1798485219,
-      "fecha": "28/12 20:13"
-    },
-    {
-      "medio": "ConSalud",
-      "ambito": "prensa",
-      "area": "Infecciosas y Vacunas",
-      "titulo": "industria | Investigadores piden una gestión selectiva de la resistencia a los antibióticos en el medio ambiente",
-      "resumen": "industria: Investigadores piden una gestión selectiva de la resistencia a los antibióticos en el medio ambiente",
-      "enlace": "https://www.consalud.es/industria/investigadores-piden-una-gestion-selectiva-de-la-resistencia-a-los-antibioticos-en-el-medio-ambiente.html",
-      "timestamp": 1798464602,
-      "fecha": "28/12 14:30"
     },
     {
       "medio": "Agencia SINC",
@@ -442,16 +442,6 @@
       "enlace": "https://www.agenciasinc.es/Noticias/el-genoma-del-muerdago-logra-un-record-guinness",
       "timestamp": 1798455603,
       "fecha": "28/12 12:00"
-    },
-    {
-      "medio": "Diariofarma",
-      "ambito": "prensa",
-      "area": "Cardiología",
-      "titulo": "Más de 90 farmacias rurales de Granada contarán con desfibriladores externos DEA",
-      "resumen": "La Diputación de Granada y el Colegio Oficial de Farmacéuticos impulsan ‘Pueblos con Corazón’ para instalar desfibriladores externos automatizados en más de 90 farmacias rurales de 92 localidades con una inversión de 146.289 euros.",
-      "enlace": "https://diariofarma.com/2026/12/28/mas-de-90-farmacias-rurales-de-granada-contaran-con-desfibriladores-externos-dea",
-      "timestamp": 1798453800,
-      "fecha": "28/12 11:30"
     },
     {
       "medio": "Agencia SINC",
