@@ -1,8 +1,28 @@
 {
-  "actualizado": "31/12/2026 08:31",
+  "actualizado": "31/12/2026 14:01",
   "fuentes_ok": 10,
-  "total": 64,
+  "total": 65,
   "noticias": [
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "12 casos de neurotoxicidad por 'gas de la risa' atendidos en Sevilla desde 2024",
+      "resumen": "Medicina Urgencias mariasanchezmonge Jue, 31/12/2026 - 12:48 Óxido nitroso El Hospital Universitario Virgen del Rocío, de Sevilla, ha creado un circuito de atención integrado por varios especialistas para identificar, diagnosticar y…",
+      "enlace": "https://www.diariomedico.com/medicina/medicina-urgencias/12-casos-neurotoxicidad-gas-risa-atendidos-sevilla-2024.html",
+      "timestamp": 1798717706,
+      "fecha": "31/12 12:48"
+    },
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Urticaria crónica: hacia el control total en 2027",
+      "resumen": "Alergología mariasanchezmonge Jue, 31/12/2026 - 12:00 Avances terapéuticos El objetivo terapéutico de los especialistas en alergología para 2027 en lo que al abordaje de la urticaria crónica se refiere es alcanzar el control completo de…",
+      "enlace": "https://www.diariomedico.com/medicina/alergologia/urticaria-cronica-control-total-2027.html",
+      "timestamp": 1798714810,
+      "fecha": "31/12 12:00"
+    },
     {
       "medio": "Agencia SINC",
       "ambito": "prensa",
@@ -232,16 +252,6 @@
       "enlace": "https://www.agenciasinc.es/Noticias/hallan-un-sistema-formado-por-dos-supertierras-que-orbitan-una-estrella-adolescente",
       "timestamp": 1798626162,
       "fecha": "30/12 11:22"
-    },
-    {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Cardiología",
-      "titulo": "Identifican una conexión entre sistema inmunitario y enfermedad cardiovascular",
-      "resumen": "Investigación raquelserrano Mié, 30/12/2026 - 11:00 Más allá de los factores de riesgo clásicos Un equipo investigador de la Universidad de Oviedo ha identificado una posible conexión entre el sistema inmunitario y la enfermedad…",
-      "enlace": "https://www.diariomedico.com/medicina/investigacion/identifican-conexion-sistema-inmunitario-enfermedad-cardiovascular.html",
-      "timestamp": 1798624800,
-      "fecha": "30/12 11:00"
     },
     {
       "medio": "Gaceta Médica",
