@@ -1,8 +1,18 @@
 {
-  "actualizado": "31/12/2026 14:01",
+  "actualizado": "31/12/2026 19:31",
   "fuentes_ok": 10,
   "total": 65,
   "noticias": [
+    {
+      "medio": "Diariofarma",
+      "ambito": "prensa",
+      "area": "Infecciosas y Vacunas",
+      "titulo": "El consumo de antibióticos varía hasta 4,5 veces según el grupo y la zona básica de salud",
+      "resumen": "El nuevo Atlas de Farmacia elaborado por el IACS y la Aemps revela que el consumo de antibióticos pasó de 14,1 a 14,7 DHD entre 2017 y 2024 en nueve comunidades, con una variabilidad superior a tres veces entre zonas básicas de salud.",
+      "enlace": "https://diariofarma.com/2026/12/31/el-consumo-de-antibioticos-varia-hasta-45-veces-segun-el-grupo-y-la-zona-basica-de-salud",
+      "timestamp": 1798723673,
+      "fecha": "31/12 14:27"
+    },
     {
       "medio": "Diario Médico",
       "ambito": "prensa",
@@ -382,16 +392,6 @@
       "enlace": "https://diariofarma.com/2026/12/29/sefap-pide-al-nuevo-gobierno-homogenizar-las-funciones-del-fap-en-todas-las-cc-aa",
       "timestamp": 1798544370,
       "fecha": "29/12 12:39"
-    },
-    {
-      "medio": "Diariofarma",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Aragón despliega el escriba médico con IA en 150 consultas de primaria y hospitales",
-      "resumen": "Tras una experiencia piloto en 2025, el Servicio Aragonés de Salud extiende el escriba médico con inteligencia artificial a 150 consultas de Alcañiz, Calatayud y Zaragoza. El sistema procesa la conversación sin guardar grabaciones de voz…",
-      "enlace": "https://diariofarma.com/2026/12/29/aragon-despliega-el-escriba-medico-con-ia-en-150-consultas-de-primaria-y-hospitales",
-      "timestamp": 1798541061,
-      "fecha": "29/12 11:44"
     },
     {
       "medio": "El Global",
