@@ -1,8 +1,48 @@
 {
-  "actualizado": "30/12/2026 19:30",
+  "actualizado": "31/12/2026 08:31",
   "fuentes_ok": 10,
-  "total": 65,
+  "total": 64,
   "noticias": [
+    {
+      "medio": "Agencia SINC",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "La mejor imagen de la Tierra para despedir el año: auroras boreales en el Polo Norte captadas por Smile",
+      "resumen": "No es otro planeta, es la Tierra. Esta fotografía la tomó Smile, un satélite de la Agencia Espacial Europea y la Academia China de Ciencias que despegó de Kurú, en la Guayana Francesa, el 19 de mayo de 2026. En ella se muestra un anillo…",
+      "enlace": "https://www.agenciasinc.es/Noticias/la-mejor-imagen-de-la-tierra-para-despedir-el-ano-auroras-boreales-en-el-polo-norte-captadas-por-smile",
+      "timestamp": 1798700404,
+      "fecha": "31/12 08:00"
+    },
+    {
+      "medio": "Agencia SINC",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Diez hombres y mujeres de ciencia que nos dejaron en 2026",
+      "resumen": "En 2026 hemos despedido a diez grandes personalidades que destacaron en diferentes campos de la ciencia. Su inspiración sigue calando en los científicos y científicas actuales y su legado continuará vivo a través de investigaciones futuras.",
+      "enlace": "https://www.agenciasinc.es/Noticias/diez-hombres-y-mujeres-de-ciencia-que-nos-dejaron-en-2026",
+      "timestamp": 1798700404,
+      "fecha": "31/12 08:00"
+    },
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Cardiología",
+      "titulo": "Demostrado: el ejercicio intenso no eleva el riesgo de fibrilación auricular en los hombres",
+      "resumen": "Cardiología raquelserrano Jue, 31/12/2026 - 08:00 Se necesitan datos en mujeres Hacer más ejercicio no provoca la fibrilación auricular (FA), un trastorno relacionado con las arritmias cardíacas, según los resultados de una nueva…",
+      "enlace": "https://www.diariomedico.com/medicina/cardiologia/demostrado-ejercicio-intenso-eleva-riesgo-fibrilacion-auricular-hombres.html",
+      "timestamp": 1798700400,
+      "fecha": "31/12 08:00"
+    },
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Lo más leído de 2026 en Diario Médico",
+      "resumen": "Profesión saradomingo Jue, 31/12/2026 - 08:00 Top 10 Cotillón, uvas y lo más visto del año van de la mano en el último día de 2026. Si ya tienes la lista de lo que más has escuchado en Spotify, es el momento de recordar lo que más se ha…",
+      "enlace": "https://www.diariomedico.com/medicina/profesion/mas-leido-2026-diario-medico.html",
+      "timestamp": 1798700400,
+      "fecha": "31/12 08:00"
+    },
     {
       "medio": "Diariofarma",
       "ambito": "prensa",
@@ -87,9 +127,9 @@
       "medio": "Gaceta Médica",
       "ambito": "prensa",
       "area": "Infecciosas y Vacunas",
-      "titulo": "La gripe se acelera en el cierre de 2026 y dispara las hospitalizaciones pese al descenso global de infecciones",
-      "resumen": "El último informe del SiVIRA de este año, correspondiente a la semana 52, refleja una positividad por gripe del 39,4% en Atención Primaria y un incremento de las hospitalizaciones por infección grave hasta los 29,3 casos por 100.000…",
-      "enlace": "https://gacetamedica.com/investigacion/gripe-acelera-cierre-2026-dispara-hospitalizaciones/",
+      "titulo": "La gripe acelera en el cierre de 2026 y dispara las hospitalizaciones",
+      "resumen": "El último informe del SiVIRA de este año refleja una positividad por gripe del 39,4% en Atención Primaria y un incremento de las hospitalizaciones por infección grave hasta los 29,3 casos por 100.000 habitantes",
+      "enlace": "https://gacetamedica.com/investigacion/gripe-acelera-cierre-ano-dispara-hospitalizaciones/",
       "timestamp": 1798643085,
       "fecha": "30/12 16:04"
     },
@@ -168,7 +208,7 @@
       "ambito": "prensa",
       "area": "Otros / Gestión",
       "titulo": "Eva Martínez sustituye a Luis Ángel González al frente del Servicio Riojano de Salud",
-      "resumen": "La nueva responsable del Seris riojano era hasta ahora directora general de Salud Pública",
+      "resumen": "La nueva responsable del Seris riojano conpaginará la dirección de Salud Pública que ocupaba hasta ahora con la nueva responsabilidad",
       "enlace": "https://diariofarma.com/2026/12/30/eva-martinez-sustituye-a-luis-angel-gonzalez-al-frente-del-servicio-riojano-de-salud",
       "timestamp": 1798628693,
       "fecha": "30/12 12:04"
@@ -202,26 +242,6 @@
       "enlace": "https://www.diariomedico.com/medicina/investigacion/identifican-conexion-sistema-inmunitario-enfermedad-cardiovascular.html",
       "timestamp": 1798624800,
       "fecha": "30/12 11:00"
-    },
-    {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Oncología y Hemato",
-      "titulo": "Una terapia CAR T consigue buenos resultados en el 70% de los pacientes con mieloma infundidos",
-      "resumen": "Hematología y Hemoterapia saradomingo Mié, 30/12/2026 - 10:56 Terapias avanzadas El mieloma múltiple se ha considerado durante años una enfermedad incurable pero en las dos últimas décadas se han producido avances muy significativos en el…",
-      "enlace": "https://www.diariomedico.com/medicina/hematologia/terapia-car-t-buenos-resultados-70-pacientes-mieloma-infundidos.html",
-      "timestamp": 1798624589,
-      "fecha": "30/12 10:56"
-    },
-    {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "1 de cada 4 demandas en Atención Primaria es administrativa: Sanidad quiere que se resuelvan sin pasar por consulta",
-      "resumen": "Medicina Familiar y Comunitaria Lucía de Mingo Mié, 30/12/2026 - 10:42 Informe El Ministerio de Sanidad plantea consolidar la figura del administrativo en salud en los equipos de Atención Primaria para facilitar las gestiones a la…",
-      "enlace": "https://www.diariomedico.com/medicina/medicina-familiar/1-4-demandas-atencion-primaria-administrativa-sanidad-quiere-resuelvan-pasar-consulta.html",
-      "timestamp": 1798623748,
-      "fecha": "30/12 10:42"
     },
     {
       "medio": "Gaceta Médica",
@@ -281,16 +301,6 @@
       "resumen": "Un estudio español expone que una proteína bastante escasa es crucial para que el sistema inmunitario pueda hacer frente a las infecciones. Los autores concluyen que la molécula hace a los linfocitos T más sensibles a las fuerzas mecánicas.",
       "enlace": "https://www.agenciasinc.es/Noticias/esta-proteina-aporta-a-los-linfocitos-la-fuerza-que-necesitan-para-responder-a-infecciones",
       "timestamp": 1798614005,
-      "fecha": "30/12 08:00"
-    },
-    {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "\"Me dije, después de cinco años, he aprendido lo que es la política y vuelvo a mi plaza de médico\"",
-      "resumen": "Política y Normativa soledadvalle Mié, 30/12/2026 - 08:00 Entrevista con vídeo a Julio Zarco Antes de ser nombrado director general en la Consejería de Sanidad de la Comunidad de Madrid, en 2014, Julio Zarco (Madrid, 63 años) estaba…",
-      "enlace": "https://www.diariomedico.com/medicina/politica/dije-despues-cinco-anos-he-aprendido-politica-vuelvo-plaza-medico.html",
-      "timestamp": 1798614000,
       "fecha": "30/12 08:00"
     },
     {
@@ -432,26 +442,6 @@
       "enlace": "https://www.agenciasinc.es/Noticias/los-casos-de-gripe-se-duplicaron-en-la-semana-antes-de-navidad",
       "timestamp": 1798458603,
       "fecha": "28/12 12:50"
-    },
-    {
-      "medio": "Agencia SINC",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "El genoma del muérdago logra un récord Guinness",
-      "resumen": "Una de las plantas más queridas de la Navidad ha conseguido un récord Guinness por tener el genoma más grande secuenciado y ensamblado a escala cromosómica de todos los organismos estudiados hasta la fecha. Con más de 60 metros de ADN en…",
-      "enlace": "https://www.agenciasinc.es/Noticias/el-genoma-del-muerdago-logra-un-record-guinness",
-      "timestamp": 1798455603,
-      "fecha": "28/12 12:00"
-    },
-    {
-      "medio": "Agencia SINC",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "La República Democrática del Congo supera los 7 000 muertos por ébola",
-      "resumen": "El país africano supera los 13 946 casos de esta enfermedad zoonótica en un contexto de conflicto armado que dificulta las labores sanitarias. Según apunta la OMS, se han reportado 138 ataques contra los servicios de atención sanitaria…",
-      "enlace": "https://www.agenciasinc.es/Noticias/la-republica-democratica-del-congo-supera-los-7-000-muertos-por-ebola",
-      "timestamp": 1798452096,
-      "fecha": "28/12 11:01"
     },
     {
       "medio": "EMA",
