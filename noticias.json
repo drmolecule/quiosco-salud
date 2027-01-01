@@ -1,8 +1,38 @@
 {
-  "actualizado": "31/12/2026 19:31",
+  "actualizado": "01/01/2027 08:31",
   "fuentes_ok": 10,
   "total": 65,
   "noticias": [
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Oncología y Hemato",
+      "titulo": "Más allá de las CAR-T: una inmunoterapia lista para usar",
+      "resumen": "Oncología saradomingo Vie, 01/01/2027 - 08:00 Hacia el futuro Hace solo unos años, la idea de poder pertrechar y espolear desde el exterior a las defensas del propio organismo para combatir enfermedades como el cáncer parecía pura ciencia…",
+      "enlace": "https://www.diariomedico.com/medicina/oncologia/mas-alla-car-t-inmunoterapia-lista.html",
+      "timestamp": 1798786800,
+      "fecha": "01/01 08:00"
+    },
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Año nuevo, reivindicaciones viejas: los médicos no dan por cerrado el conflicto",
+      "resumen": "Profesión Rosalía Sierra Vie, 01/01/2027 - 08:00 Huelgas La conflictividad médica no se despide con 2026. El año termina con las reivindicaciones estatales sobre el Estatuto Marco sin resolver y con varios conflictos autonómicos abiertos,…",
+      "enlace": "https://www.diariomedico.com/medicina/profesion/ano-nuevo-reivindicaciones-viejas-medicos-dan-cerrado-conflicto.html",
+      "timestamp": 1798786800,
+      "fecha": "01/01 08:00"
+    },
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "La resaca, un dolor de cabeza para la ciencia",
+      "resumen": "Investigación mariasanchezmonge Vie, 01/01/2027 - 08:00 De las causas al tratamiento Año nuevo, resaca vieja. O, como reza el dicho popular, \"la vida son tres días: dos de fiesta y uno de resaca\". El diccionario de la RAE la define de…",
+      "enlace": "https://www.diariomedico.com/medicina/investigacion/resaca-dolor-cabeza-ciencia.html",
+      "timestamp": 1798786800,
+      "fecha": "01/01 08:00"
+    },
     {
       "medio": "Diariofarma",
       "ambito": "prensa",
@@ -51,26 +81,6 @@
       "resumen": "En 2026 hemos despedido a diez grandes personalidades que destacaron en diferentes campos de la ciencia. Su inspiración sigue calando en los científicos y científicas actuales y su legado continuará vivo a través de investigaciones futuras.",
       "enlace": "https://www.agenciasinc.es/Noticias/diez-hombres-y-mujeres-de-ciencia-que-nos-dejaron-en-2026",
       "timestamp": 1798700404,
-      "fecha": "31/12 08:00"
-    },
-    {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Cardiología",
-      "titulo": "Demostrado: el ejercicio intenso no eleva el riesgo de fibrilación auricular en los hombres",
-      "resumen": "Cardiología raquelserrano Jue, 31/12/2026 - 08:00 Se necesitan datos en mujeres Hacer más ejercicio no provoca la fibrilación auricular (FA), un trastorno relacionado con las arritmias cardíacas, según los resultados de una nueva…",
-      "enlace": "https://www.diariomedico.com/medicina/cardiologia/demostrado-ejercicio-intenso-eleva-riesgo-fibrilacion-auricular-hombres.html",
-      "timestamp": 1798700400,
-      "fecha": "31/12 08:00"
-    },
-    {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Lo más leído de 2026 en Diario Médico",
-      "resumen": "Profesión saradomingo Jue, 31/12/2026 - 08:00 Top 10 Cotillón, uvas y lo más visto del año van de la mano en el último día de 2026. Si ya tienes la lista de lo que más has escuchado en Spotify, es el momento de recordar lo que más se ha…",
-      "enlace": "https://www.diariomedico.com/medicina/profesion/mas-leido-2026-diario-medico.html",
-      "timestamp": 1798700400,
       "fecha": "31/12 08:00"
     },
     {
@@ -202,16 +212,6 @@
       "enlace": "https://gacetamedica.com/profesion/virgen-del-rocio-7400-estudios-asegurar-compatibilidad-trasplantes/",
       "timestamp": 1798631544,
       "fecha": "30/12 12:52"
-    },
-    {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "La otra cara de las gafas Meta: riesgo de sobrecalentamiento y lesiones en la piel",
-      "resumen": "Política y Normativa Lucía de Mingo Mié, 30/12/2026 - 12:35 Alerta La Agencia Española de Medicamentos y Productos Sanitarios (Aemps) ha tenido conocimiento, a través del fabricante Meta Platforms Technolologies LLC, EE.UU., de un…",
-      "enlace": "https://www.diariomedico.com/farmacia/politica/cara-gafas-meta-riesgo-sobrecalentamiento-lesiones-piel.html",
-      "timestamp": 1798630520,
-      "fecha": "30/12 12:35"
     },
     {
       "medio": "El Global",
