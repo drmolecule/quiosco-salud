@@ -1,18 +1,8 @@
 {
-  "actualizado": "02/01/2027 08:31",
+  "actualizado": "02/01/2027 14:02",
   "fuentes_ok": 10,
   "total": 66,
   "noticias": [
-    {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "¡No te rindas!, la ciencia explica cómo cumplir los propósitos de Año Nuevo",
-      "resumen": "Psiquiatría raquelserrano Jue, 02/12/2027 - 08:00 Metas realistas a largo plazo Suenan las doce campanadas, nos tomamos las uvas, brindamos, damos y recibimos besos y abrazos y, al momento... expresamos nuestros propósitos de Año Nuevo :…",
-      "enlace": "https://www.diariomedico.com/medicina/psiquiatria/rindas-ciencia-explica-cumplir-propositos-ano-nuevo.html",
-      "timestamp": 1827730800,
-      "fecha": "02/12 08:00"
-    },
     {
       "medio": "Agencia SINC",
       "ambito": "prensa",
@@ -40,6 +30,16 @@
       "titulo": "De combatir el cáncer a regenerar hueso: el hallazgo de una farmacéutica española en Harvard",
       "resumen": "Farmacia Hospitalaria saradomingo Sáb, 02/01/2027 - 08:00 Investigación Nuria Lafuente-Gómez lleva puesta una camisa de un verde vivo. No es una elección casual: es el truco para distinguirla a simple vista de su hermana gemela, Gema, que…",
       "enlace": "https://www.diariomedico.com/farmacia/hospitalaria/combatir-cancer-regenerar-hueso-hallazgo-farmaceutica-espanola-harvard.html",
+      "timestamp": 1798873200,
+      "fecha": "02/01 08:00"
+    },
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "¡No te rindas!, la ciencia explica cómo cumplir los propósitos de Año Nuevo",
+      "resumen": "Psiquiatría raquelserrano Sáb, 02/01/2027 - 08:00 Metas realistas a largo plazo Suenan las doce campanadas, nos tomamos las uvas, brindamos, damos y recibimos besos y abrazos y, al momento... expresamos nuestros propósitos de Año Nuevo :…",
+      "enlace": "https://www.diariomedico.com/medicina/psiquiatria/rindas-ciencia-explica-cumplir-propositos-ano-nuevo.html",
       "timestamp": 1798873200,
       "fecha": "02/01 08:00"
     },
