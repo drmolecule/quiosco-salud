@@ -1,27 +1,67 @@
 {
-  "actualizado": "01/01/2027 19:30",
+  "actualizado": "02/01/2027 08:31",
   "fuentes_ok": 10,
-  "total": 65,
+  "total": 66,
   "noticias": [
     {
       "medio": "Diario Médico",
       "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "¡No te rindas!, la ciencia explica cómo cumplir los propósitos de Año Nuevo",
+      "resumen": "Psiquiatría raquelserrano Jue, 02/12/2027 - 08:00 Metas realistas a largo plazo Suenan las doce campanadas, nos tomamos las uvas, brindamos, damos y recibimos besos y abrazos y, al momento... expresamos nuestros propósitos de Año Nuevo :…",
+      "enlace": "https://www.diariomedico.com/medicina/psiquiatria/rindas-ciencia-explica-cumplir-propositos-ano-nuevo.html",
+      "timestamp": 1827730800,
+      "fecha": "02/12 08:00"
+    },
+    {
+      "medio": "Agencia SINC",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "Los objetivos y propósitos de Año Nuevo tienen más éxito de lo que se piensa",
+      "resumen": "Mucha gente deja para el año siguiente ese idioma que le gustaría aprender o ese carnet de conducir para el que nunca tiene tiempo. Ahora, una investigación reciente revela que proyectar objetivos a largo plazo podría ayudar a que los…",
+      "enlace": "https://www.agenciasinc.es/Noticias/los-objetivos-y-propositos-de-ano-nuevo-tienen-mas-exito-de-lo-que-se-piensa",
+      "timestamp": 1798873204,
+      "fecha": "02/01 08:00"
+    },
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Infecciosas y Vacunas",
+      "titulo": "La infección por HTLV-1 continúa al alza en España: 41 nuevos casos en 2026",
+      "resumen": "Opinión saradomingo Sáb, 02/01/2027 - 08:00 Tribuna El 16 de diciembre de 2026 tuvo lugar en Madrid la reunión anual de investigadores españoles de retrovirus distintos del VIH. La Universidad Villanueva acogió este año el encuentro, en…",
+      "enlace": "https://www.diariomedico.com/medicina/opinion/infeccion-htlv-1-continua-alza-espana-41-nuevos-casos-2026.html",
+      "timestamp": 1798873200,
+      "fecha": "02/01 08:00"
+    },
+    {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
       "area": "Oncología y Hemato",
-      "titulo": "Más allá de las CAR-T: una inmunoterapia lista para usar",
-      "resumen": "Oncología saradomingo Vie, 01/01/2027 - 08:00 Hacia el futuro Hace solo unos años, la idea de poder pertrechar y espolear desde el exterior a las defensas del propio organismo para combatir enfermedades como el cáncer parecía pura ciencia…",
-      "enlace": "https://www.diariomedico.com/medicina/oncologia/mas-alla-car-t-inmunoterapia-lista.html",
-      "timestamp": 1798786800,
-      "fecha": "01/01 08:00"
+      "titulo": "De combatir el cáncer a regenerar hueso: el hallazgo de una farmacéutica española en Harvard",
+      "resumen": "Farmacia Hospitalaria saradomingo Sáb, 02/01/2027 - 08:00 Investigación Nuria Lafuente-Gómez lleva puesta una camisa de un verde vivo. No es una elección casual: es el truco para distinguirla a simple vista de su hermana gemela, Gema, que…",
+      "enlace": "https://www.diariomedico.com/farmacia/hospitalaria/combatir-cancer-regenerar-hueso-hallazgo-farmaceutica-espanola-harvard.html",
+      "timestamp": 1798873200,
+      "fecha": "02/01 08:00"
     },
     {
       "medio": "Diario Médico",
       "ambito": "prensa",
       "area": "Otros / Gestión",
-      "titulo": "Año nuevo, reivindicaciones viejas: los médicos no dan por cerrado el conflicto",
-      "resumen": "Profesión Rosalía Sierra Vie, 01/01/2027 - 08:00 Huelgas La conflictividad médica no se despide con 2026. El año termina con las reivindicaciones estatales sobre el Estatuto Marco sin resolver y con varios conflictos autonómicos abiertos,…",
-      "enlace": "https://www.diariomedico.com/medicina/profesion/ano-nuevo-reivindicaciones-viejas-medicos-dan-cerrado-conflicto.html",
-      "timestamp": 1798786800,
-      "fecha": "01/01 08:00"
+      "titulo": "De las grandes plazas a los encierros rurales: la desigualdad sanitaria que preocupa a los médicos taurinos",
+      "resumen": "Profesión saradomingo Sáb, 02/01/2027 - 08:00 Entrevista Ricardo Iglesias Delgado fue elegido recientemente nuevo presidente de la Sociedad Española de Cirugía Taurina (SECT) durante la celebración del Congreso Nacional de Cirugía Taurina…",
+      "enlace": "https://www.diariomedico.com/medicina/profesion/grandes-plazas-encierros-rurales-desigualdad-sanitaria-preocupa-medicos-taurinos.html",
+      "timestamp": 1798873200,
+      "fecha": "02/01 08:00"
+    },
+    {
+      "medio": "Agencia SINC",
+      "ambito": "prensa",
+      "area": "Otros / Gestión",
+      "titulo": "La ‘epidemia de soledad’ en mayores no es culpa de la vida moderna",
+      "resumen": "Un estudio realizado con dos comunidades indígenas de cazadores-recolectores y agricultores de la Amazonía boliviana revela tasas de soledad comparables a las de los países de altos ingresos, desafiando la hipótesis de que la vida…",
+      "enlace": "https://www.agenciasinc.es/Noticias/la-epidemia-de-soledad-en-mayores-no-es-culpa-de-la-vida-moderna",
+      "timestamp": 1798830005,
+      "fecha": "01/01 20:00"
     },
     {
       "medio": "Diario Médico",
@@ -34,6 +74,16 @@
       "fecha": "01/01 08:00"
     },
     {
+      "medio": "Diario Médico",
+      "ambito": "prensa",
+      "area": "Oncología y Hemato",
+      "titulo": "Más allá de las CAR-T: una inmunoterapia lista para usar",
+      "resumen": "Oncología saradomingo Vie, 01/01/2027 - 08:00 Hacia el futuro Hace solo unos años, la idea de poder pertrechar y espolear desde el exterior a las defensas del propio organismo para combatir enfermedades como el cáncer parecía pura ciencia…",
+      "enlace": "https://www.diariomedico.com/medicina/oncologia/mas-alla-car-t-inmunoterapia-lista.html",
+      "timestamp": 1798786800,
+      "fecha": "01/01 08:00"
+    },
+    {
       "medio": "Diariofarma",
       "ambito": "prensa",
       "area": "Infecciosas y Vacunas",
@@ -42,26 +92,6 @@
       "enlace": "https://diariofarma.com/2026/12/31/el-consumo-de-antibioticos-varia-hasta-45-veces-segun-el-grupo-y-la-zona-basica-de-salud",
       "timestamp": 1798723673,
       "fecha": "31/12 14:27"
-    },
-    {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "12 casos de neurotoxicidad por 'gas de la risa' atendidos en Sevilla desde 2024",
-      "resumen": "Medicina Urgencias mariasanchezmonge Jue, 31/12/2026 - 12:48 Óxido nitroso El Hospital Universitario Virgen del Rocío, de Sevilla, ha creado un circuito de atención integrado por varios especialistas para identificar, diagnosticar y…",
-      "enlace": "https://www.diariomedico.com/medicina/medicina-urgencias/12-casos-neurotoxicidad-gas-risa-atendidos-sevilla-2024.html",
-      "timestamp": 1798717706,
-      "fecha": "31/12 12:48"
-    },
-    {
-      "medio": "Diario Médico",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Urticaria crónica: hacia el control total en 2027",
-      "resumen": "Alergología mariasanchezmonge Jue, 31/12/2026 - 12:00 Avances terapéuticos El objetivo terapéutico de los especialistas en alergología para 2027 en lo que al abordaje de la urticaria crónica se refiere es alcanzar el control completo de…",
-      "enlace": "https://www.diariomedico.com/medicina/alergologia/urticaria-cronica-control-total-2027.html",
-      "timestamp": 1798714810,
-      "fecha": "31/12 12:00"
     },
     {
       "medio": "Agencia SINC",
@@ -432,26 +462,6 @@
       "enlace": "https://elglobalfarma.com/politica/sanidad-financia-menos-medicamentos-huerfanos-2026-2/",
       "timestamp": 1798533188,
       "fecha": "29/12 09:33"
-    },
-    {
-      "medio": "Agencia SINC",
-      "ambito": "prensa",
-      "area": "Otros / Gestión",
-      "titulo": "Así colonizaron las tortugas bobas las playas españolas: impulsadas por el cambio climático",
-      "resumen": "Un análisis genómico de 23 años demuestra que esta especie, tradicionalmente fiel a sus playas natales, está estableciendo con rapidez una nueva población reproductora en las costas españolas gracias al aumento de las temperaturas y al…",
-      "enlace": "https://www.agenciasinc.es/Noticias/asi-colonizaron-las-tortugas-bobas-las-playas-espanolas-impulsadas-por-el-cambio-climatico",
-      "timestamp": 1798488004,
-      "fecha": "28/12 21:00"
-    },
-    {
-      "medio": "Agencia SINC",
-      "ambito": "prensa",
-      "area": "Respiratorio",
-      "titulo": "Los casos de gripe se duplicaron en la semana antes de Navidad",
-      "resumen": "El Sistema de Vigilancia de Infección Respiratoria Aguda (SiVIRA) advierte de un aumento de la incidencia de las infecciones respiratorias agudas en la última semana y, sobre todo, de un incremento de los casos de gripe. El pico de…",
-      "enlace": "https://www.agenciasinc.es/Noticias/los-casos-de-gripe-se-duplicaron-en-la-semana-antes-de-navidad",
-      "timestamp": 1798458603,
-      "fecha": "28/12 12:50"
     },
     {
       "medio": "EMA",
